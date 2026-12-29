@@ -1,0 +1,474 @@
+{
+ "site_base": "https://huizhongwiremesh.com",
+ "series": {
+  "wpjl": {
+   "zh": "/wpjl",
+   "en": "/products/welded-wire-mesh-panels/",
+   "slug": "welded-wire-mesh-panels"
+  },
+  "kycp": {
+   "zh": "/kycp",
+   "en": "/products/mining-products/",
+   "slug": "mining-products"
+  },
+  "hlwjl": {
+   "zh": "/hlwjl",
+   "en": "/products/fencing/",
+   "slug": "fencing"
+  },
+  "dlw": {
+   "zh": "/dlw",
+   "en": "/products/gabion/",
+   "slug": "gabion"
+  },
+  "bpfhw": {
+   "zh": "/bpfhw",
+   "en": "/products/slope-protection/",
+   "slug": "slope-protection"
+  }
+ },
+ "products": {
+  "/wpjl/96.html": {
+   "zh": "/wpjl/96.html",
+   "en": "/products/welded-wire-mesh-panels/construction-welded-wire-mesh-panel/",
+   "slug": "construction-welded-wire-mesh-panel"
+  },
+  "/wpjl/102.html": {
+   "zh": "/wpjl/102.html",
+   "en": "/products/welded-wire-mesh-panels/welded-rebar-mesh-panel/",
+   "slug": "welded-rebar-mesh-panel"
+  },
+  "/wpjl/2370.html": {
+   "zh": "/wpjl/2370.html",
+   "en": "/products/welded-wire-mesh-panels/mining-welded-wire-mesh-panel/",
+   "slug": "mining-welded-wire-mesh-panel"
+  },
+  "/wpjl/2371.html": {
+   "zh": "/wpjl/2371.html",
+   "en": "/products/welded-wire-mesh-panels/floor-heating-wire-mesh-panel/",
+   "slug": "floor-heating-wire-mesh-panel"
+  },
+  "/wpjl/2372.html": {
+   "zh": "/wpjl/2372.html",
+   "en": "/products/welded-wire-mesh-panels/galvanized-wire-mesh-panel/",
+   "slug": "galvanized-wire-mesh-panel"
+  },
+  "/wpjl/2373.html": {
+   "zh": "/wpjl/2373.html",
+   "en": "/products/welded-wire-mesh-panels/pvc-coated-wire-mesh-panel/",
+   "slug": "pvc-coated-wire-mesh-panel"
+  },
+  "/wpjl/2374.html": {
+   "zh": "/wpjl/2374.html",
+   "en": "/products/welded-wire-mesh-panels/welded-wire-mesh/",
+   "slug": "welded-wire-mesh"
+  },
+  "/wpjl/2375.html": {
+   "zh": "/wpjl/2375.html",
+   "en": "/products/welded-wire-mesh-panels/stainless-steel-wire-mesh-panel/",
+   "slug": "stainless-steel-wire-mesh-panel"
+  },
+  "/kycp/2376.html": {
+   "zh": "/kycp/2376.html",
+   "en": "/products/mining-products/mining-support-mesh/",
+   "slug": "mining-support-mesh"
+  },
+  "/kycp/2377.html": {
+   "zh": "/kycp/2377.html",
+   "en": "/products/mining-products/mining-chain-link-mesh/",
+   "slug": "mining-chain-link-mesh"
+  },
+  "/kycp/2378.html": {
+   "zh": "/kycp/2378.html",
+   "en": "/products/mining-products/coal-mine-support-mesh/",
+   "slug": "coal-mine-support-mesh"
+  },
+  "/kycp/2379.html": {
+   "zh": "/kycp/2379.html",
+   "en": "/products/mining-products/polyurethane-coated-steel-wire-screen/",
+   "slug": "polyurethane-coated-steel-wire-screen"
+  },
+  "/kycp/2380.html": {
+   "zh": "/kycp/2380.html",
+   "en": "/products/mining-products/edge-wrapped-crimped-wire-mesh-for-mining/",
+   "slug": "edge-wrapped-crimped-wire-mesh-for-mining"
+  },
+  "/kycp/2381.html": {
+   "zh": "/kycp/2381.html",
+   "en": "/products/mining-products/mining-geogrid/",
+   "slug": "mining-geogrid"
+  },
+  "/kycp/2382.html": {
+   "zh": "/kycp/2382.html",
+   "en": "/products/mining-products/high-strength-hexagonal-wire-mesh-for-mining/",
+   "slug": "high-strength-hexagonal-wire-mesh-for-mining"
+  },
+  "/kycp/2383.html": {
+   "zh": "/kycp/2383.html",
+   "en": "/products/mining-products/rebar-ladder-beam-for-mining/",
+   "slug": "rebar-ladder-beam-for-mining"
+  },
+  "/kycp/2421.html": {
+   "zh": "/kycp/2421.html",
+   "en": "/products/mining-products/crimped-woven-wire-mesh-for-mining/",
+   "slug": "crimped-woven-wire-mesh-for-mining"
+  },
+  "/kycp/2422.html": {
+   "zh": "/kycp/2422.html",
+   "en": "/products/mining-products/woven-and-welded-wire-mesh-for-mining/",
+   "slug": "woven-and-welded-wire-mesh-for-mining"
+  },
+  "/hlwjl/2393.html": {
+   "zh": "/hlwjl/2393.html",
+   "en": "/products/fencing/lawn-fencing/",
+   "slug": "lawn-fencing"
+  },
+  "/hlwjl/2394.html": {
+   "zh": "/hlwjl/2394.html",
+   "en": "/products/fencing/grassland-fence-netting/",
+   "slug": "grassland-fence-netting"
+  },
+  "/hlwjl/2395.html": {
+   "zh": "/hlwjl/2395.html",
+   "en": "/products/fencing/barbed-wire-fence/",
+   "slug": "barbed-wire-fence"
+  },
+  "/hlwjl/2396.html": {
+   "zh": "/hlwjl/2396.html",
+   "en": "/products/fencing/highway-fence/",
+   "slug": "highway-fence"
+  },
+  "/hlwjl/2397.html": {
+   "zh": "/hlwjl/2397.html",
+   "en": "/products/fencing/chain-link-fence/",
+   "slug": "chain-link-fence"
+  },
+  "/hlwjl/2398.html": {
+   "zh": "/hlwjl/2398.html",
+   "en": "/products/fencing/prison-fence-y-post-security-fence/",
+   "slug": "prison-fence-y-post-security-fence"
+  },
+  "/hlwjl/2399.html": {
+   "zh": "/hlwjl/2399.html",
+   "en": "/products/fencing/sports-court-fence/",
+   "slug": "sports-court-fence"
+  },
+  "/hlwjl/2400.html": {
+   "zh": "/hlwjl/2400.html",
+   "en": "/products/fencing/3d-curved-fence/",
+   "slug": "3d-curved-fence"
+  },
+  "/hlwjl/2384.html": {
+   "zh": "/hlwjl/2384.html",
+   "en": "/products/fencing/double-wire-fence/",
+   "slug": "double-wire-fence"
+  },
+  "/hlwjl/2385.html": {
+   "zh": "/hlwjl/2385.html",
+   "en": "/products/fencing/railway-fence/",
+   "slug": "railway-fence"
+  },
+  "/hlwjl/2386.html": {
+   "zh": "/hlwjl/2386.html",
+   "en": "/products/fencing/municipal-road-guardrail/",
+   "slug": "municipal-road-guardrail"
+  },
+  "/hlwjl/2387.html": {
+   "zh": "/hlwjl/2387.html",
+   "en": "/products/fencing/zinc-steel-residential-fence/",
+   "slug": "zinc-steel-residential-fence"
+  },
+  "/hlwjl/2388.html": {
+   "zh": "/hlwjl/2388.html",
+   "en": "/products/fencing/foundation-pit-guardrail/",
+   "slug": "foundation-pit-guardrail"
+  },
+  "/hlwjl/2389.html": {
+   "zh": "/hlwjl/2389.html",
+   "en": "/products/fencing/workshop-partition-fence/",
+   "slug": "workshop-partition-fence"
+  },
+  "/hlwjl/2390.html": {
+   "zh": "/hlwjl/2390.html",
+   "en": "/products/fencing/airport-fence/",
+   "slug": "airport-fence"
+  },
+  "/hlwjl/2391.html": {
+   "zh": "/hlwjl/2391.html",
+   "en": "/products/fencing/bridge-anti-throw-net/",
+   "slug": "bridge-anti-throw-net"
+  },
+  "/hlwjl/2392.html": {
+   "zh": "/hlwjl/2392.html",
+   "en": "/products/fencing/highway-anti-glare-mesh/",
+   "slug": "highway-anti-glare-mesh"
+  },
+  "/dlw/2408.html": {
+   "zh": "/dlw/2408.html",
+   "en": "/products/gabion/gabion-mesh/",
+   "slug": "gabion-mesh"
+  },
+  "/dlw/2409.html": {
+   "zh": "/dlw/2409.html",
+   "en": "/products/gabion/gabion-box/",
+   "slug": "gabion-box"
+  },
+  "/dlw/2410.html": {
+   "zh": "/dlw/2410.html",
+   "en": "/products/gabion/galvanized-wire-gabion/",
+   "slug": "galvanized-wire-gabion"
+  },
+  "/dlw/2411.html": {
+   "zh": "/dlw/2411.html",
+   "en": "/products/gabion/gabion-basket/",
+   "slug": "gabion-basket"
+  },
+  "/dlw/2412.html": {
+   "zh": "/dlw/2412.html",
+   "en": "/products/gabion/reno-mattress/",
+   "slug": "reno-mattress"
+  },
+  "/dlw/2413.html": {
+   "zh": "/dlw/2413.html",
+   "en": "/products/gabion/galvanized-gabion/",
+   "slug": "galvanized-gabion"
+  },
+  "/dlw/2414.html": {
+   "zh": "/dlw/2414.html",
+   "en": "/products/gabion/pvc-coated-gabion/",
+   "slug": "pvc-coated-gabion"
+  },
+  "/dlw/2415.html": {
+   "zh": "/dlw/2415.html",
+   "en": "/products/gabion/galfan-gabion/",
+   "slug": "galfan-gabion"
+  },
+  "/bpfhw/2416.html": {
+   "zh": "/bpfhw/2416.html",
+   "en": "/products/slope-protection/slope-protection-net/",
+   "slug": "slope-protection-net"
+  },
+  "/bpfhw/2417.html": {
+   "zh": "/bpfhw/2417.html",
+   "en": "/products/slope-protection/active-rockfall-protection-net/",
+   "slug": "active-rockfall-protection-net"
+  },
+  "/bpfhw/2418.html": {
+   "zh": "/bpfhw/2418.html",
+   "en": "/products/slope-protection/flexible-slope-protection-net/",
+   "slug": "flexible-slope-protection-net"
+  },
+  "/bpfhw/2419.html": {
+   "zh": "/bpfhw/2419.html",
+   "en": "/products/slope-protection/passive-rockfall-protection-net/",
+   "slug": "passive-rockfall-protection-net"
+  },
+  "/bpfhw/2420.html": {
+   "zh": "/bpfhw/2420.html",
+   "en": "/products/slope-protection/ring-net/",
+   "slug": "ring-net"
+  }
+ },
+ "articles": {
+  "/nnxd/158.html": {
+   "en": "/blog/what-types-of-coal-mine-support-mesh-are-there/",
+   "slug": "what-types-of-coal-mine-support-mesh-are-there",
+   "title": "What Types of Coal Mine Support Mesh Are There?"
+  },
+  "/nnxd/157.html": {
+   "en": "/blog/applications-of-construction-wire-mesh-panels-in-building-projects/",
+   "slug": "applications-of-construction-wire-mesh-panels-in-building-projects",
+   "title": "Applications of Construction Wire Mesh Panels in Building Projects"
+  },
+  "/nnxd/156.html": {
+   "en": "/blog/what-to-look-for-when-buying-construction-wire-mesh-panels/",
+   "slug": "what-to-look-for-when-buying-construction-wire-mesh-panels",
+   "title": "What to Look For When Buying Construction Wire Mesh Panels"
+  },
+  "/jszc/155.html": {
+   "en": "/blog/features-of-construction-rebar-mesh-panels/",
+   "slug": "features-of-construction-rebar-mesh-panels",
+   "title": "Features of Construction Rebar Mesh Panels"
+  },
+  "/jszc/154.html": {
+   "en": "/blog/common-problems-in-floor-heating-mesh-installation/",
+   "slug": "common-problems-in-floor-heating-mesh-installation",
+   "title": "Common Problems in Floor Heating Mesh Installation"
+  },
+  "/jszc/153.html": {
+   "en": "/blog/factors-to-consider-when-installing-construction-wire-mesh-panels/",
+   "slug": "factors-to-consider-when-installing-construction-wire-mesh-panels",
+   "title": "Factors to Consider When Installing Construction Wire Mesh Panels"
+  },
+  "/nnxd/150.html": {
+   "en": "/blog/advantages-and-uses-of-steel-wire-mesh-panels/",
+   "slug": "advantages-and-uses-of-steel-wire-mesh-panels",
+   "title": "Advantages and Uses of Steel Wire Mesh Panels"
+  },
+  "/nnxd/152.html": {
+   "en": "/blog/five-quality-points-of-construction-wire-mesh-panels/",
+   "slug": "five-quality-points-of-construction-wire-mesh-panels",
+   "title": "Five Quality Points of Construction Wire Mesh Panels"
+  },
+  "/nnxd/151.html": {
+   "en": "/blog/welding-requirements-and-advantages-of-rebar-mesh-panels/",
+   "slug": "welding-requirements-and-advantages-of-rebar-mesh-panels",
+   "title": "Welding Requirements and Advantages of Rebar Mesh Panels"
+  },
+  "/jszc/145.html": {
+   "en": "/blog/installation-features-of-construction-wire-mesh-panels/",
+   "slug": "installation-features-of-construction-wire-mesh-panels",
+   "title": "Installation Features of Construction Wire Mesh Panels"
+  },
+  "/jszc/144.html": {
+   "en": "/blog/welded-wire-mesh-panels-a-basic-introduction-and-4-practical-tips/",
+   "slug": "welded-wire-mesh-panels-a-basic-introduction-and-4-practical-tips",
+   "title": "Welded Wire Mesh Panels: A Basic Introduction and 4 Practical Tips"
+  },
+  "/jszc/69.html": {
+   "en": "/blog/fence-installation-and-technical-standards/",
+   "slug": "fence-installation-and-technical-standards",
+   "title": "Fence Installation and Technical Standards"
+  },
+  "/jszc/68.html": {
+   "en": "/blog/advantages-of-3d-curved-fences-in-use/",
+   "slug": "advantages-of-3d-curved-fences-in-use",
+   "title": "Advantages of 3D Curved Fences in Use"
+  },
+  "/jszc/67.html": {
+   "en": "/blog/types-of-residential-fence-and-their-features/",
+   "slug": "types-of-residential-fence-and-their-features",
+   "title": "Types of Residential Fence and Their Features"
+  }
+ },
+ "new_guides": {
+  "how-to-install-gabion-boxes-on-a-slope": "/blog/how-to-install-gabion-boxes-on-a-slope/",
+  "mining-support-mesh-types-installation": "/blog/mining-support-mesh-types-installation/",
+  "3d-curved-fence-vs-chain-link-fence": "/blog/3d-curved-fence-vs-chain-link-fence/",
+  "welded-wire-mesh-panel-weight-aperture-chart": "/blog/welded-wire-mesh-panel-weight-aperture-chart/",
+  "hot-dip-galvanized-vs-galfan-vs-pvc-coated": "/blog/hot-dip-galvanized-vs-galfan-vs-pvc-coated/",
+  "gabion-mesh-size-wire-diameter-guide": "/blog/gabion-mesh-size-wire-diameter-guide/"
+ },
+ "applications": {
+  "construction": "/applications/construction/",
+  "mining": "/applications/mining/",
+  "highway-railway": "/applications/highway-railway/",
+  "airport-perimeter-security": "/applications/airport-perimeter-security/",
+  "residential-garden": "/applications/residential-garden/",
+  "gabion-slope-engineering": "/applications/gabion-slope-engineering/"
+ },
+ "cases": {
+  "/cgal/2361.html": "/cases/steel-rebar-woven-support-mesh-for-mining/",
+  "/cgal/2362.html": "/cases/steel-rebar-welded-mesh-for-mining/",
+  "/cgal/2363.html": "/cases/welded-rebar-support-mesh-for-mining/",
+  "/cgal/2364.html": "/cases/chain-link-support-mesh-for-mining/",
+  "/cgal/2365.html": "/cases/chain-link-support-mesh-in-roadway/",
+  "/cgal/2366.html": "/cases/mining-support-mesh-roadway-protection/",
+  "/cgal/2367.html": "/cases/mining-support-mesh-arched-roadway/",
+  "/cgal/2368.html": "/cases/mining-support-mesh-rock-face-fixing/",
+  "/cgal/2369.html": "/cases/mining-support-mesh-underground-crew/"
+ },
+ "pages": {
+  "about": "/about/",
+  "contact": "/contact/",
+  "factory": "/factory/",
+  "blog": "/blog/",
+  "faq": "/faq/",
+  "downloads": "/downloads/",
+  "privacy": "/privacy-policy/",
+  "cookie": "/cookie-policy/",
+  "applications": "/applications/",
+  "products": "/products/"
+ },
+ "redirects_301": {
+  "/qyjs.html": "/about/",
+  "/ljwm.html": "/contact/",
+  "/cpzs/": "/products/",
+  "/jszc/": "/blog/",
+  "/nnxd/": "/blog/",
+  "/cgal/": "/cases/",
+  "/coyl/": "/factory/",
+  "/wpjl/": "/products/welded-wire-mesh-panels/",
+  "/wpjl/96.html": "/products/welded-wire-mesh-panels/construction-welded-wire-mesh-panel/",
+  "/wpjl/102.html": "/products/welded-wire-mesh-panels/welded-rebar-mesh-panel/",
+  "/wpjl/2370.html": "/products/welded-wire-mesh-panels/mining-welded-wire-mesh-panel/",
+  "/wpjl/2371.html": "/products/welded-wire-mesh-panels/floor-heating-wire-mesh-panel/",
+  "/wpjl/2372.html": "/products/welded-wire-mesh-panels/galvanized-wire-mesh-panel/",
+  "/wpjl/2373.html": "/products/welded-wire-mesh-panels/pvc-coated-wire-mesh-panel/",
+  "/wpjl/2374.html": "/products/welded-wire-mesh-panels/welded-wire-mesh/",
+  "/wpjl/2375.html": "/products/welded-wire-mesh-panels/stainless-steel-wire-mesh-panel/",
+  "/kycp/": "/products/mining-products/",
+  "/kycp/2376.html": "/products/mining-products/mining-support-mesh/",
+  "/kycp/2377.html": "/products/mining-products/mining-chain-link-mesh/",
+  "/kycp/2378.html": "/products/mining-products/coal-mine-support-mesh/",
+  "/kycp/2379.html": "/products/mining-products/polyurethane-coated-steel-wire-screen/",
+  "/kycp/2380.html": "/products/mining-products/edge-wrapped-crimped-wire-mesh-for-mining/",
+  "/kycp/2381.html": "/products/mining-products/mining-geogrid/",
+  "/kycp/2382.html": "/products/mining-products/high-strength-hexagonal-wire-mesh-for-mining/",
+  "/kycp/2383.html": "/products/mining-products/rebar-ladder-beam-for-mining/",
+  "/kycp/2421.html": "/products/mining-products/crimped-woven-wire-mesh-for-mining/",
+  "/kycp/2422.html": "/products/mining-products/woven-and-welded-wire-mesh-for-mining/",
+  "/hlwjl/": "/products/fencing/",
+  "/hlwjl/2393.html": "/products/fencing/lawn-fencing/",
+  "/hlwjl/2394.html": "/products/fencing/grassland-fence-netting/",
+  "/hlwjl/2395.html": "/products/fencing/barbed-wire-fence/",
+  "/hlwjl/2396.html": "/products/fencing/highway-fence/",
+  "/hlwjl/2397.html": "/products/fencing/chain-link-fence/",
+  "/hlwjl/2398.html": "/products/fencing/prison-fence-y-post-security-fence/",
+  "/hlwjl/2399.html": "/products/fencing/sports-court-fence/",
+  "/hlwjl/2400.html": "/products/fencing/3d-curved-fence/",
+  "/hlwjl/2384.html": "/products/fencing/double-wire-fence/",
+  "/hlwjl/2385.html": "/products/fencing/railway-fence/",
+  "/hlwjl/2386.html": "/products/fencing/municipal-road-guardrail/",
+  "/hlwjl/2387.html": "/products/fencing/zinc-steel-residential-fence/",
+  "/hlwjl/2388.html": "/products/fencing/foundation-pit-guardrail/",
+  "/hlwjl/2389.html": "/products/fencing/workshop-partition-fence/",
+  "/hlwjl/2390.html": "/products/fencing/airport-fence/",
+  "/hlwjl/2391.html": "/products/fencing/bridge-anti-throw-net/",
+  "/hlwjl/2392.html": "/products/fencing/highway-anti-glare-mesh/",
+  "/dlw/": "/products/gabion/",
+  "/dlw/2408.html": "/products/gabion/gabion-mesh/",
+  "/dlw/2409.html": "/products/gabion/gabion-box/",
+  "/dlw/2410.html": "/products/gabion/galvanized-wire-gabion/",
+  "/dlw/2411.html": "/products/gabion/gabion-basket/",
+  "/dlw/2412.html": "/products/gabion/reno-mattress/",
+  "/dlw/2413.html": "/products/gabion/galvanized-gabion/",
+  "/dlw/2414.html": "/products/gabion/pvc-coated-gabion/",
+  "/dlw/2415.html": "/products/gabion/galfan-gabion/",
+  "/bpfhw/": "/products/slope-protection/",
+  "/bpfhw/2416.html": "/products/slope-protection/slope-protection-net/",
+  "/bpfhw/2417.html": "/products/slope-protection/active-rockfall-protection-net/",
+  "/bpfhw/2418.html": "/products/slope-protection/flexible-slope-protection-net/",
+  "/bpfhw/2419.html": "/products/slope-protection/passive-rockfall-protection-net/",
+  "/bpfhw/2420.html": "/products/slope-protection/ring-net/",
+  "/nnxd/150.html": "/blog/advantages-and-uses-of-steel-wire-mesh-panels/",
+  "/nnxd/158.html": "/blog/what-types-of-coal-mine-support-mesh-are-there/",
+  "/nnxd/157.html": "/blog/applications-of-construction-wire-mesh-panels-in-building-projects/",
+  "/nnxd/156.html": "/blog/what-to-look-for-when-buying-construction-wire-mesh-panels/",
+  "/nnxd/152.html": "/blog/five-quality-points-of-construction-wire-mesh-panels/",
+  "/nnxd/151.html": "/blog/welding-requirements-and-advantages-of-rebar-mesh-panels/",
+  "/jszc/145.html": "/blog/installation-features-of-construction-wire-mesh-panels/",
+  "/jszc/144.html": "/blog/welded-wire-mesh-panels-a-basic-introduction-and-4-practical-tips/",
+  "/jszc/155.html": "/blog/features-of-construction-rebar-mesh-panels/",
+  "/jszc/154.html": "/blog/common-problems-in-floor-heating-mesh-installation/",
+  "/jszc/153.html": "/blog/factors-to-consider-when-installing-construction-wire-mesh-panels/",
+  "/jszc/69.html": "/blog/fence-installation-and-technical-standards/",
+  "/jszc/68.html": "/blog/advantages-of-3d-curved-fences-in-use/",
+  "/jszc/67.html": "/blog/types-of-residential-fence-and-their-features/",
+  "/cgal/2361.html": "/cases/steel-rebar-woven-support-mesh-for-mining/",
+  "/cgal/2362.html": "/cases/steel-rebar-welded-mesh-for-mining/",
+  "/cgal/2363.html": "/cases/welded-rebar-support-mesh-for-mining/",
+  "/cgal/2364.html": "/cases/chain-link-support-mesh-for-mining/",
+  "/cgal/2365.html": "/cases/chain-link-support-mesh-in-roadway/",
+  "/cgal/2366.html": "/cases/mining-support-mesh-roadway-protection/",
+  "/cgal/2367.html": "/cases/mining-support-mesh-arched-roadway/",
+  "/cgal/2368.html": "/cases/mining-support-mesh-rock-face-fixing/",
+  "/cgal/2369.html": "/cases/mining-support-mesh-underground-crew/",
+  "/coyl/660.html": "/factory/",
+  "/coyl/661.html": "/factory/",
+  "/coyl/662.html": "/factory/",
+  "/coyl/663.html": "/factory/",
+  "/coyl/664.html": "/factory/",
+  "/coyl/665.html": "/factory/"
+ }
+}
