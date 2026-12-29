@@ -1,0 +1,328 @@
+{
+ "site": {
+  "brand": "Huizhong Wire Mesh",
+  "company": "Hebei Huizhong Wire Mesh Products Co., Ltd.",
+  "tagline": "Wire mesh, fencing, gabion and slope protection made in Anping, China",
+  "phone1": "13292220020",
+  "phone1_label": "+86 132 9222 0020",
+  "phone2": "15614895552",
+  "phone2_label": "+86 156 1489 5552",
+  "qq": "139967575",
+  "wechat_note": "WeChat: same number as the mobile lines",
+  "address": "500 m northeast of Taicheng Village, Anping County, Hengshui City, Hebei Province, China",
+  "icp": "冀ICP备2020025734号-1",
+  "credit": "Website support: Qianmao Network"
+ },
+ "ui": {
+  "nav_home": "Home",
+  "nav_about": "About Us",
+  "nav_products": "Products",
+  "nav_cases": "Case Studies",
+  "nav_news": "News",
+  "nav_factory": "Factory",
+  "nav_support": "Technical Support",
+  "nav_contact": "Contact Us",
+  "top_contact": "Contact Us",
+  "top_sitemap": "Sitemap",
+  "welcome": "Welcome to Huizhong Wire Mesh",
+  "hotline": "24/7 Sales Hotline",
+  "search_placeholder": "Search products...",
+  "search_hint": "Looking for:",
+  "more": "View More",
+  "view_all": "View All",
+  "view_details": "View Details",
+  "get_quote": "Get a Quote",
+  "learn_more": "Learn More",
+  "back_top": "Back to Top",
+  "chat_online": "Chat Online",
+  "breadcrumb_home": "Home",
+  "position": "You are here:",
+  "published": "Published",
+  "author": "By Huizhong Wire Mesh",
+  "prev": "Previous",
+  "next": "Next",
+  "no_prev": "No previous article",
+  "no_next": "No next article",
+  "related_products": "Related Products",
+  "related_articles": "Related Reading",
+  "contact_person_hui": "Manager Hui",
+  "contact_person_wang": "Manager Wang",
+  "hotline_label": "Sales Hotline",
+  "service_label": "Service Line",
+  "qq_label": "QQ",
+  "address_label": "Address",
+  "email_label": "Email",
+  "quote_title": "Need a quotation or a custom size?",
+  "quote_text": "Send us the product, wire diameter, mesh size, quantity and destination port. We will reply with a quotation as soon as possible.",
+  "call_now": "Call Now",
+  "product_series": "Product Series",
+  "popular_products": "Popular Products",
+  "about_title": "About Us",
+  "about_sub": "Hebei Huizhong Wire Mesh Products Co., Ltd.",
+  "factory_title": "Inside Our Factory",
+  "factory_sub": "Real photos from our workshop",
+  "news_title": "News & Technical Support",
+  "news_sub": "Guides and know-how from our workshop",
+  "faq_title": "Frequently Asked Questions",
+  "faq_sub": "Common questions from buyers",
+  "all_products": "All Products",
+  "products_count": "products",
+  "home": "Home",
+  "footer_about": "Hebei Huizhong Wire Mesh Products Co., Ltd. is a wire mesh manufacturer in Anping County, Hebei, China - the Hometown of Wire Mesh. We produce welded wire mesh panels, mining support mesh, fencing, gabion and slope protection nets, with custom sizes made to sample or drawing.",
+  "copyright": "All rights reserved.",
+  "sitemap_title": "Sitemap",
+  "not_found_title": "Page not found",
+  "not_found_text": "The page you are looking for does not exist or has been moved.",
+  "back_home": "Back to Home"
+ },
+ "home": {
+  "hero_kicker": "Wire Mesh Manufacturer · Anping, Hebei, China",
+  "hero_title": "Wire Mesh, Fencing and Gabion Made in the Hometown of Wire Mesh",
+  "hero_text": "Huizhong Wire Mesh produces welded wire mesh panels, mining support mesh, fencing, gabion and slope protection nets. Standard sizes from stock drawings, custom specifications to sample or drawing.",
+  "hero_cta1": "View Products",
+  "hero_cta2": "Contact Us",
+  "stats": [
+   {
+    "num": "5",
+    "label": "Product series"
+   },
+   {
+    "num": "48",
+    "label": "Standard products"
+   },
+   {
+    "num": "2",
+    "label": "Direct sales lines"
+   },
+   {
+    "num": "Custom",
+    "label": "Sizes to sample or drawing"
+   }
+  ],
+  "series_title": "Product Center",
+  "series_sub": "Five product series for construction, mining, fencing and geotechnical engineering",
+  "strengths_title": "Why Huizhong",
+  "strengths": [
+   {
+    "no": "01",
+    "title": "Genuine Materials, Benchmark Quality",
+    "text": "An experienced technical team is on site to respond flexibly to difficult problems and provide dedicated solutions. Multiple advanced machines support large-volume production, and our location offers convenient transport."
+   },
+   {
+    "no": "02",
+    "title": "Strict Quality Control at Every Step",
+    "text": "Stable quality: full-process quality monitoring with detailed, all-round inspection. Fair pricing: efficient internal cost control reduces expenses and passes the savings to customers. Fast delivery: advanced production lines and ample stock shorten lead times."
+   },
+   {
+    "no": "03",
+    "title": "Timely Supply and a Complete Service System",
+    "text": "A full range of specifications, long service life, high cost-performance, reinforced materials and durable construction. A one-stop service model covering sales, delivery and quality follow-up, with a professional team responding to requests at the first opportunity."
+   }
+  ],
+  "about_title": "About Us",
+  "about_lead": "Hebei Huizhong Wire Mesh Products Co., Ltd. is located in Anping County, the famous Hometown of Wire Mesh in China.",
+  "about_text": "The company mainly produces wire mesh panels, mining mesh, fencing and other products. Production follows standardized management and products are managed scientifically; special specifications can be manufactured to sample or drawing. Products are well received by new and old customers. Our products are widely used in food, mining, breeding, chemical, pharmaceutical, petroleum, metallurgy, machinery, protection, construction and handicrafts, and we uphold the enterprise spirit of integrity first, pragmatic and enterprising.",
+  "about_cta": "More About Us",
+  "cta_title": "Need a quotation or a custom size?",
+  "cta_text": "Tell us the product, wire diameter, mesh size, quantity and destination port. We will reply with a quotation as soon as possible.",
+  "cta_call": "Call +86 132 9222 0020",
+  "cta_contact": "Send an Enquiry"
+ },
+ "about": {
+  "meta_title": "About Us | Hebei Huizhong Wire Mesh Products Co., Ltd.",
+  "meta_description": "Hebei Huizhong Wire Mesh Products Co., Ltd. is a wire mesh manufacturer in Anping, Hebei, China: welded panels, mining mesh, fencing, gabion and slope nets.",
+  "h1": "About Huizhong Wire Mesh",
+  "lead": "A wire mesh manufacturer in Anping County - China's Hometown of Wire Mesh - 250 km from Beijing Capital International Airport and 200 km from Tianjin Port.",
+  "body": [
+   "Hebei Huizhong Wire Mesh Products Co., Ltd. is located in Anping County, the famous Hometown of Wire Mesh in China. It is only 250 km from Beijing Capital International Airport and 200 km from Tianjin Port, close to the Beijing-Kowloon Railway, giving it an excellent location. The company mainly produces wire mesh panels, mining mesh, fencing and other products. Production follows standardized management and products are managed scientifically; special specifications can be manufactured according to samples or drawings, and the products are well received by new and old customers.",
+   "Our researchers have studied and developed new products according to market demand. Our products are widely used in food, mining, breeding, chemical, pharmaceutical, petroleum, metallurgy, machinery, protection, construction, handicrafts and other fields, and are well received by new and old customers for reliable quality and satisfactory after-sales service. We uphold the enterprise spirit of integrity first, pragmatic and enterprising.",
+   "All staff of the company warmly welcome friends from all walks of life to establish cooperative relationships with us. We will do our best to provide satisfactory, reliable and considerate service. We have always taken honoring commitments, guaranteeing quality, fair pricing and integrity, and excellent service as our business purpose, and consistently implement customer satisfaction is our eternal pursuit as our quality policy. We carry both the depth and wisdom of an established enterprise and the ideals and vitality of a young one. We will cooperate sincerely with friends from all walks of life with excellent products and excellent service, learn from each other and seek common development, and are willing to cooperate with new and old customers under favorable conditions and a commitment to contributing to society. With product quality as the foundation and modern large-scale advanced equipment as the pillar, we provide customers with excellent products and projects, and we look forward to working with you.",
+   "With the purpose of quality first, reputation first and customer satisfaction, we are dedicated to providing high-quality products and good service to customers at home and abroad, and to working hand in hand for common development."
+  ],
+  "facts": [
+   {
+    "label": "Location",
+    "value": "Anping County, Hengshui City, Hebei Province, China"
+   },
+   {
+    "label": "Airport",
+    "value": "250 km to Beijing Capital International Airport"
+   },
+   {
+    "label": "Seaport",
+    "value": "200 km to Tianjin Port"
+   },
+   {
+    "label": "Railway",
+    "value": "Close to the Beijing-Kowloon Railway"
+   },
+   {
+    "label": "Main products",
+    "value": "Wire mesh panels, mining mesh, fencing, gabion, slope protection nets"
+   },
+   {
+    "label": "Custom work",
+    "value": "Special specifications made to sample or drawing"
+   }
+  ]
+ },
+ "contact": {
+  "meta_title": "Contact Us | Huizhong Wire Mesh",
+  "meta_description": "Contact Hebei Huizhong Wire Mesh Products Co., Ltd. Call +86 132 9222 0020 (Manager Hui) or +86 156 1489 5552 (Manager Wang), or add us on WeChat.",
+  "h1": "Contact Us",
+  "lead": "Talk to our sales team directly by phone, QQ or WeChat. Send the product, size, quantity and destination port for a quotation.",
+  "blocks": [
+   {
+    "label": "Sales - Manager Hui",
+    "value": "13292220020",
+    "tel": "13292220020"
+   },
+   {
+    "label": "Sales - Manager Wang",
+    "value": "15614895552",
+    "tel": "15614895552"
+   },
+   {
+    "label": "QQ",
+    "value": "139967575"
+   },
+   {
+    "label": "Address",
+    "value": "500 m northeast of Taicheng Village, Anping County, Hengshui City, Hebei Province, China"
+   }
+  ],
+  "qr_title": "Add us on WeChat",
+  "qr_text": "Scan the QR code to add Huizhong Wire Mesh on WeChat.",
+  "enquiry_title": "What to include in your enquiry",
+  "enquiry_items": [
+   "Product name or application",
+   "Wire diameter and mesh size",
+   "Panel or roll size and quantity",
+   "Surface finish (galvanized, PVC coated, Galfan, powder coated)",
+   "Destination port"
+  ]
+ },
+ "cases": {
+  "meta_title": "Case Studies | Huizhong Wire Mesh",
+  "meta_description": "Underground mining support mesh projects: rebar woven mesh, welded mesh, chain link mesh and support mesh installed in coal mine roadways.",
+  "h1": "Case Studies",
+  "intro": "Support mesh installed underground. The photos below show our mining support mesh in use in coal mine roadways and at the rock face.",
+  "items": {
+   "/cgal/2361.html": {
+    "name": "Steel Rebar Woven Support Mesh for Mining",
+    "caption": "Miners installing steel rebar woven support mesh on the roadway roof.",
+    "alt": "Miners installing steel rebar woven support mesh on a coal mine roadway roof"
+   },
+   "/cgal/2362.html": {
+    "name": "Steel Rebar Welded Mesh for Mining",
+    "caption": "Welded rebar support mesh supplied for coal mine roadway support.",
+    "alt": "Welded rebar mesh panels for mining support"
+   },
+   "/cgal/2363.html": {
+    "name": "Welded Rebar Support Mesh for Mining",
+    "caption": "Welded rebar mesh used as roadway support mesh underground.",
+    "alt": "Welded rebar support mesh for mining roadways"
+   },
+   "/cgal/2364.html": {
+    "name": "Chain Link Support Mesh for Mining",
+    "caption": "Chain link support mesh for coal mine roof and rib protection.",
+    "alt": "Chain link support mesh used in coal mine support"
+   },
+   "/cgal/2365.html": {
+    "name": "Chain Link Support Mesh in Roadway",
+    "caption": "Anchor hole drilling through chain link support mesh at the coal face.",
+    "alt": "Miner drilling an anchor hole through chain link support mesh underground"
+   },
+   "/cgal/2366.html": {
+    "name": "Mining Support Mesh - Roadway Protection",
+    "caption": "A supported mining roadway with service pipes running along the wall.",
+    "alt": "Coal mine roadway protected with support mesh and service pipes"
+   },
+   "/cgal/2367.html": {
+    "name": "Mining Support Mesh - Arched Roadway",
+    "caption": "Support mesh installed on the roof and sides of an arched roadway.",
+    "alt": "Arched mine roadway with support mesh installed on the roof and ribs"
+   },
+   "/cgal/2368.html": {
+    "name": "Mining Support Mesh - Rock Face Fixing",
+    "caption": "Workers fixing support mesh to the rock face underground.",
+    "alt": "Two miners fixing support mesh to the rock face in an underground mine"
+   },
+   "/cgal/2369.html": {
+    "name": "Mining Support Mesh - Underground Crew",
+    "caption": "Mine crew in a roadway protected by support mesh.",
+    "alt": "Mine crew standing in a roadway protected by support mesh"
+   }
+  }
+ },
+ "factory": {
+  "meta_title": "Inside Our Factory | Huizhong Wire Mesh",
+  "meta_description": "Photos from the Huizhong Wire Mesh workshop in Anping: mesh welding production lines, finished panels stacked for packing and panels moving along the line.",
+  "h1": "Inside Our Factory",
+  "intro": "Our workshop in Anping County: welding lines, finished panels and packing.",
+  "items": {
+   "/coyl/660.html": {
+    "name": "Welding Production Line",
+    "caption": "Mesh welding production line inside the workshop.",
+    "alt": "Blue mesh welding production line inside the Huizhong workshop"
+   },
+   "/coyl/661.html": {
+    "name": "Welded Mesh Coming Off the Line",
+    "caption": "Welded mesh panel coming off the welding line.",
+    "alt": "Welded wire mesh panel coming off the welding machine"
+   },
+   "/coyl/662.html": {
+    "name": "Multi-Point Welding Head",
+    "caption": "Multi-point welding head forming the mesh.",
+    "alt": "Multi-point welding head forming welded wire mesh panels"
+   },
+   "/coyl/663.html": {
+    "name": "Finished Panels Stacked for Packing",
+    "caption": "Finished welded mesh panels stacked ready for packing.",
+    "alt": "Finished welded wire mesh panels stacked on pallets ready for packing"
+   },
+   "/coyl/664.html": {
+    "name": "Mesh Panels in the Workshop",
+    "caption": "Stacks of welded wire mesh panels in the workshop.",
+    "alt": "Stacks of welded wire mesh panels inside the factory"
+   },
+   "/coyl/665.html": {
+    "name": "Panels on the Production Line",
+    "caption": "Mesh panels moving along the production line.",
+    "alt": "Welded mesh panels moving along the production line"
+   }
+  }
+ },
+ "faq": [
+  {
+   "q": "What are steel wire mesh panels used for?",
+   "a": "Steel wire mesh panels are used for wall reinforcement, floor heating, bridge deck paving, supermarket shelves, breeding enclosures, mine support and general barriers.",
+   "url": "/nnxd/150.html"
+  },
+  {
+   "q": "What types of coal mine support mesh do you make?",
+   "a": "Welded rebar mesh, diamond mesh, crimped woven mesh and warp-weft mesh, in wire diameters from 3.8 mm to 8 mm and mesh openings from 6 cm to 12 cm.",
+   "url": "/nnxd/158.html"
+  },
+  {
+   "q": "How are construction wire mesh panels installed?",
+   "a": "Panels are made in the factory to design drawings and laid on site, which is faster than manual tying. Panels can be stacked alternately front and back and packed on pallets for forklift handling.",
+   "url": "/jszc/145.html"
+  },
+  {
+   "q": "What should I check when buying construction wire mesh panels?",
+   "a": "Check the specification and spacing, the material specification, the wire diameter tolerance (within 0.2 mm), weld quality and packing, and choose a manufacturer with reliable production strength.",
+   "url": "/nnxd/156.html"
+  },
+  {
+   "q": "What is the difference between welded rebar mesh and manually tied mesh?",
+   "a": "Welded rebar mesh is made on automatic lines with controlled spacing and weld strength. Tests show it reduces road paving cracks by more than 75% and saves 50%-70% of tying labour.",
+   "url": "/nnxd/152.html"
+  },
+  {
+   "q": "What are the welding requirements for rebar mesh?",
+   "a": "Welded mesh is made from CRB 550 or CRB 510 rebar, bar diameter 4-14 mm, length up to 12 m, width up to 3.4 m, with longitudinal spacing of 100, 150 or 200 mm.",
+   "url": "/nnxd/151.html"
+  }
+ ]
+}

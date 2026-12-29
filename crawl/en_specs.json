@@ -1,0 +1,663 @@
+{
+ "series": {
+  "wpjl": {
+   "short": "Wire 0.8–8.0 mm · Mesh 25–200 mm · HDG / PVC",
+   "rows": {
+    "Wire diameter": "2.0 – 8.0 mm",
+    "Mesh opening": "25 × 25 – 200 × 200 mm",
+    "Material": "Low-carbon steel Q195/Q235, galvanized wire, stainless steel 304/316",
+    "Welding / weaving": "Automatic multi-point resistance welding",
+    "Surface finish": "Hot-dip galvanized, electro-galvanized, PVC coated, powder coated",
+    "Standard size": "1.0 × 2.0 m, 1.2 × 2.4 m, or cut to size",
+    "Packing": "Steel or wooden pallets, or as required"
+   },
+   "custom": [
+    "Wire diameter from 1.5 mm to 12 mm",
+    "Mesh opening from 12.5 × 12.5 mm up to 300 × 300 mm",
+    "Panels up to 2.4 × 3.0 m, or cut and bent to drawing",
+    "Folded edges, hooks and special shapes",
+    "Private-label packing and pallet marking"
+   ],
+   "stock_note": "Common sizes are produced in regular batches; confirm availability for your exact size with our sales team.",
+   "faq": [
+    {
+     "q": "What is the difference between welded wire mesh panels and rebar mesh panels?",
+     "a": "Welded wire mesh panels are made from low-carbon steel wire (typically 2–8 mm) for walls, slabs, floor heating and protection. Rebar mesh panels use CRB550/CRB510 ribbed rebar (4–14 mm) for road, bridge and structural reinforcement where higher strength is required."
+    },
+    {
+     "q": "What wire diameter tolerance do you hold?",
+     "a": "Wire diameter is controlled within ±0.2 mm. If your project requires a tighter tolerance or a specific standard, state it in the inquiry and we will confirm before production."
+    },
+    {
+     "q": "Can panels be supplied with folded edges or hooks?",
+     "a": "Yes. Edges can be folded, hooked or bent to your drawing, and panels can be cut to non-standard sizes."
+    }
+   ]
+  },
+  "kycp": {
+   "short": "Wire 2.0–8.0 mm · Made to drawing · Welded / woven",
+   "rows": {
+    "Wire diameter": "2.0 – 8.0 mm",
+    "Mesh opening": "50 × 50 – 150 × 150 mm",
+    "Material": "Low-carbon steel Q235, galvanized wire, stainless steel",
+    "Welding / weaving": "Welded, woven or chain-link — as specified",
+    "Surface finish": "Black (uncoated) or hot-dip galvanized",
+    "Standard size": "Made to drawing — panel size and shape to order",
+    "Packing": "Pallets or bundles"
+   },
+   "custom": [
+    "Panel size and shape made to your drawing",
+    "Welded, woven or chain-link construction to suit the roadway",
+    "Wire diameter and mesh opening to your support plan",
+    "Galvanized, black or coated finishes",
+    "Bundles or pallets for site handling"
+   ],
+   "stock_note": "Mining products are usually made to drawing; common welded and chain-link panels are kept in batch production.",
+   "faq": [
+    {
+     "q": "What mesh types are used for coal mine roadway support?",
+     "a": "Welded rebar mesh, welded wire mesh, chain link mesh, crimped woven mesh and composite screen panels. Welded rebar mesh is made on automatic lines with controlled spacing and weld strength."
+    },
+    {
+     "q": "What wire diameters and openings are typical for mining support mesh?",
+     "a": "Wire diameters from 3.8 mm to 8 mm and mesh openings from 60 mm to 120 mm are the common range for coal mine support mesh. Other sizes can be made to your support plan."
+    },
+    {
+     "q": "Do you supply accessories such as ladder beams and geogrid?",
+     "a": "Yes. Rebar ladder beams, mining geogrid, edge-wrapped crimped mesh and hexagonal mesh are part of the same mining series and can be shipped together."
+    }
+   ]
+  },
+  "hlwjl": {
+   "short": "Wire 3.0–5.0 mm · Panels 1.8–2.4 m high · HDG + powder",
+   "rows": {
+    "Wire diameter": "3.0 – 5.0 mm",
+    "Mesh opening": "50 × 100 – 75 × 150 mm",
+    "Material": "Galvanized steel wire (Q195/Q235 low-carbon steel)",
+    "Welding / weaving": "Welded mesh panels",
+    "Surface finish": "Hot-dip galvanized + powder coated",
+    "Standard size": "Panel 1.8 m high × 2.5–3.0 m wide (custom heights available)",
+    "Packing": "Pallets or bundles, with posts and accessories"
+   },
+   "custom": [
+    "Height, panel width and post spacing to project drawings",
+    "Wire diameter and mesh opening to specification",
+    "RAL powder-coat colours and custom designs",
+    "Matching posts, clamps, hinges and accessories",
+    "Private-label cartons and pallets"
+   ],
+   "stock_note": "Popular heights (1.2 m, 1.5 m, 1.8 m, 2.0 m) and standard colours are produced in batches; custom colours require a powder-coating run.",
+   "faq": [
+    {
+     "q": "Which fence type is best for my project?",
+     "a": "For highways and railways, 3D curved fence or welded mesh fence is common. For airports, prisons and high-security sites, 358 mesh (76.2 × 12.7 mm) with Y-posts is the usual choice. For gardens and estates, welded mesh, 3D fence or zinc-steel picket fence. For sports courts, chain link or welded mesh at 3–4.5 m."
+    },
+    {
+     "q": "What is the difference between 3D curved fence and double-wire fence?",
+     "a": "3D curved fence uses 3–5 mm wire with V-shaped bends for rigidity. Double-wire fence uses pairs of 5–6 mm wires welded to horizontal wires (6/5/6 or 8/6/8 mm) for higher impact resistance."
+    },
+    {
+     "q": "Do you supply posts and accessories with the fence?",
+     "a": "Yes. Posts, clamps, bolts, hinges and caps can be supplied with the panels as a complete set for installation."
+    }
+   ]
+  },
+  "dlw": {
+   "short": "Wire 2.0–4.0 mm · Mesh 60×80–100×120 mm · HDG / Galfan / PVC",
+   "rows": {
+    "Wire diameter": "2.0 – 4.0 mm",
+    "Mesh opening": "60 × 80 / 80 × 100 / 100 × 120 mm",
+    "Material": "Galvanized steel wire, Galfan wire, PVC-coated wire",
+    "Welding / weaving": "Double-twist hexagonal weaving",
+    "Surface finish": "Hot-dip galvanized (60–290 g/m²), Galfan (Zn-5%Al) or PVC coated",
+    "Standard size": "Boxes 1×1×1, 2×1×1, 3×1×1, 4×1×1 m; mattresses 2×1×0.17–0.3 m",
+    "Packing": "Bundles or pallets, folded for transport"
+   },
+   "custom": [
+    "Box and mattress sizes made to order",
+    "Wire diameter 2.0–4.0 mm and mesh type to specification",
+    "Zinc coating weight, Galfan or PVC to your standard",
+    "Lacing wire, stiffeners and diaphragms supplied together",
+    "Fold-down packing to save container space"
+   ],
+   "stock_note": "Standard box sizes (1×1×1 m, 2×1×1 m, 3×1×1 m) in common mesh types are produced regularly; mattresses and coated variants are made to order.",
+   "faq": [
+    {
+     "q": "Which gabion mesh size should I choose?",
+     "a": "60 × 80 mm is common for retaining walls and mattresses, 80 × 100 mm for general gabion boxes, and 100 × 120 mm for heavier stone fill or faster filling. See our guide on gabion mesh size and wire diameter for details."
+    },
+    {
+     "q": "Hot-dip galvanized, Galfan or PVC-coated gabion — which lasts longer?",
+     "a": "Galfan (Zn-5%Al) gives the longest life in aggressive environments, PVC coating adds abrasion and salt resistance where the coating stays intact, and hot-dip galvanized with adequate coating weight is the most economical choice for normal conditions."
+    },
+    {
+     "q": "Do you supply lacing wire and stiffeners with the boxes?",
+     "a": "Yes. Lacing wire, corner wires, diaphragms and stiffeners can be supplied matched to each order."
+    }
+   ]
+  },
+  "bpfhw": {
+   "short": "Rope 8–16 mm · Mesh 300 × 300 mm · Active / passive systems",
+   "rows": {
+    "Wire diameter": "Rope 8 – 16 mm",
+    "Mesh opening": "300 × 300 mm",
+    "Material": "Galvanized steel wire rope, anchor wire rope",
+    "Welding / weaving": "Knotted / ring net, factory or field assembled",
+    "Surface finish": "Hot-dip galvanized or Galfan coated",
+    "Standard size": "Made to design — panel size, rope diameter and anchors to drawing",
+    "Packing": "Rolls or bundles"
+   },
+   "custom": [
+    "System design and panel layout to site conditions",
+    "Rope diameter, mesh size and anchor spacing to drawing",
+    "Galvanized or Galfan finish to project standard",
+    "Accessories: anchors, support ropes, connecting clips",
+    "Batch packing and marking for site delivery"
+   ],
+   "stock_note": "Slope protection systems are engineered to each site; standard panels and accessories are produced in batches to drawing.",
+   "faq": [
+    {
+     "q": "What is the difference between active and passive rockfall protection?",
+     "a": "Active protection nets (SNS) lie against the slope and are anchored to it to stop loose rock from moving. Passive protection nets (ring nets) stand away from the slope and catch falling rock and debris."
+    },
+    {
+     "q": "What rope diameter is used for slope protection nets?",
+     "a": "Typically 8–16 mm rope for active nets and 16–22 mm rope for passive ring nets, with 300 × 300 mm mesh. Final sizes are set by the site design."
+    },
+    {
+     "q": "Do you provide system design?",
+     "a": "Send the site drawing, slope height and rock conditions. We can supply nets and accessories to your design, or work with your engineer on the layout."
+    }
+   ]
+  }
+ },
+ "products": {
+  "/wpjl/96.html": {
+   "short": "Wire 2.5–6.0 mm · Mesh 50–100 mm · 1×2 m / 2×3 m",
+   "rows": {
+    "Wire diameter": "2.5 – 6.0 mm",
+    "Mesh opening": "50×50, 100×100, 50×100 mm (other sizes to order)",
+    "Material": "Low-carbon steel wire Q195/Q235; stainless steel wire optional",
+    "Welding / weaving": "Automatic resistance welding",
+    "Surface finish": "Black (plain), electro-galvanized, hot-dip galvanized, PVC coated",
+    "Standard size": "1 × 2 m, 2 × 3 m, or custom to drawing",
+    "Packing": "Waterproof paper + plastic bag; palletized or loose-packed"
+   },
+   "standard": "GB/T 1499.3 / ASTM A185 (building mesh per manufacturer standard)",
+   "moq": "500 m² (trial order negotiable)",
+   "lead": "3–7 days after deposit for standard sizes; 7–15 days for custom",
+   "features": [
+    "For wall, floor slab and balcony reinforcement",
+    "Light weight, heat and sound insulation, seismic and water resistant, easy to install",
+    "Can increase usable floor area by about 10%–15%",
+    "Custom panel size, wire diameter and mesh opening to drawing"
+   ]
+  },
+  "/wpjl/102.html": {
+   "short": "Bar 6–12 mm · Spacing 100/150/200 mm · ASTM A185",
+   "rows": {
+    "Wire diameter": "Longitudinal / transverse bar 6 – 12 mm (types A12 / A14 / A16 / A18)",
+    "Mesh opening": "Spacing 100 / 150 / 200 mm",
+    "Material": "Cold-rolled ribbed rebar, hot-rolled ribbed rebar (HRB400), low-carbon steel wire",
+    "Welding / weaving": "Automatic resistance welding",
+    "Surface finish": "Black plain (embedded in concrete); galvanized optional",
+    "Standard size": "Panel width 2.0–2.4 m, length up to 3 m (custom lengths to order)",
+    "Packing": "Bound in bundles; loose-packed or palletized"
+   },
+   "standard": "GB/T 1499.3-2022, ASTM A185, BS 4483",
+   "moq": "1 batch (about 3–5 tons, negotiable)",
+   "lead": "3–7 days after deposit for standard sizes; 7–15 days for custom",
+   "features": [
+    "Rigid, elastic, uniform spacing, high weld strength",
+    "Improves crack and seismic resistance; saves about 30% rebar and cuts installation time by 50%–70%",
+    "For pavements, bridge decks, airport runways, tunnel lining, floor slabs, walls and floors"
+   ]
+  },
+  "/wpjl/2370.html": {
+   "short": "Wire 3.0–6.0 mm · Mesh 100/150 mm · Mining",
+   "rows": {
+    "Wire diameter": "3.0 – 6.0 mm",
+    "Mesh opening": "100×100, 150×150 mm",
+    "Material": "Low-carbon steel wire Q195/Q235",
+    "Welding / weaving": "Automatic resistance welding",
+    "Surface finish": "Black or galvanized",
+    "Standard size": "Custom to roadway support requirements",
+    "Packing": "Palletized or loose-packed"
+   },
+   "standard": "Ref. MT/T mining mesh standard and GB/T 1499.3",
+   "moq": "500 m² (negotiable)",
+   "lead": "3–7 days after deposit for standard sizes; 7–15 days for custom",
+   "features": [
+    "For coal-mine roadway support, rib and roof protection",
+    "Flat surface, firm welds, high precision and tight tolerance"
+   ]
+  },
+  "/wpjl/2371.html": {
+   "short": "Wire 1.5–4.0 mm (2 mm common) · Mesh 50–100 mm",
+   "rows": {
+    "Wire diameter": "1.5 – 4.0 mm (2.0 mm most common)",
+    "Mesh opening": "50×50, 60×60, 100×100, 50×100 mm",
+    "Material": "Black iron wire / drawn low-carbon steel wire",
+    "Welding / weaving": "Automatic resistance welding",
+    "Surface finish": "Black plain; galvanized optional",
+    "Standard size": "1 × 2 m (2 mm wire, 100 × 100 mm most common)",
+    "Packing": "Stacked and packed in waterproof wrapping"
+   },
+   "standard": "Manufacturer standard, ref. underfloor heating installation codes",
+   "moq": "500 m² (negotiable)",
+   "lead": "3–7 days after deposit for standard sizes; 7–15 days for custom",
+   "features": [
+    "Holds and protects heating pipes; reinforces insulation boards",
+    "Flat surface, strong welds, uniform openings, easy to transport"
+   ]
+  },
+  "/wpjl/2372.html": {
+   "short": "Wire 2.0–6.0 mm · Mesh 25–100 mm · EG / HDG",
+   "rows": {
+    "Wire diameter": "2.0 – 6.0 mm",
+    "Mesh opening": "25×25, 50×50, 50×100, 100×100 mm",
+    "Material": "Quality iron wire / galvanized wire (low-carbon steel)",
+    "Welding / weaving": "Automatic resistance welding",
+    "Surface finish": "Electro-galvanized, hot-dip galvanized",
+    "Standard size": "Panel size customizable",
+    "Packing": "Waterproof paper + plastic bag; palletized or loose-packed"
+   },
+   "standard": "Ref. ASTM A185 / GB/T 1499.3",
+   "moq": "500 m² (negotiable)",
+   "lead": "3–7 days after deposit for standard sizes; 7–15 days for custom",
+   "features": [
+    "Corrosion resistant, sturdy structure, strong protection",
+    "For industry, agriculture, farming, machine guards, garden fencing, poultry cages and decoration"
+   ]
+  },
+  "/wpjl/2373.html": {
+   "short": "Wire 3.0–6.0 mm · PVC/PE coated 0.5–1 mm · 5 colours",
+   "rows": {
+    "Wire diameter": "3.0 – 6.0 mm",
+    "Mesh opening": "50×50, 50×100, 100×100 mm",
+    "Material": "Quality iron wire / galvanized iron wire",
+    "Welding / weaving": "Automatic resistance welding",
+    "Surface finish": "PVC/PE powder dip coating (double protection), coating about 0.5–1 mm; colours: dark green, grass blue, black, red, yellow",
+    "Standard size": "Panel size customizable",
+    "Packing": "Waterproof film + pallet"
+   },
+   "standard": "Manufacturer standard, ref. relevant ASTM fence mesh standards",
+   "moq": "300 m² (negotiable)",
+   "lead": "3–7 days after deposit for standard sizes; 7–15 days for custom",
+   "features": [
+    "Strong adhesion, anti-rust and corrosion resistant, fade resistant, UV stable, vivid colour",
+    "For supermarket shelves, indoor/outdoor decoration, poultry farming, villa and community fencing"
+   ]
+  },
+  "/wpjl/2374.html": {
+   "short": "Wire 0.8–4.0 mm · 1/2″, 1″, 2″ · Rolls 1 × 10/30 m",
+   "rows": {
+    "Wire diameter": "0.8 – 4.0 mm",
+    "Mesh opening": "1/2″, 1″, 2″ (12.7 / 25.4 / 50.8 mm)",
+    "Material": "Quality low-carbon steel wire",
+    "Welding / weaving": "Automatic resistance welding",
+    "Surface finish": "Electro-galvanized, hot-dip galvanized, PVC coated, black wire",
+    "Standard size": "Rolls: 1 m wide × 10 m or 30 m (other widths to order)",
+    "Packing": "Rolled, in plastic bag / roll packing"
+   },
+   "standard": "ASTM A185; manufacturer standard",
+   "moq": "500 m² (or per roll, negotiable)",
+   "lead": "3–7 days after deposit for standard sizes; 7–15 days for custom",
+   "features": [
+    "Flat surface, uniform mesh, firm welds, weather and corrosion resistant",
+    "For plastering backing, insulation crack control, farming, protection and screening"
+   ]
+  },
+  "/wpjl/2375.html": {
+   "short": "SS 201–316L · Wire 1.5–5.0 mm · Mesh 25–100 mm",
+   "rows": {
+    "Wire diameter": "1.5 – 5.0 mm",
+    "Mesh opening": "25×25, 50×50, 100×100 mm",
+    "Material": "Stainless steel 201, 202, 304, 304L, 316, 316L",
+    "Welding / weaving": "Automatic resistance welding",
+    "Surface finish": "Natural stainless finish (polished / brushed); no galvanizing",
+    "Standard size": "Customizable",
+    "Packing": "Moisture-proof film + pallet"
+   },
+   "standard": "ASTM A580 (stainless steel wire); manufacturer standard",
+   "moq": "100 m² (negotiable)",
+   "lead": "3–7 days after deposit for standard sizes; 7–15 days for custom",
+   "features": [
+    "Anti-corrosion and oxidation resistant, firm welds, high tensile strength, bright surface",
+    "For equipment protection in mining, petroleum, chemical, food, pharmaceutical and machinery industries"
+   ]
+  },
+  "/kycp/2376.html": {
+   "short": "Wire 3.8–8.0 mm · Mesh 60–120 mm",
+   "rows": {
+    "Wire diameter": "3.8 – 8.0 mm",
+    "Mesh opening": "60 × 60 – 120 × 120 mm",
+    "Welding / weaving": "Welded mesh panels"
+   }
+  },
+  "/kycp/2377.html": {
+   "short": "Wire 3.0–5.0 mm · Chain link",
+   "rows": {
+    "Wire diameter": "3.0 – 5.0 mm",
+    "Mesh opening": "50 × 50 – 100 × 100 mm",
+    "Welding / weaving": "Chain link (diamond) woven",
+    "Surface finish": "Hot-dip galvanized or PVC coated"
+   }
+  },
+  "/kycp/2378.html": {
+   "short": "Wire 3.8–8.0 mm · Mesh 60–120 mm",
+   "rows": {
+    "Wire diameter": "3.8 – 8.0 mm",
+    "Mesh opening": "60 × 60 – 120 × 120 mm",
+    "Welding / weaving": "Welded or woven"
+   }
+  },
+  "/kycp/2379.html": {
+   "short": "Wire 3.0–6.0 mm · PU coated",
+   "rows": {
+    "Wire diameter": "3.0 – 6.0 mm",
+    "Mesh opening": "20 × 20 – 100 × 100 mm",
+    "Welding / weaving": "Welded screen panel",
+    "Surface finish": "Polyurethane coated (anti-clogging)"
+   }
+  },
+  "/kycp/2380.html": {
+   "short": "Wire 3.0–6.0 mm · Edges wrapped",
+   "rows": {
+    "Wire diameter": "3.0 – 6.0 mm",
+    "Mesh opening": "10 × 10 – 50 × 50 mm",
+    "Welding / weaving": "Crimped woven, edges wrapped",
+    "Surface finish": "Galvanized or as specified"
+   }
+  },
+  "/kycp/2381.html": {
+   "short": "PP/HDPE · Mesh 30–40 mm · Rolls",
+   "rows": {
+    "Wire diameter": "Not applicable (geogrid)",
+    "Mesh opening": "30 × 30 – 40 × 40 mm",
+    "Material": "PP / HDPE",
+    "Welding / weaving": "Biaxially stretched geogrid",
+    "Surface finish": "Black, UV stabilised",
+    "Standard size": "Rolls 2–4 m wide × 50 m",
+    "Packing": "Rolls"
+   }
+  },
+  "/kycp/2382.html": {
+   "short": "Wire 2.0–4.0 mm · Hexagonal",
+   "rows": {
+    "Wire diameter": "2.0 – 4.0 mm",
+    "Mesh opening": "50 × 50 – 100 × 100 mm",
+    "Welding / weaving": "Double-twist hexagonal weaving",
+    "Surface finish": "Hot-dip galvanized or PVC coated"
+   }
+  },
+  "/kycp/2383.html": {
+   "short": "Main bar 8–16 mm · Width 300–600 mm",
+   "rows": {
+    "Wire diameter": "Main bar 8 – 16 mm, cross bar 6 – 12 mm",
+    "Mesh opening": "Width 300 – 600 mm, length to order",
+    "Material": "Rebar / low-carbon steel",
+    "Welding / weaving": "Welded ladder beam",
+    "Surface finish": "Black or galvanized"
+   }
+  },
+  "/kycp/2421.html": {
+   "short": "Wire 2.0–6.0 mm · Crimped woven",
+   "rows": {
+    "Wire diameter": "2.0 – 6.0 mm",
+    "Mesh opening": "10 × 10 – 50 × 50 mm",
+    "Welding / weaving": "Crimped woven",
+    "Surface finish": "Galvanized or black"
+   }
+  },
+  "/kycp/2422.html": {
+   "short": "Wire 3.0–8.0 mm · Woven / welded",
+   "rows": {
+    "Wire diameter": "3.0 – 8.0 mm",
+    "Mesh opening": "50 × 50 – 150 × 150 mm",
+    "Welding / weaving": "Woven or welded",
+    "Surface finish": "Black or galvanized"
+   }
+  },
+  "/hlwjl/2393.html": {
+   "short": "Wire 2.0–4.0 mm · Height 0.8–1.5 m",
+   "rows": {
+    "Wire diameter": "2.0 – 4.0 mm",
+    "Mesh opening": "50 × 100 – 75 × 150 mm",
+    "Standard size": "0.8–1.5 m high × 2.0–2.5 m wide"
+   }
+  },
+  "/hlwjl/2394.html": {
+   "short": "Wire 1.8–2.8 mm · Rolls 50–100 m",
+   "rows": {
+    "Wire diameter": "1.8 – 2.8 mm",
+    "Mesh opening": "Horizontal wire spacing 100 – 300 mm",
+    "Welding / weaving": "Hinge-joint woven netting",
+    "Surface finish": "Hot-dip galvanized",
+    "Standard size": "Rolls 50–100 m, height 0.8–1.5 m"
+   }
+  },
+  "/hlwjl/2395.html": {
+   "short": "Wire 1.6–2.8 mm · Rolls 200–400 m",
+   "rows": {
+    "Wire diameter": "1.6 – 2.8 mm",
+    "Mesh opening": "Barb spacing 75 – 150 mm",
+    "Welding / weaving": "Twisted barbed wire (2 or 4 points)",
+    "Surface finish": "Electro / hot-dip galvanized or PVC",
+    "Standard size": "Rolls 200–400 m, 2–5 strands",
+    "Packing": "Coils"
+   }
+  },
+  "/hlwjl/2396.html": {
+   "short": "Wire 3.0–5.0 mm · Height 1.8–2.4 m",
+   "rows": {
+    "Wire diameter": "3.0 – 5.0 mm",
+    "Mesh opening": "50 × 200 mm (3D) or 75 × 150 mm",
+    "Standard size": "Height 1.8–2.4 m, post spacing 3.0 m"
+   }
+  },
+  "/hlwjl/2397.html": {
+   "short": "Wire 1.8–4.0 mm · Mesh 40–100 mm",
+   "rows": {
+    "Wire diameter": "1.8 – 4.0 mm",
+    "Mesh opening": "40 × 40 – 100 × 100 mm",
+    "Welding / weaving": "Chain link woven",
+    "Surface finish": "Hot-dip galvanized, electro-galvanized or PVC coated",
+    "Standard size": "Rolls 1.0–4.0 m high × 25 m",
+    "Packing": "Rolls + posts"
+   }
+  },
+  "/hlwjl/2398.html": {
+   "short": "358 mesh 76.2 × 12.7 mm · Height 2.4–4 m",
+   "rows": {
+    "Wire diameter": "3.0 – 4.0 mm",
+    "Mesh opening": "76.2 × 12.7 mm (358 mesh)",
+    "Welding / weaving": "358 anti-climb welded mesh",
+    "Standard size": "Height 2.4–4.0 m with Y-posts"
+   }
+  },
+  "/hlwjl/2399.html": {
+   "short": "Wire 2.5–4.0 mm · Height 3–4.5 m",
+   "rows": {
+    "Wire diameter": "2.5 – 4.0 mm",
+    "Mesh opening": "45 × 45 – 50 × 50 mm",
+    "Welding / weaving": "Chain link or welded",
+    "Standard size": "Height 3.0–4.5 m"
+   }
+  },
+  "/hlwjl/2400.html": {
+   "short": "Wire 3.0–5.0 mm · Mesh 50 × 200 mm",
+   "rows": {
+    "Wire diameter": "3.0 – 5.0 mm",
+    "Mesh opening": "50 × 200 mm",
+    "Standard size": "1.8 m high × 3.0 m wide (also 1.53 / 2.0 / 2.5 m high)"
+   }
+  },
+  "/hlwjl/2384.html": {
+   "short": "Double wire 6/5/6 or 8/6/8 mm",
+   "rows": {
+    "Wire diameter": "5.0 – 6.0 mm (6/5/6 or 8/6/8 mm)",
+    "Mesh opening": "50 × 200 mm"
+   }
+  },
+  "/hlwjl/2385.html": {
+   "short": "Wire 3.0–5.0 mm · Height 1.8–2.4 m",
+   "rows": {
+    "Wire diameter": "3.0 – 5.0 mm",
+    "Mesh opening": "50 × 200 mm or 75 × 150 mm",
+    "Standard size": "Height 1.8–2.4 m"
+   }
+  },
+  "/hlwjl/2386.html": {
+   "short": "W-beam 310 × 85 mm · HDG",
+   "rows": {
+    "Wire diameter": "W-beam 310 × 85 mm, thickness 2.5–4.0 mm",
+    "Mesh opening": "Not applicable (guardrail beam)",
+    "Material": "Galvanized steel",
+    "Welding / weaving": "Roll-formed and assembled",
+    "Surface finish": "Hot-dip galvanized",
+    "Standard size": "Post 114 mm, beam length 2.0–4.3 m",
+    "Packing": "Bundles"
+   }
+  },
+  "/hlwjl/2387.html": {
+   "short": "Zinc-steel · Height 1.2–2.0 m",
+   "rows": {
+    "Wire diameter": "Zinc-steel picket 0.8 – 1.5 mm thick",
+    "Mesh opening": "Picket spacing 100 – 120 mm",
+    "Welding / weaving": "Assembled / welded zinc-steel",
+    "Standard size": "Height 1.2–2.0 m"
+   }
+  },
+  "/hlwjl/2388.html": {
+   "short": "Height 1.2 m · Yellow / red powder coated",
+   "rows": {
+    "Wire diameter": "Frame 20 × 30 mm, mesh wire 3.0–4.0 mm",
+    "Mesh opening": "50 × 50 mm",
+    "Welding / weaving": "Welded frame + mesh",
+    "Surface finish": "Powder coated (yellow / red / white) or galvanized",
+    "Standard size": "1.2 m high × 2.0 m wide"
+   }
+  },
+  "/hlwjl/2389.html": {
+   "short": "Wire 3.0–5.0 mm · Height 2–2.5 m",
+   "rows": {
+    "Wire diameter": "3.0 – 5.0 mm",
+    "Mesh opening": "50 × 200 mm",
+    "Standard size": "Height 2.0–2.5 m, panel 2.0–3.0 m wide"
+   }
+  },
+  "/hlwjl/2390.html": {
+   "short": "358 / welded mesh · Height 2.5–3.0 m",
+   "rows": {
+    "Wire diameter": "3.0 – 5.0 mm",
+    "Mesh opening": "76.2 × 12.7 mm (358) or 50 × 100 mm",
+    "Standard size": "Height 2.5–3.0 m (razor wire optional)"
+   }
+  },
+  "/hlwjl/2391.html": {
+   "short": "Wire 2.0–3.0 mm · Height 1.0–2.5 m",
+   "rows": {
+    "Wire diameter": "2.0 – 3.0 mm",
+    "Mesh opening": "50 × 50 – 100 × 100 mm",
+    "Material": "Stainless steel or galvanized steel",
+    "Standard size": "Panel height 1.0–2.5 m"
+   }
+  },
+  "/hlwjl/2392.html": {
+   "short": "Wire 2.0–3.0 mm · Width 0.7–1.0 m",
+   "rows": {
+    "Wire diameter": "2.0 – 3.0 mm",
+    "Mesh opening": "40 × 40 – 100 × 100 mm",
+    "Standard size": "Width 0.7–1.0 m, roll or panel"
+   }
+  },
+  "/dlw/2408.html": {
+   "short": "Double-twist mesh · Rolls",
+   "rows": {
+    "Standard size": "Rolls 1–4 m wide × 25–50 m"
+   }
+  },
+  "/dlw/2409.html": {
+   "short": "Wire 2.7–4.0 mm · Box 1–4 m",
+   "rows": {
+    "Wire diameter": "2.7 – 4.0 mm"
+   }
+  },
+  "/dlw/2410.html": {
+   "short": "Wire 2.0–4.0 mm · HDG 60–290 g/m²",
+   "rows": {
+    "Surface finish": "Hot-dip galvanized (60–290 g/m² as specified)"
+   }
+  },
+  "/dlw/2411.html": {
+   "short": "Wire 2.7–4.0 mm · Baskets 1×1×1 m",
+   "rows": {
+    "Wire diameter": "2.7 – 4.0 mm"
+   }
+  },
+  "/dlw/2412.html": {
+   "short": "Wire 2.0–3.0 mm · Thickness 0.17–0.30 m",
+   "rows": {
+    "Wire diameter": "2.0 – 3.0 mm",
+    "Mesh opening": "60 × 80 mm",
+    "Standard size": "2 × 1 m, 3 × 2 m, 6 × 2 m; thickness 0.17 / 0.23 / 0.30 m"
+   }
+  },
+  "/dlw/2413.html": {
+   "short": "Wire 2.0–4.0 mm · Zinc 60–290 g/m²",
+   "rows": {
+    "Surface finish": "Hot-dip galvanized, zinc coating 60–290 g/m²"
+   }
+  },
+  "/dlw/2414.html": {
+   "short": "Wire 2.7–4.0 mm + PVC · Grey / green",
+   "rows": {
+    "Wire diameter": "2.7 – 4.0 mm core + 0.4–0.6 mm PVC",
+    "Surface finish": "PVC coated over galvanized wire (grey / green / black)"
+   }
+  },
+  "/dlw/2415.html": {
+   "short": "Galfan Zn-5%Al · 240–290 g/m²",
+   "rows": {
+    "Wire diameter": "2.7 – 4.0 mm",
+    "Surface finish": "Galfan (Zn-5%Al mischmetal) coating, 240–290 g/m²"
+   }
+  },
+  "/bpfhw/2416.html": {
+   "short": "Rope 8–16 mm · Mesh 300 × 300 mm",
+   "rows": {}
+  },
+  "/bpfhw/2417.html": {
+   "short": "Active system · Rope 8–16 mm",
+   "rows": {
+    "Wire diameter": "Rope 8 – 16 mm, support rope 16 mm"
+   }
+  },
+  "/bpfhw/2418.html": {
+   "short": "Flexible net · Mesh 200–300 mm",
+   "rows": {
+    "Mesh opening": "300 × 300 mm or 200 × 200 mm"
+   }
+  },
+  "/bpfhw/2419.html": {
+   "short": "Passive ring net · Rope 16–22 mm",
+   "rows": {
+    "Wire diameter": "Rope 16 – 22 mm",
+    "Mesh opening": "Ring net, 300 mm rings"
+   }
+  },
+  "/bpfhw/2420.html": {
+   "short": "Ring 300 mm · Rope 16 mm",
+   "rows": {
+    "Wire diameter": "Rope 16 mm",
+    "Mesh opening": "Ring diameter 300 mm"
+   }
+  }
+ },
+ "defaults": {
+  "standard": "Manufacturer standard — tell us the standard your project requires (e.g. ASTM A185, BS 4483, EN 10223-7)",
+  "moq": "Negotiable — tell us the quantity; trial orders and mixed containers are welcome",
+  "lead": "3–7 days after deposit for standard sizes; 7–15 days for custom"
+ }
+}

@@ -1,0 +1,117 @@
+# Huizhong Wire Mesh - Apache .htaccess (only if hosted on Apache; Cloudflare Pages uses _redirects + _headers)
+# 1) 301 redirects from the first-draft URLs
+<IfModule mod_alias.c>
+Redirect 301 /hlwjl/2393.html /products/fencing/lawn-fencing/
+Redirect 301 /hlwjl/2394.html /products/fencing/grassland-fence-netting/
+Redirect 301 /hlwjl/2395.html /products/fencing/barbed-wire-fence/
+Redirect 301 /hlwjl/2396.html /products/fencing/highway-fence/
+Redirect 301 /hlwjl/2397.html /products/fencing/chain-link-fence/
+Redirect 301 /hlwjl/2398.html /products/fencing/prison-fence-y-post-security-fence/
+Redirect 301 /hlwjl/2399.html /products/fencing/sports-court-fence/
+Redirect 301 /hlwjl/2400.html /products/fencing/3d-curved-fence/
+Redirect 301 /hlwjl/2384.html /products/fencing/double-wire-fence/
+Redirect 301 /hlwjl/2385.html /products/fencing/railway-fence/
+Redirect 301 /hlwjl/2386.html /products/fencing/municipal-road-guardrail/
+Redirect 301 /hlwjl/2387.html /products/fencing/zinc-steel-residential-fence/
+Redirect 301 /hlwjl/2388.html /products/fencing/foundation-pit-guardrail/
+Redirect 301 /hlwjl/2389.html /products/fencing/workshop-partition-fence/
+Redirect 301 /hlwjl/2390.html /products/fencing/airport-fence/
+Redirect 301 /hlwjl/2391.html /products/fencing/bridge-anti-throw-net/
+Redirect 301 /hlwjl/2392.html /products/fencing/highway-anti-glare-mesh/
+Redirect 301 /bpfhw/2416.html /products/slope-protection/slope-protection-net/
+Redirect 301 /bpfhw/2417.html /products/slope-protection/active-rockfall-protection-net/
+Redirect 301 /bpfhw/2418.html /products/slope-protection/flexible-slope-protection-net/
+Redirect 301 /bpfhw/2419.html /products/slope-protection/passive-rockfall-protection-net/
+Redirect 301 /bpfhw/2420.html /products/slope-protection/ring-net/
+Redirect 301 /wpjl/2370.html /products/welded-wire-mesh-panels/mining-welded-wire-mesh-panel/
+Redirect 301 /wpjl/2371.html /products/welded-wire-mesh-panels/floor-heating-wire-mesh-panel/
+Redirect 301 /wpjl/2372.html /products/welded-wire-mesh-panels/galvanized-wire-mesh-panel/
+Redirect 301 /wpjl/2373.html /products/welded-wire-mesh-panels/pvc-coated-wire-mesh-panel/
+Redirect 301 /wpjl/2374.html /products/welded-wire-mesh-panels/welded-wire-mesh/
+Redirect 301 /wpjl/2375.html /products/welded-wire-mesh-panels/stainless-steel-wire-mesh-panel/
+Redirect 301 /kycp/2376.html /products/mining-products/mining-support-mesh/
+Redirect 301 /kycp/2377.html /products/mining-products/mining-chain-link-mesh/
+Redirect 301 /kycp/2378.html /products/mining-products/coal-mine-support-mesh/
+Redirect 301 /kycp/2379.html /products/mining-products/polyurethane-coated-steel-wire-screen/
+Redirect 301 /kycp/2380.html /products/mining-products/edge-wrapped-crimped-wire-mesh-for-mining/
+Redirect 301 /kycp/2381.html /products/mining-products/mining-geogrid/
+Redirect 301 /kycp/2382.html /products/mining-products/high-strength-hexagonal-wire-mesh-for-mining/
+Redirect 301 /kycp/2383.html /products/mining-products/rebar-ladder-beam-for-mining/
+Redirect 301 /kycp/2421.html /products/mining-products/crimped-woven-wire-mesh-for-mining/
+Redirect 301 /kycp/2422.html /products/mining-products/woven-and-welded-wire-mesh-for-mining/
+Redirect 301 /cgal/2361.html /cases/steel-rebar-woven-support-mesh-for-mining/
+Redirect 301 /cgal/2362.html /cases/steel-rebar-welded-mesh-for-mining/
+Redirect 301 /cgal/2363.html /cases/welded-rebar-support-mesh-for-mining/
+Redirect 301 /cgal/2364.html /cases/chain-link-support-mesh-for-mining/
+Redirect 301 /cgal/2365.html /cases/chain-link-support-mesh-in-roadway/
+Redirect 301 /cgal/2366.html /cases/mining-support-mesh-roadway-protection/
+Redirect 301 /cgal/2367.html /cases/mining-support-mesh-arched-roadway/
+Redirect 301 /cgal/2368.html /cases/mining-support-mesh-rock-face-fixing/
+Redirect 301 /cgal/2369.html /cases/mining-support-mesh-underground-crew/
+Redirect 301 /wpjl/102.html /products/welded-wire-mesh-panels/welded-rebar-mesh-panel/
+Redirect 301 /dlw/2408.html /products/gabion/gabion-mesh/
+Redirect 301 /dlw/2409.html /products/gabion/gabion-box/
+Redirect 301 /dlw/2410.html /products/gabion/galvanized-wire-gabion/
+Redirect 301 /dlw/2411.html /products/gabion/gabion-basket/
+Redirect 301 /dlw/2412.html /products/gabion/reno-mattress/
+Redirect 301 /dlw/2413.html /products/gabion/galvanized-gabion/
+Redirect 301 /dlw/2414.html /products/gabion/pvc-coated-gabion/
+Redirect 301 /dlw/2415.html /products/gabion/galfan-gabion/
+Redirect 301 /nnxd/150.html /blog/advantages-and-uses-of-steel-wire-mesh-panels/
+Redirect 301 /nnxd/158.html /blog/what-types-of-coal-mine-support-mesh-are-there/
+Redirect 301 /nnxd/157.html /blog/applications-of-construction-wire-mesh-panels-in-building-projects/
+Redirect 301 /nnxd/156.html /blog/what-to-look-for-when-buying-construction-wire-mesh-panels/
+Redirect 301 /nnxd/152.html /blog/five-quality-points-of-construction-wire-mesh-panels/
+Redirect 301 /nnxd/151.html /blog/welding-requirements-and-advantages-of-rebar-mesh-panels/
+Redirect 301 /jszc/145.html /blog/installation-features-of-construction-wire-mesh-panels/
+Redirect 301 /jszc/144.html /blog/welded-wire-mesh-panels-a-basic-introduction-and-4-practical-tips/
+Redirect 301 /jszc/155.html /blog/features-of-construction-rebar-mesh-panels/
+Redirect 301 /jszc/154.html /blog/common-problems-in-floor-heating-mesh-installation/
+Redirect 301 /jszc/153.html /blog/factors-to-consider-when-installing-construction-wire-mesh-panels/
+Redirect 301 /coyl/660.html /factory/
+Redirect 301 /coyl/661.html /factory/
+Redirect 301 /coyl/662.html /factory/
+Redirect 301 /coyl/663.html /factory/
+Redirect 301 /coyl/664.html /factory/
+Redirect 301 /coyl/665.html /factory/
+Redirect 301 /wpjl/96.html /products/welded-wire-mesh-panels/construction-welded-wire-mesh-panel/
+Redirect 301 /jszc/69.html /blog/fence-installation-and-technical-standards/
+Redirect 301 /jszc/68.html /blog/advantages-of-3d-curved-fences-in-use/
+Redirect 301 /jszc/67.html /blog/types-of-residential-fence-and-their-features/
+Redirect 301 /qyjs.html /about/
+Redirect 301 /ljwm.html /contact/
+Redirect 301 /hlwjl/ /products/fencing/
+Redirect 301 /bpfhw/ /products/slope-protection/
+Redirect 301 /cpzs/ /products/
+Redirect 301 /jszc/ /blog/
+Redirect 301 /nnxd/ /blog/
+Redirect 301 /cgal/ /cases/
+Redirect 301 /coyl/ /factory/
+Redirect 301 /wpjl/ /products/welded-wire-mesh-panels/
+Redirect 301 /kycp/ /products/mining-products/
+Redirect 301 /dlw/ /products/gabion/
+</IfModule>
+
+ErrorDocument 404 /404.html
+
+# 2) Compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+# 3) Browser caching (images/fonts 1 year, css/js 1 month)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType application/pdf "access plus 1 month"
+</IfModule>
+
+# 4) Protect the inquiry log
+<Files "inquiry-log.csv">
+  Require all denied
+</Files>

@@ -1,0 +1,18 @@
+# ---- local-only / private (never commit) ----
+.workbuddy-ai/
+.workbuddy/
+.wbapp_*
+crawl/admin_config.json
+crawl/_backup/
+crawl/_build_site_v1.py.bak
+generated-images/
+node_modules/
+.wrangler/
+~$*
+*.tmp
+__pycache__/
+
+# ---- internal working documents (kept on the local disk only) ----
+同行英文站*.md
+惠中官网*
+惠中英文独立站搭建方案.md

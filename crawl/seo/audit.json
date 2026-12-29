@@ -1,0 +1,1925 @@
+{
+ "anyangwirecloth.com": {
+  "domain": "anyangwirecloth.com",
+  "group": "cn",
+  "home": "https://www.anyangwirecloth.com/",
+  "status": 200,
+  "final_url": "https://www.anyangwirecloth.com/",
+  "ttfb_s": 5.97,
+  "html_kb": 127.4,
+  "gzip": true,
+  "homepage": {
+   "title": "Anping County Anyang Wire Mesh Co., Ltd.",
+   "title_len": 40,
+   "desc": "Anyang Wire Mesh, 23-year-old original manufacturer of metal wire mesh, full CNC production + one-stop supply of global wire mesh products",
+   "desc_len": 138,
+   "h1_count": 0,
+   "h1": "",
+   "h2_count": 8,
+   "h2_sample": [
+    "Recommended Products",
+    "Enterprise strength",
+    "Official Video",
+    "Recommended Cases",
+    "Recommended News",
+    "FAQ"
+   ],
+   "canonical": "www.anyangwirecloth.com/",
+   "hreflang": [
+    [
+     "zh",
+     "//zh.anyangwirecloth.com/"
+    ],
+    [
+     "en",
+     "//www.anyangwirecloth.com/"
+    ],
+    [
+     "hi",
+     "//hi.anyangwirecloth.com/"
+    ],
+    [
+     "es",
+     "//es.anyangwirecloth.com/"
+    ],
+    [
+     "ar",
+     "//ar.anyangwirecloth.com/"
+    ],
+    [
+     "fr",
+     "//fr.anyangwirecloth.com/"
+    ],
+    [
+     "bn",
+     "//bn.anyangwirecloth.com/"
+    ],
+    [
+     "ru",
+     "//ru.anyangwirecloth.com/"
+    ],
+    [
+     "pt",
+     "//pt.anyangwirecloth.com/"
+    ],
+    [
+     "id",
+     "//id.anyangwirecloth.com/"
+    ],
+    [
+     "de",
+     "//de.anyangwirecloth.com/"
+    ],
+    [
+     "ja",
+     "//ja.anyangwirecloth.com/"
+    ],
+    [
+     "ur",
+     "//ur.anyangwirecloth.com/"
+    ],
+    [
+     "vi",
+     "//vi.anyangwirecloth.com/"
+    ],
+    [
+     "tr",
+     "//tr.anyangwirecloth.com/"
+    ],
+    [
+     "ko",
+     "//ko.anyangwirecloth.com/"
+    ],
+    [
+     "fa",
+     "//fa.anyangwirecloth.com/"
+    ],
+    [
+     "th",
+     "//th.anyangwirecloth.com/"
+    ],
+    [
+     "it",
+     "//it.anyangwirecloth.com/"
+    ],
+    [
+     "tl",
+     "//tl.anyangwirecloth.com/"
+    ],
+    [
+     "uk",
+     "//uk.anyangwirecloth.com/"
+    ],
+    [
+     "pl",
+     "//pl.anyangwirecloth.com/"
+    ],
+    [
+     "uz",
+     "//uz.anyangwirecloth.com/"
+    ],
+    [
+     "my",
+     "//my.anyangwirecloth.com/"
+    ],
+    [
+     "ms",
+     "//ms.anyangwirecloth.com/"
+    ],
+    [
+     "nl",
+     "//nl.anyangwirecloth.com/"
+    ],
+    [
+     "ro",
+     "//ro.anyangwirecloth.com/"
+    ],
+    [
+     "km",
+     "//km.anyangwirecloth.com/"
+    ],
+    [
+     "el",
+     "//el.anyangwirecloth.com/"
+    ],
+    [
+     "hu",
+     "//hu.anyangwirecloth.com/"
+    ],
+    [
+     "cs",
+     "//cs.anyangwirecloth.com/"
+    ],
+    [
+     "sv",
+     "//sv.anyangwirecloth.com/"
+    ],
+    [
+     "ca",
+     "//ca.anyangwirecloth.com/"
+    ],
+    [
+     "bg",
+     "//bg.anyangwirecloth.com/"
+    ],
+    [
+     "sr",
+     "//sr.anyangwirecloth.com/"
+    ],
+    [
+     "he",
+     "//he.anyangwirecloth.com/"
+    ],
+    [
+     "da",
+     "//da.anyangwirecloth.com/"
+    ],
+    [
+     "hr",
+     "//hr.anyangwirecloth.com/"
+    ],
+    [
+     "bs",
+     "//bs.anyangwirecloth.com/"
+    ],
+    [
+     "fi",
+     "//fi.anyangwirecloth.com/"
+    ],
+    [
+     "no",
+     "//no.anyangwirecloth.com/"
+    ],
+    [
+     "sk",
+     "//sk.anyangwirecloth.com/"
+    ],
+    [
+     "lt",
+     "//lt.anyangwirecloth.com/"
+    ],
+    [
+     "lv",
+     "//lv.anyangwirecloth.com/"
+    ],
+    [
+     "sl",
+     "//sl.anyangwirecloth.com/"
+    ],
+    [
+     "et",
+     "//et.anyangwirecloth.com/"
+    ],
+    [
+     "cy",
+     "//cy.anyangwirecloth.com/"
+    ],
+    [
+     "mt",
+     "//mt.anyangwirecloth.com/"
+    ]
+   ],
+   "hreflang_langs": [
+    "ar",
+    "bg",
+    "bn",
+    "bs",
+    "ca",
+    "cs",
+    "cy",
+    "da",
+    "de",
+    "el",
+    "en",
+    "es",
+    "et",
+    "fa",
+    "fi",
+    "fr",
+    "he",
+    "hi",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "km",
+    "ko",
+    "lt",
+    "lv",
+    "ms",
+    "mt",
+    "my",
+    "nl",
+    "no",
+    "pl",
+    "pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tl",
+    "tr",
+    "uk",
+    "ur",
+    "uz",
+    "vi",
+    "zh"
+   ],
+   "og": [],
+   "twitter": [],
+   "jsonld_types": [],
+   "has_viewport": true,
+   "img_count": 90,
+   "img_noalt": 3,
+   "img_lazy": 0,
+   "video_tags": 1,
+   "iframes": 1,
+   "iframe_src": [
+    "https://www.googletagmanager.com/ns.html?id=GTM-5Z589CC4"
+   ],
+   "links": 120,
+   "social": {
+    "tiktok": 1,
+    "facebook": 1,
+    "instagram": 1,
+    "youtube": 1,
+    "linkedin": 1,
+    "whatsapp": 2
+   },
+   "has_whatsapp": true,
+   "ext_scripts": 8,
+   "wp": false,
+   "shopify": false,
+   "words": 1139,
+   "chars": 126739,
+   "lang_attr": "en",
+   "generator": "",
+   "lang_links": []
+  },
+  "root": "https://www.anyangwirecloth.com",
+  "sitemap": {
+   "robots": "User-agent: *\nDisallow:\nSitemap: https://www.anyangwirecloth.com/sitemap.xml\n",
+   "sitemaps": [
+    "https://www.anyangwirecloth.com/sitemap.xml"
+   ],
+   "url_count": 120,
+   "hreflang_in_sitemap": 0,
+   "child_sitemaps": 0,
+   "error": ""
+  },
+  "sample_urls": {
+   "product": "https://www.anyangwirecloth.com/product/",
+   "blog": "https://www.anyangwirecloth.com/article/"
+  },
+  "product": {
+   "title": "Product - Anping County Anyang Wire Mesh Co., Ltd.",
+   "title_len": 50,
+   "desc_len": 138,
+   "h1": "",
+   "h1_count": 0,
+   "h2_count": 1,
+   "words": 290,
+   "jsonld_types": [],
+   "img_count": 68,
+   "img_noalt": 8,
+   "hreflang_langs": [
+    "ar",
+    "bg",
+    "bn",
+    "bs",
+    "ca",
+    "cs",
+    "cy",
+    "da",
+    "de",
+    "el",
+    "en",
+    "es",
+    "et",
+    "fa",
+    "fi",
+    "fr",
+    "he",
+    "hi",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "km",
+    "ko",
+    "lt",
+    "lv",
+    "ms",
+    "mt",
+    "my",
+    "nl",
+    "no",
+    "pl",
+    "pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tl",
+    "tr",
+    "uk",
+    "ur",
+    "uz",
+    "vi",
+    "zh"
+   ],
+   "chars": 74199
+  },
+  "blog": {
+   "title": "News - Anping County Anyang Wire Mesh Co., Ltd.",
+   "title_len": 47,
+   "desc_len": 138,
+   "h1": "",
+   "h1_count": 0,
+   "h2_count": 1,
+   "words": 670,
+   "jsonld_types": [],
+   "img_count": 71,
+   "img_noalt": 2,
+   "hreflang_langs": [
+    "ar",
+    "bg",
+    "bn",
+    "bs",
+    "ca",
+    "cs",
+    "cy",
+    "da",
+    "de",
+    "el",
+    "en",
+    "es",
+    "et",
+    "fa",
+    "fi",
+    "fr",
+    "he",
+    "hi",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "km",
+    "ko",
+    "lt",
+    "lv",
+    "ms",
+    "mt",
+    "my",
+    "nl",
+    "no",
+    "pl",
+    "pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tl",
+    "tr",
+    "uk",
+    "ur",
+    "uz",
+    "vi",
+    "zh"
+   ],
+   "chars": 84157
+  }
+ },
+ "tuofanggabion.com": {
+  "domain": "tuofanggabion.com",
+  "group": "cn",
+  "home": "https://www.tuofanggabion.com/",
+  "status": 200,
+  "final_url": "https://www.tuofanggabion.com/",
+  "ttfb_s": 2.4,
+  "html_kb": 132.2,
+  "gzip": true,
+  "homepage": {
+   "title": "Gabion wire mesh,Gabion stone fence,Gabion Retaining Wall,Gabion rockfall barriers Manufacturer and Supplier in China",
+   "title_len": 117,
+   "desc": "We are manufacturer of Gabion wire mesh in China, if you want to buy Gabion stone fence, Gabion Retaining Wall, Gabion rockfall barriers, please contact us. We sincerely hope to establish business relationships and cooperate with you.",
+   "desc_len": 234,
+   "h1_count": 1,
+   "h1": "Gabion Wire Mesh & Stone Fence Supplier",
+   "h2_count": 7,
+   "h2_sample": [
+    "PRODUCT list",
+    "Gabion list",
+    "ABOUT US",
+    "FACTORY DISPLAYS",
+    "WHY CHOOSE US",
+    "COMPANY CERTIFICATES"
+   ],
+   "canonical": "https://www.tuofanggabion.com/",
+   "hreflang": [
+    [
+     "en",
+     "https://www.tuofanggabion.com/"
+    ],
+    [
+     "es",
+     "https://es.tuofanggabion.com/"
+    ],
+    [
+     "pt",
+     "https://pt.tuofanggabion.com/"
+    ],
+    [
+     "ru",
+     "https://ru.tuofanggabion.com/"
+    ],
+    [
+     "fr",
+     "https://fr.tuofanggabion.com/"
+    ],
+    [
+     "de",
+     "https://de.tuofanggabion.com/"
+    ],
+    [
+     "ja",
+     "https://jp.tuofanggabion.com/"
+    ],
+    [
+     "ko",
+     "https://kr.tuofanggabion.com/"
+    ],
+    [
+     "ar",
+     "https://ar.tuofanggabion.com/"
+    ],
+    [
+     "nl",
+     "https://nl.tuofanggabion.com/"
+    ]
+   ],
+   "hreflang_langs": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ja",
+    "ko",
+    "nl",
+    "pt",
+    "ru"
+   ],
+   "og": [],
+   "twitter": [],
+   "jsonld_types": [
+    "Organization",
+    "PostalAddress"
+   ],
+   "has_viewport": true,
+   "img_count": 71,
+   "img_noalt": 47,
+   "img_lazy": 0,
+   "video_tags": 1,
+   "iframes": 0,
+   "iframe_src": [],
+   "links": 243,
+   "social": {
+    "wa.me": 7,
+    "facebook": 4,
+    "linkedin": 4,
+    "pinterest": 4,
+    "youtube": 4,
+    "instagram": 4,
+    "x.com": 4,
+    "tiktok": 2
+   },
+   "has_whatsapp": true,
+   "ext_scripts": 12,
+   "wp": false,
+   "shopify": false,
+   "words": 1543,
+   "chars": 134993,
+   "lang_attr": "en",
+   "generator": "",
+   "lang_links": [
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "jp",
+    "kr",
+    "nl",
+    "pt",
+    "ru",
+    "www"
+   ]
+  },
+  "root": "https://www.tuofanggabion.com",
+  "sitemap": {
+   "robots": "User-agent: webuup.com\nDisallow: /\nUser-agent: MaoytCurl\nDisallow: /\nUser-agent: AlphaSeoBot\nDisallow: /\nUser-agent: AlphaSeoBot-SA\nDisallow: /\nUser-agent: SeznamBot\nDisallow: /\nUser-agent: ZoominfoBot\nDisallow: /\n# https://megaindex.com/crawler\nUser-agent: MegaIndex.ru\nDisallow: /\nUser-agent: megaindex.com\nDisallow: /\n# http://www.opensiteexplorer.org/dotbot\n# http://moz.com/researchtools/ose/dotbot\nUser-agent: dotbot\nDisallow: /\nUser-agent: BUbiNG\nDisallow: /\n# http://openlinkprofiler.org/bot\nUser-agent: spbot\nDisallow: /\nUser-agent: coccocbot\nDisallow: /\n#SEOkicks-Robot\nUser-agent: SEOkicks-Robot\nDisallow: /\n# Block netEstate NE Crawler (+http://www.website-datenbank.de/)\nUser-agent: netEstate NE Crawler (+http://www.website-datenbank.de/)\nDisallow: /\nUser-agent: 360Spider\nDisallow: /\nUser-agent: Sosospider\nDisallow: /\nUser-agent: YoudaoBot\nDisallow: /\nUser-agent: sogou\nDisallow: /\nUser-agent: sogou spider\nDisallow: /\nUser-agent: Sogou web spider/4.0(+http://www.sogou.com/docs/help/webmasters.htm#07)\nDisallow: /\nUser-agent: Amazonbot\nDisallow: /\nUser-agent: my-tiny-bot\nDisallow: /\n\n\n\nUser-agent: *\nDisallow: /admin\nDisallow: /recommended/\nDisallow: /vd/\nDisallow: /controller*\nDisallow: /*?*\nDisallow: /index/getLanguage\nDisallow: /News/GetPro\nDisallow: /News/GetNews\nDisallow: /product-ajax/getStartOrderData\nDisallow: /Inquiry/Sorttion\nSitemap:https://www.tuofanggabion.com/sitemap.xml",
+   "sitemaps": [
+    "https://www.tuofanggabion.com/sitemap.xml"
+   ],
+   "url_count": 4803,
+   "hreflang_in_sitemap": 0,
+   "child_sitemaps": 0,
+   "error": ""
+  },
+  "sample_urls": {
+   "product": "https://www.tuofanggabion.com/rebust-defence-wall-for-border/",
+   "blog": null
+  },
+  "product": {
+   "title": "Gabion Box For Military defense",
+   "title_len": 31,
+   "desc_len": 128,
+   "h1": "Gabion Box For Military Defense",
+   "h1_count": 1,
+   "h2_count": 0,
+   "words": 2628,
+   "jsonld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "ListItem",
+    "WebSite"
+   ],
+   "img_count": 128,
+   "img_noalt": 74,
+   "hreflang_langs": [],
+   "chars": 205809
+  }
+ },
+ "wiremesh-fencing.com": {
+  "domain": "wiremesh-fencing.com",
+  "group": "cn",
+  "home": "https://www.wiremesh-fencing.com/",
+  "status": 200,
+  "final_url": "https://www.wiremesh-fencing.com/",
+  "ttfb_s": 1.27,
+  "html_kb": 53.2,
+  "gzip": true,
+  "homepage": {
+   "title": "Wire Mesh Fence, Fencing Supplier&Manufacturer, ChinaHuaGuang Fence",
+   "title_len": 67,
+   "desc": "Anping County Hua Guang Wire Mesh is professional wiremesh fence exporter in China. Every month we can produce300km wire mesh fence. We have been producing andproviding good quality fencing for many countries.",
+   "desc_len": 209,
+   "h1_count": 0,
+   "h1": "",
+   "h2_count": 0,
+   "h2_sample": [],
+   "canonical": "",
+   "hreflang": [],
+   "hreflang_langs": [],
+   "og": [],
+   "twitter": [],
+   "jsonld_types": [],
+   "has_viewport": true,
+   "img_count": 37,
+   "img_noalt": 1,
+   "img_lazy": 0,
+   "video_tags": 0,
+   "iframes": 0,
+   "iframe_src": [],
+   "links": 140,
+   "social": {
+    "youtube": 1,
+    "pinterest": 1,
+    "facebook": 1,
+    "linkedin": 1
+   },
+   "has_whatsapp": false,
+   "ext_scripts": 9,
+   "wp": false,
+   "shopify": false,
+   "words": 552,
+   "chars": 54524,
+   "lang_attr": "en",
+   "generator": "",
+   "lang_links": [
+    "es",
+    "www"
+   ]
+  },
+  "root": "https://www.wiremesh-fencing.com",
+  "sitemap": {
+   "robots": "",
+   "sitemaps": [],
+   "url_count": 221,
+   "hreflang_in_sitemap": 0,
+   "child_sitemaps": 0,
+   "error": "https://www.wiremesh-fencing.com/wp-sitemap.xml -> 404"
+  },
+  "sample_urls": {
+   "product": "https://www.wiremesh-fencing.com/Products/",
+   "blog": "https://www.wiremesh-fencing.com/news/"
+  },
+  "product": {
+   "title": "Palisade Fence, Wire Mesh Series, Double Wire Fence, Tower Fence Supplier, China",
+   "title_len": 80,
+   "desc_len": 240,
+   "h1": "",
+   "h1_count": 0,
+   "h2_count": 0,
+   "words": 525,
+   "jsonld_types": [],
+   "img_count": 29,
+   "img_noalt": 1,
+   "hreflang_langs": [],
+   "chars": 49771
+  },
+  "blog": {
+   "title": "Wire Mesh Fencing News and Events | Hua Guang Fence",
+   "title_len": 51,
+   "desc_len": 157,
+   "h1": "",
+   "h1_count": 0,
+   "h2_count": 0,
+   "words": 421,
+   "jsonld_types": [],
+   "img_count": 21,
+   "img_noalt": 1,
+   "hreflang_langs": [],
+   "chars": 30893
+  }
+ },
+ "abxmetal.com": {
+  "domain": "abxmetal.com",
+  "group": "cn",
+  "home": "https://www.abxmetal.com/",
+  "status": 200,
+  "final_url": "https://abxmetal.com/",
+  "ttfb_s": 10.48,
+  "html_kb": 282.5,
+  "gzip": true,
+  "homepage": {
+   "title": "China Metal Fence & Wire Mesh Manufacturer - ABX Metal",
+   "title_len": 54,
+   "desc": "ABX Metal - China Metal Fence & Wire Mesh Manufacturer has specialized in metal fence, various wire mesh products with 20+ years experience.",
+   "desc_len": 140,
+   "h1_count": 1,
+   "h1": "China Metal Fence & Wire Mesh Manufacturer",
+   "h2_count": 26,
+   "h2_sample": [
+    "ABX Metal",
+    "High-quality Metal Fence & Wire Mesh  Products from China",
+    "Hot Dipped Galvanized Chain Link Temporary Fence",
+    "Dura Fence",
+    "Razor Barbed Mesh",
+    "Construction Safety Barriers"
+   ],
+   "canonical": "https://abxmetal.com/",
+   "hreflang": [
+    [
+     "en",
+     "/"
+    ],
+    [
+     "ar",
+     "/ar/"
+    ],
+    [
+     "fil",
+     "/fil/"
+    ],
+    [
+     "fr",
+     "/fr/"
+    ],
+    [
+     "de",
+     "/de/"
+    ],
+    [
+     "id",
+     "/id/"
+    ],
+    [
+     "it",
+     "/it/"
+    ],
+    [
+     "fa",
+     "/fa/"
+    ],
+    [
+     "pt",
+     "/pt/"
+    ],
+    [
+     "es",
+     "/es/"
+    ],
+    [
+     "tr",
+     "/tr/"
+    ]
+   ],
+   "hreflang_langs": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fa",
+    "fil",
+    "fr",
+    "id",
+    "it",
+    "pt",
+    "tr"
+   ],
+   "og": [
+    "og:description",
+    "og:image",
+    "og:image:height",
+    "og:image:type",
+    "og:image:width",
+    "og:locale",
+    "og:site_name",
+    "og:title",
+    "og:type",
+    "og:url"
+   ],
+   "twitter": [
+    "twitter:card"
+   ],
+   "jsonld_types": [
+    "BreadcrumbList",
+    "EntryPoint",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "PropertyValueSpecification",
+    "ReadAction",
+    "SearchAction",
+    "WebPage",
+    "WebSite"
+   ],
+   "has_viewport": true,
+   "img_count": 24,
+   "img_noalt": 0,
+   "img_lazy": 17,
+   "video_tags": 0,
+   "iframes": 1,
+   "iframe_src": [
+    "https://www.googletagmanager.com/ns.html?id=GTM-T75B7N4T"
+   ],
+   "links": 179,
+   "social": {
+    "youtu.be": 1,
+    "facebook": 1,
+    "instagram": 1,
+    "linkedin": 1,
+    "tiktok": 1,
+    "youtube": 1
+   },
+   "has_whatsapp": true,
+   "ext_scripts": 34,
+   "wp": true,
+   "shopify": false,
+   "words": 810,
+   "chars": 289295,
+   "lang_attr": "en",
+   "generator": "Site Kit by Google 1.179.0",
+   "lang_links": []
+  },
+  "root": "https://abxmetal.com",
+  "sitemap": {
+   "robots": "User-agent: *\nDisallow: /wp-content/uploads/wc-logs/\nDisallow: /wp-content/uploads/woocommerce_transient_files/\nDisallow: /wp-content/uploads/woocommerce_uploads/\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://abxmetal.com/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+   "sitemaps": [
+    "https://abxmetal.com/sitemap_index.xml"
+   ],
+   "url_count": 119,
+   "hreflang_in_sitemap": 0,
+   "child_sitemaps": 8,
+   "error": ""
+  },
+  "sample_urls": {
+   "product": "https://abxmetal.com/product/razor-wire-mesh/",
+   "blog": null
+  },
+  "product": {
+   "title": "Razor Wire Mesh | High Security Perimeter Fence - ABX Metal",
+   "title_len": 59,
+   "desc_len": 146,
+   "h1": "Razor Wire Mesh Security Fence",
+   "h1_count": 1,
+   "h2_count": 9,
+   "words": 1550,
+   "jsonld_types": [
+    "BreadcrumbList",
+    "EntryPoint",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "PropertyValueSpecification",
+    "ReadAction",
+    "SearchAction",
+    "WebPage",
+    "WebSite"
+   ],
+   "img_count": 27,
+   "img_noalt": 0,
+   "hreflang_langs": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fa",
+    "fil",
+    "fr",
+    "id",
+    "it",
+    "pt",
+    "tr"
+   ],
+   "chars": 295576
+  }
+ },
+ "bangjunmesh.com": {
+  "domain": "bangjunmesh.com",
+  "group": "cn",
+  "home": "https://www.bangjunmesh.com/",
+  "status": 200,
+  "final_url": "https://www.bangjunmesh.com/",
+  "ttfb_s": 0.82,
+  "html_kb": 48.9,
+  "gzip": true,
+  "homepage": {
+   "title": "Wire Mesh Manufacturer In China | BANGJUN METAL",
+   "title_len": 47,
+   "desc": "Bangjun is a premium wire mesh manufacturer and supplier in China.Discover the leading wire mesh manufacturer committed to quality and customer satisfaction.We have a large scale and mature technology wire mesh factory.High-quality Support and Competitive Prices!",
+   "desc_len": 263,
+   "h1_count": 0,
+   "h1": "",
+   "h2_count": 0,
+   "h2_sample": [],
+   "canonical": "https://www.bjfencepanel.com/",
+   "hreflang": [],
+   "hreflang_langs": [],
+   "og": [],
+   "twitter": [],
+   "jsonld_types": [
+    "ContactPoint",
+    "ImageObject",
+    "Organization",
+    "PostalAddress",
+    "WebSite"
+   ],
+   "has_viewport": true,
+   "img_count": 64,
+   "img_noalt": 0,
+   "img_lazy": 27,
+   "video_tags": 1,
+   "iframes": 1,
+   "iframe_src": [
+    "https://www.googletagmanager.com/ns.html?id=GTM-578BCZCC"
+   ],
+   "links": 78,
+   "social": {
+    "facebook": 3,
+    "youtube": 3,
+    "linkedin": 3,
+    "pinterest": 2,
+    "whatsapp": 2
+   },
+   "has_whatsapp": true,
+   "ext_scripts": 7,
+   "wp": false,
+   "shopify": false,
+   "words": 674,
+   "chars": 50087,
+   "lang_attr": "en",
+   "generator": "",
+   "lang_links": [
+    "www"
+   ]
+  },
+  "root": "https://www.bangjunmesh.com",
+  "sitemap": {
+   "robots": "User-agent: *\nDisallow: /success.html\nDisallow: /privacy.html\nDisallow: /404.html\nDisallow: /*?s=\n\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\nCrawl-delay: 10\n\nSitemap: https://www.bjfencepanel.com/sitemap.txt\nSitemap: https://www.bjfencepanel.com/sitemap.html\n",
+   "sitemaps": [
+    "https://www.bjfencepanel.com/sitemap.txt",
+    "https://www.bjfencepanel.com/sitemap.html"
+   ],
+   "url_count": null,
+   "hreflang_in_sitemap": 0,
+   "child_sitemaps": 0,
+   "error": ""
+  },
+  "sample_urls": {
+   "product": null,
+   "blog": null
+  }
+ },
+ "xgwiremesh.com": {
+  "domain": "xgwiremesh.com",
+  "group": "cn",
+  "home": "https://www.xgwiremesh.com/",
+  "status": 200,
+  "final_url": "https://www.xgwiremesh.com/",
+  "ttfb_s": 1.79,
+  "html_kb": 87.8,
+  "gzip": true,
+  "homepage": {
+   "title": "Wire Mesh Factory Company Manufacturer Supplier In China | XIANGGUANG METAL",
+   "title_len": 75,
+   "desc": "Discover the leading wire mesh manufacturers committed to quality and customer satisfaction.Discover unmatched durability in our selection of wire mesh products.Contact Us Today to Talk About Your Specific Needs.High quality support and competitive prices!View to Learn More!",
+   "desc_len": 275,
+   "h1_count": 0,
+   "h1": "",
+   "h2_count": 0,
+   "h2_sample": [],
+   "canonical": "https://www.xgwiremesh.com/",
+   "hreflang": [
+    [
+     "de",
+     "https://de.xgwiremesh.com/zuhause/"
+    ],
+    [
+     "en",
+     "https://www.xgwiremesh.com/"
+    ],
+    [
+     "fr",
+     "https://fr.xgwiremesh.com/accueil/"
+    ],
+    [
+     "it",
+     "https://it.xgwiremesh.com/casa-3/"
+    ],
+    [
+     "ja",
+     "https://ja.xgwiremesh.com/%e5%ae%b6/"
+    ],
+    [
+     "pt",
+     "https://pt.xgwiremesh.com/casa-4/"
+    ],
+    [
+     "ru",
+     "https://ru.xgwiremesh.com/%d0%b4%d0%be%d0%bc/"
+    ],
+    [
+     "es",
+     "https://es.xgwiremesh.com/casa-5/"
+    ],
+    [
+     "x-default",
+     "https://www.xgwiremesh.com/"
+    ]
+   ],
+   "hreflang_langs": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "pt",
+    "ru",
+    "x-default"
+   ],
+   "og": [
+    "og:description",
+    "og:image",
+    "og:title",
+    "og:type",
+    "og:url"
+   ],
+   "twitter": [],
+   "jsonld_types": [
+    "ContactPoint",
+    "ImageObject",
+    "Organization",
+    "PostalAddress",
+    "WebSite"
+   ],
+   "has_viewport": true,
+   "img_count": 47,
+   "img_noalt": 9,
+   "img_lazy": 0,
+   "video_tags": 0,
+   "iframes": 0,
+   "iframe_src": [],
+   "links": 214,
+   "social": {
+    "facebook": 1,
+    "instagram": 1,
+    "pinterest": 1,
+    "linkedin": 1,
+    "whatsapp": 3
+   },
+   "has_whatsapp": true,
+   "ext_scripts": 12,
+   "wp": true,
+   "shopify": false,
+   "words": 832,
+   "chars": 89882,
+   "lang_attr": "en",
+   "generator": "WordPress 6.8.2",
+   "lang_links": [
+    "af",
+    "am",
+    "ar",
+    "as",
+    "ay",
+    "az",
+    "be",
+    "bg",
+    "bho",
+    "bm",
+    "bn",
+    "bs",
+    "ca",
+    "ceb",
+    "co"
+   ]
+  },
+  "root": "https://www.xgwiremesh.com",
+  "sitemap": {
+   "robots": "\nUser-agent:Googlebot\n\nDisallow:/success.html\nDisallow:/privacy.html\nDisallow:/404.html\nDisallow:/?s= \n\n\nUser-agent:bingbot\n\nDisallow:/success.html\nDisallow:/privacy.html\nDisallow:/404.html\nDisallow:/?s= \n\n\nUser-agent:DuckDuckGo-Favicons-Bot\n\nDisallow:/success.html\nDisallow:/privacy.html\nDisallow:/404.html\nDisallow:/?s= \n\n\nUser-agent:Baiduspider\n\nDisallow:/success.html\nDisallow:/privacy.html\nDisallow:/404.html\nDisallow:/?s= \n\n\nUser-agent:Yahoo! Slurp\n\nDisallow:/success.html\nDisallow:/privacy.html\nDisallow:/404.html\nDisallow:/?s= \n\n\nUser-agent:Sogou spider\n\nDisallow:/success.html\nDisallow:/privacy.html\nDisallow:/404.html\nDisallow:/?s= \n\n\nUser-agent:YisouSpider\n\nDisallow:/success.html\nDisallow:/privacy.html\nDisallow:/404.html\nDisallow:/?s= \n\n\nUser-agent:YandexBot\n\nDisallow:/success.html\nDisallow:/privacy.html\nDisallow:/404.html\nDisallow:/?s= \n\n\nUser-agent:SemrushBot\n\nDisallow:/success.html\nDisallow:/privacy.html\nDisallow:/404.html\nDisallow:/?s= \n\n\nUser-agent:Siteliner\n\nDisallow:/success.html\nDisallow:/privacy.html\nDisallow:/404.html\nDisallow:/?s= \n",
+   "sitemaps": [],
+   "url_count": 1140,
+   "hreflang_in_sitemap": 0,
+   "child_sitemaps": 117,
+   "error": "https://www.xgwiremesh.com/sitemap_index.xml -> 404"
+  },
+  "sample_urls": {
+   "product": "https://www.xgwiremesh.com/product/stainless-steel-plain-wire-mesh.html",
+   "blog": "https://www.xgwiremesh.com/news/how-to-choose-the-right-copper-mesh-that-suits-you.html"
+  },
+  "product": {
+   "title": "China Plain Weave Stainless Steel Woven Wire Mesh Factory | XIANGGUANG",
+   "title_len": 70,
+   "desc_len": 186,
+   "h1": "Stainless Steel Plain Wire Mesh",
+   "h1_count": 1,
+   "h2_count": 4,
+   "words": 1048,
+   "jsonld_types": [
+    "AggregateRating",
+    "BreadcrumbList",
+    "DefinedRegion",
+    "ListItem",
+    "MerchantReturnPolicy",
+    "MonetaryAmount",
+    "Offer",
+    "OfferShippingDetails",
+    "OpeningHoursSpecification",
+    "Person",
+    "Product",
+    "QuantitativeValue",
+    "Rating",
+    "Review",
+    "ShippingDeliveryTime",
+    "Table",
+    "Thing"
+   ],
+   "img_count": 40,
+   "img_noalt": 8,
+   "hreflang_langs": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "pt",
+    "ru",
+    "x-default"
+   ],
+   "chars": 113734
+  },
+  "blog": {
+   "title": "How To Choose The Right Copper Mesh That Suits You",
+   "title_len": 50,
+   "desc_len": 175,
+   "h1": "How To Choose The Right Copper Mesh That Suits You",
+   "h1_count": 1,
+   "h2_count": 0,
+   "words": 944,
+   "jsonld_types": [
+    "Article",
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "img_count": 27,
+   "img_noalt": 2,
+   "hreflang_langs": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "pt",
+    "ru",
+    "x-default"
+   ],
+   "chars": 84291
+  }
+ },
+ "gabiony.cn": {
+  "domain": "gabiony.cn",
+  "group": "cn",
+  "home": "https://www.gabiony.cn/",
+  "status": 200,
+  "final_url": "https://www.gabiony.cn/",
+  "ttfb_s": 6.93,
+  "html_kb": 55.4,
+  "gzip": true,
+  "homepage": {
+   "title": "Gabion Baskets & Welded Gabion Manufacturer | Wedesen",
+   "title_len": 53,
+   "desc": "Leading manufacturer of gabion baskets and welded gabion systems for landscaping, retaining walls and erosion control applications worldwide.",
+   "desc_len": 141,
+   "h1_count": 3,
+   "h1": "Professional Landscape Gabion Solutions | Innovation in Landscape Gabion Systems | Serving Clients Across Multiple Regions",
+   "h2_count": 6,
+   "h2_sample": [
+    "Welded Gabion & Landscape Wire Mesh Systems",
+    "Modern Manufacturing Facility",
+    "Selected Applications",
+    "Industry Insights & Updates",
+    "Your Reliable Partner in Landscape Solutions",
+    "Ready to Discuss Your Project?"
+   ],
+   "canonical": "",
+   "hreflang": [],
+   "hreflang_langs": [],
+   "og": [],
+   "twitter": [],
+   "jsonld_types": [],
+   "has_viewport": true,
+   "img_count": 26,
+   "img_noalt": 2,
+   "img_lazy": 23,
+   "video_tags": 0,
+   "iframes": 0,
+   "iframe_src": [],
+   "links": 71,
+   "social": {
+    "wa.me": 2
+   },
+   "has_whatsapp": true,
+   "ext_scripts": 3,
+   "wp": false,
+   "shopify": false,
+   "words": 943,
+   "chars": 56611,
+   "lang_attr": "en",
+   "generator": "",
+   "lang_links": []
+  },
+  "root": "https://www.gabiony.cn",
+  "sitemap": {
+   "robots": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, grounding, or other real-time taking of content for\n#           generative AI search answers).\n# ai-train: training or fine-tuning AI models.\n# use:      how AI systems may consume the content (immediate, reference, or full).\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT\n# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.\n\n# BEGIN Cloudflare Managed content\n\n\nUser-agent: *\nContent-Signal: search=yes,ai-train=no,use=reference\nAllow: /\n\n# Training crawlers\nUser-agent: Amazonbot\nDisallow: /",
+   "sitemaps": [
+    "/sitemap.xml"
+   ],
+   "url_count": null,
+   "hreflang_in_sitemap": 0,
+   "child_sitemaps": 0,
+   "error": "/sitemap.xml -> Invalid URL '/sitemap.xml': No scheme supplied. Perhaps you meant https:///sitemap.xml?"
+  },
+  "sample_urls": {
+   "product": null,
+   "blog": null
+  }
+ },
+ "betafence.com": {
+  "domain": "betafence.com",
+  "group": "intl",
+  "home": "https://www.betafence.com/",
+  "error": "home failed: HTTPSConnectionPool(host='www.betafence.com', port=443): Read timed out."
+ },
+ "maccaferri.com": {
+  "domain": "maccaferri.com",
+  "group": "intl",
+  "home": "https://www.maccaferri.com/",
+  "status": 200,
+  "final_url": "https://www.maccaferri.com/",
+  "ttfb_s": 2.85,
+  "html_kb": 706.4,
+  "gzip": false,
+  "homepage": {
+   "title": "HomePage | Maccaferri",
+   "title_len": 21,
+   "desc": "Maccaferri is a global multi-business platform, engineering solutions for climate change adaptation. Civil and environmental expertise in 130+ countries.",
+   "desc_len": 153,
+   "h1_count": 2,
+   "h1": "Engineers for\nclimate change adaptation | Ask\nMaccaferri",
+   "h2_count": 24,
+   "h2_sample": [
+    "Business area",
+    "Applications",
+    "Solutions",
+    "Products",
+    "Success Stories",
+    "Engineers for climate change adaptation"
+   ],
+   "canonical": "https://www.maccaferri.com/",
+   "hreflang": [
+    [
+     "en",
+     "https://www.maccaferri.com"
+    ],
+    [
+     "x-default",
+     "https://www.maccaferri.com"
+    ],
+    [
+     "it-IT",
+     "https://www.maccaferri.com/it"
+    ],
+    [
+     "en-US",
+     "https://www.maccaferri.com/us"
+    ],
+    [
+     "fr-FR",
+     "https://www.maccaferri.com/fr"
+    ],
+    [
+     "es-ES",
+     "https://www.maccaferri.com/es"
+    ],
+    [
+     "de-DE",
+     "https://www.maccaferri.com/de"
+    ],
+    [
+     "pl-PL",
+     "https://www.maccaferri.com/pl"
+    ],
+    [
+     "cs-CZ",
+     "https://www.maccaferri.com/cz"
+    ],
+    [
+     "sq-AL",
+     "https://www.maccaferri.com/al"
+    ],
+    [
+     "el-GR",
+     "https://www.maccaferri.com/gr"
+    ],
+    [
+     "en-ID",
+     "https://www.maccaferri.com/id"
+    ],
+    [
+     "id-ID",
+     "https://www.maccaferri.com/id-id"
+    ],
+    [
+     "pt-PT",
+     "https://www.maccaferri.com/pt"
+    ],
+    [
+     "ro-RO",
+     "https://www.maccaferri.com/ro"
+    ],
+    [
+     "sk-SK",
+     "https://www.maccaferri.com/sk"
+    ],
+    [
+     "sr-RS",
+     "https://www.maccaferri.com/rs"
+    ],
+    [
+     "tr-TR",
+     "https://www.maccaferri.com/tr"
+    ],
+    [
+     "en-ZA",
+     "https://www.maccaferri.com/za"
+    ],
+    [
+     "en-CA",
+     "https://www.maccaferri.com/ca"
+    ],
+    [
+     "fr-CA",
+     "https://www.maccaferri.com/ca-fr"
+    ],
+    [
+     "en-GB",
+     "https://www.maccaferri.com/uk"
+    ],
+    [
+     "es-PE",
+     "https://www.maccaferri.com/pe"
+    ],
+    [
+     "es-MX",
+     "https://www.maccaferri.com/mx"
+    ],
+    [
+     "pt-BR",
+     "https://www.maccaferri.com/br"
+    ],
+    [
+     "en-AE",
+     "https://www.maccaferri.com/ae"
+    ],
+    [
+     "en-MY",
+     "https://www.maccaferri.com/my"
+    ],
+    [
+     "en-BD",
+     "https://www.maccaferri.com/my"
+    ],
+    [
+     "en-BN",
+     "https://www.maccaferri.com/my"
+    ],
+    [
+     "en-KH",
+     "https://www.maccaferri.com/my"
+    ],
+    [
+     "en-HK",
+     "https://www.maccaferri.com/my"
+    ],
+    [
+     "en-JP",
+     "https://www.maccaferri.com/my"
+    ],
+    [
+     "en-LA",
+     "https://www.maccaferri.com/my"
+    ],
+    [
+     "en-MV",
+     "https://www.maccaferri.com/my"
+    ],
+    [
+     "en-MM",
+     "https://www.maccaferri.com/my"
+    ],
+    [
+     "en-SG",
+     "https://www.maccaferri.com/my"
+    ],
+    [
+     "en-KR",
+     "https://www.maccaferri.com/my"
+    ],
+    [
+     "en-LK",
+     "https://www.maccaferri.com/my"
+    ],
+    [
+     "en-VN",
+     "https://www.maccaferri.com/my"
+    ],
+    [
+     "en-PH",
+     "https://www.maccaferri.com/ph"
+    ],
+    [
+     "es-AR",
+     "https://www.maccaferri.com/latam"
+    ],
+    [
+     "es-BO",
+     "https://www.maccaferri.com/latam"
+    ],
+    [
+     "es-CL",
+     "https://www.maccaferri.com/latam"
+    ],
+    [
+     "es-CO",
+     "https://www.maccaferri.com/latam"
+    ],
+    [
+     "es-CR",
+     "https://www.maccaferri.com/latam"
+    ],
+    [
+     "es-DO",
+     "https://www.maccaferri.com/latam"
+    ],
+    [
+     "es-EC",
+     "https://www.maccaferri.com/latam"
+    ],
+    [
+     "es-GT",
+     "https://www.maccaferri.com/latam"
+    ],
+    [
+     "es-HN",
+     "https://www.maccaferri.com/latam"
+    ],
+    [
+     "es-NI",
+     "https://www.maccaferri.com/latam"
+    ],
+    [
+     "es-PA",
+     "https://www.maccaferri.com/latam"
+    ],
+    [
+     "es-PY",
+     "https://www.maccaferri.com/latam"
+    ],
+    [
+     "es-UY",
+     "https://www.maccaferri.com/latam"
+    ],
+    [
+     "es-VE",
+     "https://www.maccaferri.com/latam"
+    ],
+    [
+     "en-IN",
+     "https://www.maccaferri.com/in"
+    ],
+    [
+     "en-NP",
+     "https://www.maccaferri.com/in"
+    ],
+    [
+     "en-AU",
+     "https://www.maccaferri.com/au"
+    ],
+    [
+     "th-TH",
+     "https://www.maccaferri.com/th"
+    ]
+   ],
+   "hreflang_langs": [
+    "cs-CZ",
+    "de-DE",
+    "el-GR",
+    "en",
+    "en-AE",
+    "en-AU",
+    "en-BD",
+    "en-BN",
+    "en-CA",
+    "en-GB",
+    "en-HK",
+    "en-ID",
+    "en-IN",
+    "en-JP",
+    "en-KH",
+    "en-KR",
+    "en-LA",
+    "en-LK",
+    "en-MM",
+    "en-MV",
+    "en-MY",
+    "en-NP",
+    "en-PH",
+    "en-SG",
+    "en-US",
+    "en-VN",
+    "en-ZA",
+    "es-AR",
+    "es-BO",
+    "es-CL",
+    "es-CO",
+    "es-CR",
+    "es-DO",
+    "es-EC",
+    "es-ES",
+    "es-GT",
+    "es-HN",
+    "es-MX",
+    "es-NI",
+    "es-PA",
+    "es-PE",
+    "es-PY",
+    "es-UY",
+    "es-VE",
+    "fr-CA",
+    "fr-FR",
+    "id-ID",
+    "it-IT",
+    "pl-PL",
+    "pt-BR",
+    "pt-PT",
+    "ro-RO",
+    "sk-SK",
+    "sq-AL",
+    "sr-RS",
+    "th-TH",
+    "tr-TR",
+    "x-default"
+   ],
+   "og": [
+    "og:description",
+    "og:image",
+    "og:image:height",
+    "og:image:width",
+    "og:site_name",
+    "og:title",
+    "og:type",
+    "og:url"
+   ],
+   "twitter": [],
+   "jsonld_types": [],
+   "has_viewport": true,
+   "img_count": 179,
+   "img_noalt": 104,
+   "img_lazy": 143,
+   "video_tags": 7,
+   "iframes": 1,
+   "iframe_src": [
+    "https://www.googletagmanager.com/ns.html?id=GTM-T9PWBJR"
+   ],
+   "links": 520,
+   "social": {
+    "facebook": 1,
+    "instagram": 1,
+    "linkedin": 1,
+    "youtube": 1,
+    "x.com": 1
+   },
+   "has_whatsapp": true,
+   "ext_scripts": 1,
+   "wp": false,
+   "shopify": false,
+   "words": 4057,
+   "chars": 722661,
+   "lang_attr": "en",
+   "generator": "",
+   "lang_links": [
+    "www"
+   ]
+  },
+  "root": "https://www.maccaferri.com",
+  "sitemap": {
+   "robots": "# www.robotstxt.org/\n\n# Allow crawling of all content\nUser-agent: *\nAllow: /\n\n# Account pages: downloads on product/webinar pages link here with a returnUrl parameter\nDisallow: /account/\nDisallow: /*/account/\n\n# News filter parameter URLs (e.g. /mx/noticias?categories=Events)\nDisallow: /*categories=\n\nSitemap: https://www.maccaferri.com/sitemap.xml\n",
+   "sitemaps": [
+    "https://www.maccaferri.com/sitemap.xml"
+   ],
+   "url_count": 2268,
+   "hreflang_in_sitemap": 0,
+   "child_sitemaps": 33,
+   "error": ""
+  },
+  "sample_urls": {
+   "product": "https://www.maccaferri.com/ae/products/acbm",
+   "blog": "https://www.maccaferri.com/ae/news/maccaferri-school-comes-to-milan-students-engage-with-experts-and-professionals-on-the-challenges-of-climate-change"
+  },
+  "product": {
+   "title": "ACBM | Maccaferri",
+   "title_len": 17,
+   "desc_len": 313,
+   "h1": "ACBM",
+   "h1_count": 1,
+   "h2_count": 15,
+   "words": 2109,
+   "jsonld_types": [],
+   "img_count": 25,
+   "img_noalt": 3,
+   "hreflang_langs": [
+    "cs-CZ",
+    "de-DE",
+    "el-GR",
+    "en",
+    "en-AE",
+    "en-AU",
+    "en-BD",
+    "en-BN",
+    "en-CA",
+    "en-GB",
+    "en-HK",
+    "en-ID",
+    "en-IN",
+    "en-JP",
+    "en-KH",
+    "en-KR",
+    "en-LA",
+    "en-LK",
+    "en-MM",
+    "en-MV",
+    "en-MY",
+    "en-NP",
+    "en-PH",
+    "en-SG",
+    "en-US",
+    "en-VN",
+    "en-ZA",
+    "es-AR",
+    "es-BO",
+    "es-CL",
+    "es-CO",
+    "es-CR",
+    "es-DO",
+    "es-EC",
+    "es-ES",
+    "es-GT",
+    "es-HN",
+    "es-MX",
+    "es-NI",
+    "es-PA",
+    "es-PE",
+    "es-PY",
+    "es-UY",
+    "es-VE",
+    "fr-CA",
+    "fr-FR",
+    "id-ID",
+    "it-IT",
+    "pl-PL",
+    "pt-BR",
+    "pt-PT",
+    "ro-RO",
+    "sk-SK",
+    "sq-AL",
+    "sr-RS",
+    "th-TH",
+    "tr-TR",
+    "x-default"
+   ],
+   "chars": 1432913
+  },
+  "blog": {
+   "title": "Maccaferri@School comes to Milan: students engage with experts and professionals on the challenges of climate change | Maccaferri",
+   "title_len": 129,
+   "desc_len": 116,
+   "h1": "Maccaferri@​School comes to Milan: students engage with experts and professionals on the c",
+   "h1_count": 1,
+   "h2_count": 9,
+   "words": 1801,
+   "jsonld_types": [],
+   "img_count": 14,
+   "img_noalt": 4,
+   "hreflang_langs": [
+    "en",
+    "en-AE",
+    "en-AU",
+    "en-BD",
+    "en-BN",
+    "en-HK",
+    "en-ID",
+    "en-JP",
+    "en-KH",
+    "en-KR",
+    "en-LA",
+    "en-LK",
+    "en-MM",
+    "en-MV",
+    "en-MY",
+    "en-PH",
+    "en-SG",
+    "en-VN",
+    "en-ZA",
+    "it-IT",
+    "x-default"
+   ],
+   "chars": 347654
+  }
+ },
+ "hesco.com": {
+  "domain": "hesco.com",
+  "group": "intl",
+  "home": "https://www.hesco.com/",
+  "status": 200,
+  "final_url": "https://www.hesco.com/",
+  "ttfb_s": 2.0,
+  "html_kb": 97.4,
+  "gzip": true,
+  "homepage": {
+   "title": "Military Barriers, Flood Barriers, Protective Structures & Force Protection | HESCO",
+   "title_len": 83,
+   "desc": "HESCO designs military barriers for flood barriers, protective structures, ensuring reliable protection and rapid deployment in critical environments.",
+   "desc_len": 150,
+   "h1_count": 0,
+   "h1": "",
+   "h2_count": 4,
+   "h2_sample": [
+    "Main navigation",
+    "STOP EVERYTHING.",
+    "Legal",
+    "Get Your Downloads by Email"
+   ],
+   "canonical": "https://www.hesco.com/",
+   "hreflang": [],
+   "hreflang_langs": [],
+   "og": [],
+   "twitter": [],
+   "jsonld_types": [],
+   "has_viewport": true,
+   "img_count": 33,
+   "img_noalt": 1,
+   "img_lazy": 14,
+   "video_tags": 1,
+   "iframes": 1,
+   "iframe_src": [
+    "https://www.googletagmanager.com/ns.html?id=GTM-M39MRN3C"
+   ],
+   "links": 96,
+   "social": {},
+   "has_whatsapp": false,
+   "ext_scripts": 18,
+   "wp": false,
+   "shopify": false,
+   "words": 1029,
+   "chars": 99676,
+   "lang_attr": "en-gb",
+   "generator": "",
+   "lang_links": [
+    "www"
+   ]
+  },
+  "root": "https://www.hesco.com",
+  "sitemap": {
+   "robots": "#\r\n# robots.txt\r\n#\r\n# This file is to prevent the crawling and indexing of certain parts\r\n# of your site by web crawlers and spiders run by sites like Yahoo!\r\n# and Google. By telling these \"robots\" where not to go on your site,\r\n# you save bandwidth and server resources.\r\n#\r\n# This file will be ignored unless it is at the root of your host:\r\n# Used:    http://example.com/robots.txt\r\n# Ignored: http://example.com/site/robots.txt\r\n#\r\n# For more information about the robots.txt standard, see:\r\n# http://www.robotstxt.org/robotstxt.html\r\n\r\nUser-agent: *\r\n# CSS, JS, Images\r\nAllow: /core/*.css$\r\nAllow: /core/*.css?\r\nAllow: /core/*.js$\r\nAllow: /core/*.js?\r\nAllow: /core/*.gif\r\nAllow: /core/*.jpg\r\nAllow: /core/*.jpeg\r\nAllow: /core/*.png\r\nAllow: /core/*.svg\r\nAllow: /profiles/*.css$\r\nAllow: /profiles/*.css?\r\nAllow: /profiles/*.js$\r\nAllow: /profiles/*.js?\r\nAllow: /profiles/*.gif\r\nAllow: /profiles/*.jpg\r\nAllow: /profiles/*.jpeg\r\nAllow: /profiles/*.png\r\nAllow: /profiles/*.svg\r\n# Directories\r\nDisallow: /core/\r\nDisallow: /profiles/\r\n# Files\r\nDisallow: /README.md\r\nDisallow: /composer/Metapackage/README.txt\r\nDisallow: /composer/Plugin/ProjectMessage/README.md\r\nDisallow: /composer/Plugin/Scaffold/README.md\r\nDisallow: /composer/Plugin/VendorHardening/README.txt\r\nDisallow: /composer/Template/README.txt\r\nDisallow: /modules/README.txt\r\nDisallow: /sites/README.txt\r\nDisallow: /themes/README.txt\r\nDisallow: /web.config\r\n# Paths (clean URLs)\r\nDisallow: /admin/\r\nDisallow: /comment/reply/\r\nDisallow: /filt",
+   "sitemaps": [
+    "https://www.hesco.com/sitemap.xml"
+   ],
+   "url_count": 148,
+   "hreflang_in_sitemap": 0,
+   "child_sitemaps": 0,
+   "error": ""
+  },
+  "sample_urls": {
+   "product": "https://www.hesco.com/products/military-barriers/mil",
+   "blog": "https://www.hesco.com/explore/news/betafence-corporate-services"
+  },
+  "product": {
+   "title": "MIL Barriers | HESCO",
+   "title_len": 20,
+   "desc_len": 158,
+   "h1": "MIL™ Units THE ORIGINAL EARTH-FILLED DEFENSIVE BARRIER",
+   "h1_count": 1,
+   "h2_count": 10,
+   "words": 1940,
+   "jsonld_types": [],
+   "img_count": 40,
+   "img_noalt": 1,
+   "hreflang_langs": [],
+   "chars": 149911
+  },
+  "blog": {
+   "title": "Betafence Corporate Services | HESCO",
+   "title_len": 36,
+   "desc_len": 0,
+   "h1": "Betafence Corporate Services",
+   "h1_count": 1,
+   "h2_count": 5,
+   "words": 1322,
+   "jsonld_types": [],
+   "img_count": 17,
+   "img_noalt": 0,
+   "hreflang_langs": [],
+   "chars": 102011
+  }
+ },
+ "boegger.com": {
+  "domain": "boegger.com",
+  "group": "intl",
+  "home": "https://www.boegger.com/",
+  "status": 200,
+  "final_url": "https://www.boegger.com/",
+  "ttfb_s": 4.27,
+  "html_kb": 13.5,
+  "gzip": true,
+  "homepage": {
+   "title": "BOEGGER Focus on Industrial Filtration & Architectural Decoration",
+   "title_len": 65,
+   "desc": "BOEGGER is focused on industrial filtration, sieving and architectural decoration fields and aims to create a cleaner, healthier and better world.",
+   "desc_len": 146,
+   "h1_count": 0,
+   "h1": "",
+   "h2_count": 0,
+   "h2_sample": [],
+   "canonical": "https://www.boegger.com",
+   "hreflang": [],
+   "hreflang_langs": [],
+   "og": [],
+   "twitter": [],
+   "jsonld_types": [],
+   "has_viewport": true,
+   "img_count": 21,
+   "img_noalt": 0,
+   "img_lazy": 11,
+   "video_tags": 0,
+   "iframes": 0,
+   "iframe_src": [],
+   "links": 53,
+   "social": {
+    "facebook": 2,
+    "linkedin": 2,
+    "twitter": 2,
+    "youtube": 2
+   },
+   "has_whatsapp": false,
+   "ext_scripts": 4,
+   "wp": false,
+   "shopify": false,
+   "words": 318,
+   "chars": 13867,
+   "lang_attr": "en",
+   "generator": "",
+   "lang_links": [
+    "www"
+   ]
+  },
+  "root": "https://www.boegger.com",
+  "sitemap": {
+   "robots": "User-agent: *\nAllow: /\nDisallow: /july/admin/\nDisallow: /manage/\nDisallow: /404.html\nSitemap: https://www.boegger.com/sitemap.xml",
+   "sitemaps": [
+    "https://www.boegger.com/sitemap.xml"
+   ],
+   "url_count": 309,
+   "hreflang_in_sitemap": 2156,
+   "child_sitemaps": 0,
+   "error": ""
+  },
+  "sample_urls": {
+   "product": "https://www.boegger.com/index.html",
+   "blog": "https://www.boegger.com/news/index.html"
+  },
+  "product": {
+   "title": "BOEGGER Focus on Industrial Filtration & Architectural Decoration",
+   "title_len": 65,
+   "desc_len": 146,
+   "h1": "",
+   "h1_count": 0,
+   "h2_count": 0,
+   "words": 318,
+   "jsonld_types": [],
+   "img_count": 21,
+   "img_noalt": 0,
+   "hreflang_langs": [],
+   "chars": 13867
+  },
+  "blog": {
+   "title": "News Center â Metal Wire Mesh Technology & Press Release",
+   "title_len": 58,
+   "desc_len": 159,
+   "h1": "News Center",
+   "h1_count": 1,
+   "h2_count": 0,
+   "words": 1111,
+   "jsonld_types": [],
+   "img_count": 42,
+   "img_noalt": 0,
+   "hreflang_langs": [],
+   "chars": 34310
+  }
+ }
+}

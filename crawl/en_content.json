@@ -1,0 +1,1830 @@
+{
+ "home": {
+  "hero_kicker": "Factory-Direct Wire Mesh Manufacturer · Anping, China · Since 2018",
+  "hero_title": "Wire Mesh Panels, Fencing, Gabion and Mining Mesh — Factory-Direct from Anping, China",
+  "hero_text": "Hebei Huizhong Wire Mesh Products Co., Ltd. is a factory in Anping County — the Hometown of Wire Mesh. Since 2018 we have drawn, welded and galvanized wire in-house: 20 automatic welding machines, 300 tons per month, custom panels to your drawing or sample, free samples dispatched in 3–5 days.",
+  "hero_points": [
+   "Own factory — wire drawing, welding and hot-dip galvanizing in-house",
+   "20 automatic welding machines · 300 tons per month · 10,000 m² plant",
+   "Free samples (freight collect) · custom samples in 7 working days",
+   "Standard sizes 3–7 days · FOB / CIF from Tianjin or Qingdao"
+  ],
+  "cta_primary": "Get a Quote in 24h",
+  "cta_secondary": "Download Datasheets",
+  "stats": [
+   {
+    "num": "10,000 m²",
+    "label": "Factory area in Anping"
+   },
+   {
+    "num": "300 t",
+    "label": "Monthly capacity"
+   },
+   {
+    "num": "20",
+    "label": "Automatic welding machines"
+   },
+   {
+    "num": "2018",
+    "label": "Manufacturing since"
+   }
+  ],
+  "series_title": "What we manufacture",
+  "series_sub": "Our core product lines — welded wire mesh panels, mining mesh, 3D curved fence, gabion and slope protection — standard sizes or made to your drawing.",
+  "custom_title": "Custom manufacturing, made simple",
+  "custom_text": "Send a drawing, a photo or a physical sample. We confirm the wire diameter, mesh opening, panel size, finish and packing, then produce to that specification — custom samples in about 7 working days.",
+  "custom_steps": [
+   {
+    "no": "01",
+    "title": "Send your requirement",
+    "text": "Drawing, photo, sample or a simple list: wire diameter, mesh, panel size, quantity, finish and destination port."
+   },
+   {
+    "no": "02",
+    "title": "Specification check & quote",
+    "text": "We confirm feasibility and send a quotation with price, lead time and packing details within 24 working hours."
+   },
+   {
+    "no": "03",
+    "title": "Sample approval",
+    "text": "Standard samples are available on request; custom samples are produced to your drawing before the bulk order."
+   },
+   {
+    "no": "04",
+    "title": "Production & inspection",
+    "text": "Production to the approved specification, with wire diameter, mesh, weld and coating checks before packing."
+   }
+  ],
+  "std_title": "Standard sizes vs custom manufacturing",
+  "std_sub": "Standard specifications are produced in batches with MOQ from 500 m². Anything else is made to your drawing or sample.",
+  "sample_title": "Samples & lead time",
+  "applications_title": "Find mesh by application",
+  "applications_sub": "Start from the job to be done — each application page lists the recommended products, specifications and selection advice.",
+  "factory_title": "Inside our factory in Anping",
+  "factory_text": "Welding lines, finished panels and packing — real photos from our workshop in Anping County, the Hometown of Wire Mesh. 250 km to Beijing Capital International Airport, 200 km to Tianjin Port.",
+  "trust_title": "Documents and inspection",
+  "trust_sub": "Quality documents supplied with your order or on request — tell us which standard your project requires.",
+  "blog_title": "Buying guides & technical articles",
+  "faq_title": "Frequently asked questions",
+  "inquiry_title": "Send an inquiry — reply within 24 working hours",
+  "inquiry_text": "Tell us the product, wire diameter, mesh size, quantity and destination port. Our sales team replies with price and lead time within 24 working hours (8:30–18:00 GMT+8).",
+  "faq_pick": [
+   "Are you a factory or a trading company?",
+   "Can you send free samples?",
+   "What is your MOQ?",
+   "How long is the lead time?",
+   "What wire diameters and zinc coating do you use?",
+   "Do you have ISO or CE certificates?"
+  ]
+ },
+ "company": {
+  "promises": [
+   {
+    "k": "sample",
+    "title": "Free samples — freight collect",
+    "text": "Standard samples are free of charge; you cover the courier (or use your DHL / FedEx account). Samples ship within 3–5 days."
+   },
+   {
+    "k": "quote",
+    "title": "Quotation in 24 working hours",
+    "text": "Send your specification and quantity — our sales team replies with price and lead time within one working day (8:30–18:00 GMT+8)."
+   },
+   {
+    "k": "lead",
+    "title": "Standard 3–7 days · Custom 7–15 days",
+    "text": "Standard sizes ship 3–7 days after deposit; custom panels 7–15 days. Peak season (Jul–Aug) may add 5–10 days."
+   },
+   {
+    "k": "moq",
+    "title": "Trial orders & mixed containers",
+    "text": "MOQ from 500 m² for standard panels (trial orders negotiable). Mixed sizes in one 20GP container are welcome."
+   }
+  ],
+  "materials": [
+   [
+    "Low-carbon steel Q195 / Q235",
+    "Welded mesh panels, fencing, gabion wire",
+    "Hot-dip galvanized, electro-galvanized, PVC or powder coated"
+   ],
+   [
+    "Galvanized steel wire",
+    "Fencing, chain link, barbed wire, hexagonal mesh",
+    "Hot-dip or electro-galvanized"
+   ],
+   [
+    "Stainless steel 304 / 316 / 316L",
+    "Stainless mesh panels, filter and architectural mesh",
+    "Mill finish or polished"
+   ],
+   [
+    "HRB400 / cold-rolled ribbed rebar",
+    "Welded rebar mesh panels, ladder beams",
+    "Black or galvanized"
+   ],
+   [
+    "Galfan (Zn-5%Al) wire",
+    "Gabion and slope protection structures",
+    "Galfan coating 240–290 g/m²"
+   ],
+   [
+    "PP / HDPE",
+    "Mining geogrid",
+    "Black, UV stabilised"
+   ]
+  ],
+  "finishes": [
+   [
+    "Hot-dip galvanized",
+    "Zinc coating typically 200–280 g/m²; the standard choice for outdoor fencing, gabion and panels",
+    "Fencing, gabion, welded panels"
+   ],
+   [
+    "Electro-galvanized",
+    "Smooth, thin zinc layer (typically 40–60 g/m²) for indoor or light-duty use",
+    "Welded wire mesh, light fencing"
+   ],
+   [
+    "Galfan (Zn-5%Al)",
+    "Better corrosion resistance than plain zinc in salt and humidity",
+    "Gabion, slope protection nets"
+   ],
+   [
+    "PVC / PE coated",
+    "0.5–1 mm dip coating over wire; colours: dark green, grass blue, black, red, yellow",
+    "Fencing, gabion, welded panels"
+   ],
+   [
+    "Powder coated",
+    "Polyester powder coat in RAL colours over galvanized wire",
+    "Fencing, guardrails, gate frames"
+   ]
+  ],
+  "documents": [
+   [
+    "Material certificate",
+    "Wire rod / rebar grade and heat number for your order"
+   ],
+   [
+    "In-process inspection record",
+    "Wire diameter, mesh opening and weld tensile strength checks"
+   ],
+   [
+    "Zinc coating test",
+    "Coating weight data for galvanized products"
+   ],
+   [
+    "Packing list & commercial invoice",
+    "Packing details, gross / net weight and shipping marks"
+   ],
+   [
+    "Third-party inspection",
+    "SGS, BV or your nominated inspector is welcome; cost on the buyer's side unless agreed otherwise"
+   ]
+  ],
+  "facts": [
+   [
+    "Founded",
+    "2018"
+   ],
+   [
+    "Factory area",
+    "10,000 m²"
+   ],
+   [
+    "Employees",
+    "25"
+   ],
+   [
+    "Monthly capacity",
+    "300 tons"
+   ],
+   [
+    "Equipment",
+    "20 automatic mesh welding machines, 10 wire drawing machines, 1 hot-dip galvanizing line"
+   ],
+   [
+    "Location",
+    "Anping County, Hengshui, Hebei, China"
+   ],
+   [
+    "Export experience",
+    "3 years"
+   ],
+   [
+    "Export markets",
+    "Europe, Middle East, Southeast Asia, Central Asia, Russia, Mongolia"
+   ],
+   [
+    "Working hours",
+    "8:30–18:00 (GMT+8), Monday to Saturday"
+   ],
+   [
+    "Factory visit",
+    "Visits and live video tours welcome"
+   ]
+  ],
+  "strengths": [
+   {
+    "no": "01",
+    "title": "Own factory in the Hometown of Wire Mesh",
+    "text": "Our plant is in Anping County, Hebei, where wire, equipment and skilled workers are concentrated. Since 2018 we have produced wire mesh in-house — you buy from the manufacturer, not a trader."
+   },
+   {
+    "no": "02",
+    "title": "Wire drawing, welding and galvanizing in-house",
+    "text": "20 automatic mesh welding machines, 10 wire drawing machines and 1 hot-dip galvanizing line give us control over wire, welds and coating — with a monthly capacity of 300 tons."
+   },
+   {
+    "no": "03",
+    "title": "Factory-direct price, no middleman margin",
+    "text": "Buying straight from the producer removes trading-company markup. For the same specification, our factory price is typically 5%–10% lower than traders."
+   },
+   {
+    "no": "04",
+    "title": "Inspection on every batch",
+    "text": "Each batch is checked for weld tensile strength, wire diameter and zinc coating, and we send photos or video of your order before shipment."
+   },
+   {
+    "no": "05",
+    "title": "Custom to drawing or sample",
+    "text": "Special panel sizes, mesh openings, wire diameters, folded or special-shaped panels, colours and packing — custom samples in about 7 working days."
+   },
+   {
+    "no": "06",
+    "title": "Export experience since 2018",
+    "text": "We have supplied Europe, the Middle East, Southeast Asia, Central Asia, Russia and Mongolia. Live video factory tours and third-party inspection are welcome."
+   }
+  ],
+  "markets": {
+   "regions": [
+    "Europe",
+    "Middle East",
+    "Southeast Asia",
+    "Central Asia",
+    "Russia",
+    "Mongolia"
+   ],
+   "note": "3 years of export experience — FOB / CIF from Tianjin or Qingdao, export packing and documents handled in-house."
+  }
+ },
+ "applications": [
+  {
+   "slug": "construction",
+   "nav": "Construction & Buildings",
+   "name": "Wire Mesh for Construction and Buildings",
+   "title": "Wire Mesh for Construction: Wall Panels, Rebar Mesh & Floor Heating Mesh",
+   "meta_title": "Construction Wire Mesh: Wall Panels, Rebar & Floor Mesh | Huizhong",
+   "meta_description": "Wire mesh for construction: welded wall panels, rebar mesh, floor heating mesh and 3D fence. Standard sizes or made to drawing, free samples.",
+   "h1": "Wire Mesh for Construction and Buildings",
+   "intro": "Welded wire mesh panels replace traditional brickwork in walls and slabs, rebar mesh reinforces roads and bridges, and floor heating mesh holds heating pipes in place. All three are produced in our Anping workshop in standard sizes or to your drawing.",
+   "image": "/wpjl/96.html",
+   "products": [
+    "/wpjl/96.html",
+    "/wpjl/102.html",
+    "/wpjl/2371.html",
+    "/wpjl/2372.html",
+    "/wpjl/2373.html",
+    "/wpjl/2374.html"
+   ],
+   "body": [
+    {
+     "h2": "Where construction wire mesh is used",
+     "p": [
+      "Construction welded wire mesh panels are welded from low-carbon steel wire, galvanized wire or stainless steel wire. They are used as a new type of wall material that can replace brickwork in load-bearing walls, non-load-bearing walls, floor slabs and balconies.",
+      "Compared with traditional building methods, panels reinforced with welded wire mesh make buildings stronger and more durable. According to our technical articles, they can increase usable floor area by 10%–15%, add thermal and sound insulation, improve earthquake and waterproof performance, and reduce self-weight and project cost."
+     ]
+    },
+    {
+     "h2": "Which mesh for which job",
+     "table": {
+      "head": [
+       "Application",
+       "Recommended product",
+       "Typical wire",
+       "Typical opening"
+      ],
+      "rows": [
+       [
+        "Load-bearing and non-load-bearing walls",
+        "Construction Welded Wire Mesh Panel",
+        "2.5–6.0 mm",
+        "50×50–200×200 mm"
+       ],
+       [
+        "Road, bridge deck and structural reinforcement",
+        "Welded Rebar Mesh Panel (HRB400 / ribbed rebar)",
+        "6.0–12.0 mm",
+        "100×100–200×200 mm"
+       ],
+       [
+        "Floor heating slabs",
+        "Floor Heating Wire Mesh Panel",
+        "2.0–4.0 mm",
+        "50×50–150×150 mm"
+       ],
+       [
+        "Outdoor or damp environments",
+        "Galvanized Wire Mesh Panel",
+        "2.0–6.0 mm",
+        "25×25–200×200 mm"
+       ],
+       [
+        "Corrosion-resistant or coloured finishes",
+        "PVC-Coated Wire Mesh Panel",
+        "3.0–6.0 mm",
+        "50×50–200×200 mm"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Why welded rebar mesh instead of manual tying",
+     "p": [
+      "Welded rebar mesh is produced on automatic lines with controlled spacing and weld strength. According to our technical articles, it can reduce paving cracks by more than 75% and save 50%–70% of tying labour compared with manually tied rebar.",
+      "Rebar mesh is made from HRB400 or cold-rolled ribbed rebar rebar with bar diameters from 4 mm to 14 mm, panel lengths up to 12 m and widths up to 3.4 m, with longitudinal spacing of 100, 150 or 200 mm."
+     ]
+    },
+    {
+     "h2": "What to check before ordering",
+     "ul": [
+      "Specification and spacing: wire diameter and mesh opening to your structural drawing",
+      "Material grade: low-carbon steel, galvanized wire, stainless steel or CRB rebar",
+      "Wire diameter tolerance: controlled within ±0.2 mm",
+      "Edge details: flat, folded or hooked edges for handling and fixing",
+      "Packing: panels can be stacked alternately and packed on pallets for forklift handling"
+     ]
+    },
+    {
+     "h2": "Custom sizes",
+     "p": [
+      "Panels can be cut, bent and folded to your drawing. Send the panel size, wire diameter, mesh opening, quantity and destination port — we will confirm production feasibility and quote within 24 working hours."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the standard panel size for construction wire mesh?",
+     "a": "Common sizes are 1.0 × 2.0 m and 1.2 × 2.4 m; rebar mesh can be made up to 12 m × 3.4 m. Panels can also be cut to your size."
+    },
+    {
+     "q": "Do you make panels to drawing?",
+     "a": "Yes. Special specifications are manufactured to sample or drawing, including folded edges, hooks and non-standard panel sizes."
+    },
+    {
+     "q": "How are panels packed for export?",
+     "a": "Panels are stacked alternately and packed on steel or wooden pallets for forklift handling, with shipping marks to your instruction."
+    },
+    {
+     "q": "What is the difference between welded mesh and rebar mesh?",
+     "a": "Welded wire mesh panels use 2–8 mm low-carbon or galvanized wire for walls, slabs, floor heating and protection. Rebar mesh panels use 6–12 mm HRB400 / ribbed rebar ribbed rebar for structural reinforcement."
+    }
+   ]
+  },
+  {
+   "slug": "mining",
+   "nav": "Mining & Underground Support",
+   "name": "Mining Support Mesh and Underground Protection",
+   "title": "Mining Support Mesh: Welded Rebar Mesh, Chain Link Mesh & Screen Panels",
+   "meta_title": "Mining Support Mesh: Welded Rebar, Chain Link & Screen | Huizhong",
+   "meta_description": "Mining support mesh from Anping: welded rebar mesh, chain link mesh, crimped screen, ladder beam. Wire 2–16 mm, made to your drawing.",
+   "h1": "Mining Support Mesh and Underground Protection",
+   "intro": "Underground roadways need support that follows the shape of the roof and ribs, installs quickly and holds anchor bolts securely. Our mining series covers welded rebar mesh, chain link mesh, crimped woven mesh, composite screen panels, geogrid and ladder beams.",
+   "image": "/kycp/2376.html",
+   "products": [
+    "/kycp/2376.html",
+    "/kycp/2378.html",
+    "/kycp/2377.html",
+    "/kycp/2379.html",
+    "/kycp/2380.html",
+    "/kycp/2382.html",
+    "/kycp/2383.html",
+    "/kycp/2421.html"
+   ],
+   "body": [
+    {
+     "h2": "Types of coal mine support mesh",
+     "table": {
+      "head": [
+       "Product",
+       "Wire diameter",
+       "Mesh opening",
+       "Construction"
+      ],
+      "rows": [
+       [
+        "Mining Support Mesh / Coal Mine Support Mesh",
+        "3.8–8.0 mm",
+        "60×60–120×120 mm",
+        "Welded or woven"
+       ],
+       [
+        "Mining Chain Link Mesh",
+        "3.0–5.0 mm",
+        "50×50–100×100 mm",
+        "Chain link (diamond) woven"
+       ],
+       [
+        "Crimped Woven Wire Mesh for Mining",
+        "2.0–6.0 mm",
+        "10×10–50×50 mm",
+        "Crimped woven"
+       ],
+       [
+        "Edge-Wrapped Crimped Wire Mesh",
+        "3.0–6.0 mm",
+        "10×10–50×50 mm",
+        "Crimped woven, edges wrapped"
+       ],
+       [
+        "Polyurethane-Coated Steel Wire Screen",
+        "3.0–6.0 mm",
+        "20×20–100×100 mm",
+        "Welded, PU coated"
+       ],
+       [
+        "High-Strength Hexagonal Wire Mesh",
+        "2.0–4.0 mm",
+        "50×50–100×100 mm",
+        "Double-twist hexagonal"
+       ],
+       [
+        "Rebar Ladder Beam",
+        "Main bar 8–16 mm",
+        "Width 300–600 mm",
+        "Welded ladder beam"
+       ],
+       [
+        "Mining Geogrid",
+        "PP / HDPE",
+        "30×30–40×40 mm",
+        "Biaxial geogrid"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "What to specify",
+     "ul": [
+      "Roadway section: panel width, height and shape to match the arch or rectangle",
+      "Wire diameter: 3.8–8.0 mm is the common range for support mesh",
+      "Mesh opening: 60–120 mm; smaller openings give more surface support",
+      "Material: Q235 low-carbon steel, or galvanized wire for wet conditions",
+      "Anchoring: bolt spacing and plate size to your support plan"
+     ]
+    },
+    {
+     "h2": "Welded rebar mesh: strength where it matters",
+     "p": [
+      "Welded rebar mesh is made on automatic lines with controlled spacing and weld strength. According to our technical articles, it reduces road paving cracks by more than 75% and saves 50%–70% of tying labour compared with manual tying — the same principle of consistent weld quality applies to mining rebar mesh.",
+      "Welded mesh uses HRB400 or cold-rolled ribbed rebar rebar, bar diameter 6–12 mm, length up to 12 m and width up to 3.4 m, with longitudinal spacing of 100, 150 or 200 mm."
+     ]
+    },
+    {
+     "h2": "Roadway case photos",
+     "p": [
+      "See our Case Studies for photos of steel rebar woven mesh, welded rebar mesh and chain link support mesh installed in coal mine roadways and at the rock face."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which support mesh is used in coal mine roadways?",
+     "a": "Welded rebar mesh, welded wire mesh, chain link mesh, crimped woven mesh and composite screen panels. The choice depends on roadway conditions, anchor spacing and the required surface support."
+    },
+    {
+     "q": "What wire diameter and opening should I use for mining support mesh?",
+     "a": "Typical ranges are 3.8–8.0 mm wire and 60–120 mm openings. Smaller openings and thicker wire give more support but weigh more and cost more."
+    },
+    {
+     "q": "Do you supply geogrid and ladder beams too?",
+     "a": "Yes — rebar ladder beams, mining geogrid, edge-wrapped crimped mesh and hexagonal mesh can be shipped together with support mesh."
+    },
+    {
+     "q": "Can panels be made to the roadway shape?",
+     "a": "Yes. Send the roadway drawing and we will make panels to the required width, height and shape."
+    }
+   ]
+  },
+  {
+   "slug": "highway-railway",
+   "nav": "Highways & Railways",
+   "name": "Fencing and Mesh for Highways and Railways",
+   "title": "Fencing and Mesh for Highways and Railways",
+   "meta_title": "Highway & Railway Fencing: 3D Fence, Guardrail, Anti-Glare | Huizhong",
+   "meta_description": "Highway and railway wire mesh: 3D curved fence, W-beam guardrail, anti-glare mesh, rockfall protection nets. Factory-direct from Anping.",
+   "h1": "Fencing and Mesh for Highways and Railways",
+   "intro": "Road and rail projects need more than a boundary fence: anti-glare mesh on medians, guardrails on bends, anti-throw nets on bridges and rockfall nets on cuttings. All are supplied to project drawings.",
+   "image": "/hlwjl/2396.html",
+   "products": [
+    "/hlwjl/2396.html",
+    "/hlwjl/2385.html",
+    "/hlwjl/2386.html",
+    "/hlwjl/2392.html",
+    "/hlwjl/2391.html",
+    "/hlwjl/2400.html",
+    "/bpfhw/2417.html",
+    "/bpfhw/2419.html"
+   ],
+   "body": [
+    {
+     "h2": "Typical applications",
+     "table": {
+      "head": [
+       "Location",
+       "Product",
+       "Key specification"
+      ],
+      "rows": [
+       [
+        "Highway boundary",
+        "Highway Fence (3D curved or welded mesh)",
+        "Wire 3.0–5.0 mm, mesh 50×200 mm, height 1.8–2.4 m"
+       ],
+       [
+        "Median strip",
+        "Highway Anti-Glare Mesh",
+        "Wire 2.0–3.0 mm, width 0.7–1.0 m"
+       ],
+       [
+        "Roadside and bends",
+        "Municipal Road Guardrail (W-beam)",
+        "W-beam 310×85 mm, thickness 2.5–4.0 mm"
+       ],
+       [
+        "Railway boundary",
+        "Railway Fence",
+        "Wire 3.0–5.0 mm, height 1.8–2.4 m"
+       ],
+       [
+        "Bridge parapets",
+        "Bridge Anti-Throw Net",
+        "Wire 2.0–3.0 mm, height 1.0–2.5 m"
+       ],
+       [
+        "Slopes and cuttings",
+        "Active / Passive Rockfall Protection Net",
+        "Rope 8–22 mm, mesh 300×300 mm"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Choosing fence height and mesh",
+     "p": [
+      "Boundary fences for highways and railways are usually 1.8 m to 2.4 m high with 3.0–5.0 mm wire. 3D curved fence with 50 × 200 mm mesh is the most common choice because the V-shaped bends give rigidity without heavy wire. Where higher security or longer spans are needed, double-wire fence (6/5/6 or 8/6/8 mm) or 358 mesh can be used."
+     ]
+    },
+    {
+     "h2": "Surface protection for long service life",
+     "p": [
+      "Hot-dip galvanized wire with a polyester powder coat is the standard finish for roadside fences. Galvanizing protects the wire at cuts and scratches, and the powder coat gives colour and UV resistance. For coastal or de-icing-salt environments, specify the zinc coating weight and powder thickness in your inquiry."
+     ]
+    },
+    {
+     "h2": "Rockfall and slope protection",
+     "p": [
+      "Where a road or railway passes below a rock slope, active nets lie against the slope and are anchored to stop loose rock moving, while passive ring nets stand clear and catch falling rock. Rope diameters are typically 8–16 mm for active nets and 16–22 mm for passive nets, with 300 × 300 mm mesh."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What fence is used along highways?",
+     "a": "3D curved fence or welded mesh fence at 1.8–2.4 m high, with 3.0–5.0 mm wire and 50 × 200 mm mesh, is the most common. Double-wire fence and 358 mesh are used where higher security is needed."
+    },
+    {
+     "q": "What is the purpose of anti-glare mesh on highway medians?",
+     "a": "It blocks headlight glare from oncoming traffic while allowing air flow, reducing accident risk on divided roads."
+    },
+    {
+     "q": "Do you supply complete sets with posts?",
+     "a": "Yes — posts, clamps, bolts and caps are supplied with the panels to match the project drawings."
+    }
+   ]
+  },
+  {
+   "slug": "airport-perimeter-security",
+   "nav": "Airport & Perimeter Security",
+   "name": "Airport and Perimeter Security Fencing",
+   "title": "Airport and Perimeter Security Fencing",
+   "meta_title": "Airport Security Fencing: 358 Mesh, Y-Post & 3D Fence | Huizhong",
+   "meta_description": "Airport perimeter security fencing: 358 anti-climb mesh, Y-post fence with razor wire, 3D curved fence and double-wire fence.",
+   "h1": "Airport and Perimeter Security Fencing",
+   "intro": "Perimeter security starts with a fence that cannot be cut or climbed quickly. Our 358 mesh fence, Y-post prison fence, double-wire fence and 3D curved fence are made to project specifications with matching posts and accessories.",
+   "image": "/hlwjl/2390.html",
+   "products": [
+    "/hlwjl/2390.html",
+    "/hlwjl/2398.html",
+    "/hlwjl/2400.html",
+    "/hlwjl/2384.html",
+    "/hlwjl/2396.html",
+    "/hlwjl/2397.html"
+   ],
+   "body": [
+    {
+     "h2": "Security fence options",
+     "table": {
+      "head": [
+       "Product",
+       "Mesh",
+       "Wire",
+       "Typical height"
+      ],
+      "rows": [
+       [
+        "Airport Fence",
+        "358 mesh 76.2×12.7 mm or 50×100 mm",
+        "3.0–5.0 mm",
+        "2.5–3.0 m"
+       ],
+       [
+        "Prison Fence (Y-Post Security Fence)",
+        "358 mesh 76.2×12.7 mm",
+        "3.0–4.0 mm",
+        "2.4–4.0 m"
+       ],
+       [
+        "3D Curved Fence",
+        "50×200 mm",
+        "3.0–5.0 mm",
+        "1.8–2.5 m"
+       ],
+       [
+        "Double-Wire Fence",
+        "50×200 mm",
+        "6/5/6 or 8/6/8 mm",
+        "1.8–2.4 m"
+       ],
+       [
+        "Highway Fence",
+        "50×200 or 75×150 mm",
+        "3.0–5.0 mm",
+        "1.8–2.4 m"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Why 358 mesh is used at airports and prisons",
+     "p": [
+      "358 mesh takes its name from its dimensions: 3 inch × 0.5 inch (76.2 × 12.7 mm) openings. The small apertures are too narrow for a hand or foot to grip and too small to pass objects through, and the 3–4 mm wire is welded at every intersection, making it slow to cut. With Y-shaped posts carrying razor wire or barbed wire, it forms a strong anti-climb perimeter."
+     ]
+    },
+    {
+     "h2": "Accessories and finishes",
+     "ul": [
+      "Y-posts, square posts and round posts with caps",
+      "Razor wire, barbed wire and brackets on request",
+      "Hot-dip galvanized + powder coated in RAL colours",
+      "Clamps, bolts, hinges and gate frames"
+     ]
+    },
+    {
+     "h2": "Planning a perimeter",
+     "p": [
+      "Send the perimeter length, required height, mesh type and any gate positions. We will confirm panel sizes, post spacing and quantities, and quote within 24 working hours."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does 358 mesh mean?",
+     "a": "358 refers to 3 inch × 0.5 inch (76.2 × 12.7 mm) mesh openings. It is a welded anti-climb mesh used for airports, prisons and high-security perimeters."
+    },
+    {
+     "q": "Can razor wire be added to the fence?",
+     "a": "Yes. Razor wire, barbed wire and brackets can be supplied with the fence and fitted on Y-posts or brackets."
+    },
+    {
+     "q": "Do you supply gates?",
+     "a": "Gate frames and posts can be quoted with the fence; send the opening width and gate type."
+    }
+   ]
+  },
+  {
+   "slug": "residential-garden",
+   "nav": "Residential & Garden",
+   "name": "Residential, Garden and Landscape Fencing",
+   "title": "Residential, Garden and Landscape Fencing",
+   "meta_title": "Garden & Residential Fencing: 3D Fence, Picket, Chain Link | Huizhong",
+   "meta_description": "Residential and garden fencing: 3D curved fence, zinc-steel picket fence, chain link and lawn fencing. PVC colours, custom heights.",
+   "h1": "Residential, Garden and Landscape Fencing",
+   "intro": "From garden boundaries and estate perimeters to sports courts and grassland, the right fence balances appearance, privacy and cost. Panels and rolls are supplied with posts and accessories in standard sizes or custom heights.",
+   "image": "/hlwjl/2400.html",
+   "products": [
+    "/hlwjl/2400.html",
+    "/hlwjl/2387.html",
+    "/hlwjl/2384.html",
+    "/hlwjl/2397.html",
+    "/hlwjl/2393.html",
+    "/hlwjl/2394.html"
+   ],
+   "body": [
+    {
+     "h2": "Which fence suits a garden or estate?",
+     "table": {
+      "head": [
+       "Product",
+       "Look",
+       "Typical use"
+      ],
+      "rows": [
+       [
+        "3D Curved Fence",
+        "Clean horizontal lines with V-bends",
+        "Estate perimeters, villa boundaries, commercial landscaping"
+       ],
+       [
+        "Zinc-Steel Residential Fence",
+        "Picket-style, decorative",
+        "Villas, gardens, residential communities"
+       ],
+       [
+        "Double-Wire Fence",
+        "Strong, uniform grid",
+        "Community boundaries, industrial parks"
+       ],
+       [
+        "Chain Link Fence",
+        "Open, economical",
+        "Sports courts, gardens, temporary enclosures"
+       ],
+       [
+        "Lawn Fencing",
+        "Low welded panels",
+        "Garden edges, flower beds, small enclosures"
+       ],
+       [
+        "Grassland Fence Netting",
+        "Flexible woven rolls",
+        "Pasture, grazing land, fencing of large areas"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Colours and finishes",
+     "p": [
+      "Welded fences are hot-dip galvanized and then powder coated. Common colours are dark green (RAL 6005), black (RAL 9005), grey (RAL 7016) and white, with custom RAL colours available for larger orders. PVC-coated chain link and welded mesh give a thicker, softer surface in green, black or white."
+     ]
+    },
+    {
+     "h2": "Heights and sizes",
+     "p": [
+      "Garden and residential fences are usually 0.8–1.5 m high, estate and community fences 1.5–2.0 m, and sports court fences 3.0–4.5 m. Panels are typically 2.0–3.0 m wide with posts at 2.5–3.0 m spacing."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the most popular fence for villas and gardens?",
+     "a": "3D curved fence in dark green or black is the most popular for estates and villas; zinc-steel picket fence is chosen where a more decorative look is wanted."
+    },
+    {
+     "q": "Can you match a specific RAL colour?",
+     "a": "Yes. Standard colours are green, black, grey and white; other RAL colours can be powder coated for larger orders."
+    },
+    {
+     "q": "Do you supply fence posts and fixings?",
+     "a": "Yes — posts, clamps, bolts and caps are supplied with the panels."
+    }
+   ]
+  },
+  {
+   "slug": "gabion-slope-engineering",
+   "nav": "Gabion & Slope Engineering",
+   "name": "Gabion and Slope Protection Engineering",
+   "title": "Gabion and Slope Protection Engineering",
+   "meta_title": "Gabion Boxes, Reno Mattresses & Rockfall Nets | Huizhong",
+   "meta_description": "Gabion boxes, reno mattresses, gabion mesh and rockfall protection nets for river banks, retaining walls and slopes. Factory-direct.",
+   "h1": "Gabion and Slope Protection Engineering",
+   "intro": "Gabion structures are flexible, free-draining and tolerant of settlement — which is why they are used for retaining walls, river banks, coastal works and slope stabilisation. We supply gabion boxes, baskets, mattresses and rockfall nets in galvanized, Galfan and PVC-coated wire.",
+   "image": "/dlw/2409.html",
+   "products": [
+    "/dlw/2409.html",
+    "/dlw/2412.html",
+    "/dlw/2415.html",
+    "/dlw/2414.html",
+    "/bpfhw/2416.html",
+    "/bpfhw/2417.html",
+    "/bpfhw/2419.html",
+    "/bpfhw/2420.html"
+   ],
+   "body": [
+    {
+     "h2": "Where gabions are used",
+     "ul": [
+      "Retaining walls for roads, railways and building platforms",
+      "River training, bank protection and channel linings",
+      "Coastal protection and sea walls",
+      "Slope stabilisation and landslide repair",
+      "Landscaping walls and garden features",
+      "Rockfall barriers and slope nets (with our slope protection series)"
+     ]
+    },
+    {
+     "h2": "Choosing gabion and mattress sizes",
+     "table": {
+      "head": [
+       "Product",
+       "Standard size",
+       "Wire",
+       "Mesh"
+      ],
+      "rows": [
+       [
+        "Gabion Box",
+        "1×1×1, 2×1×1, 3×1×1, 4×1×1 m",
+        "2.7–4.0 mm",
+        "60×80 / 80×100 / 100×120 mm"
+       ],
+       [
+        "Gabion Basket",
+        "1×1×1, 2×1×1, 3×1×1 m",
+        "2.7–4.0 mm",
+        "60×80 / 80×100 mm"
+       ],
+       [
+        "Reno Mattress",
+        "2×1, 3×2, 6×2 m; 0.17–0.30 m thick",
+        "2.0–3.0 mm",
+        "60×80 mm"
+       ],
+       [
+        "Gabion Mesh (rolls)",
+        "1–4 m wide × 25–50 m",
+        "2.0–4.0 mm",
+        "60×80 / 80×100 / 100×120 mm"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Coating choice: galvanized, Galfan or PVC",
+     "p": [
+      "Hot-dip galvanized wire with 60–290 g/m² zinc coating suits normal soils and fresh water. Galfan (Zn-5%Al) gives longer life in salt water and aggressive environments. PVC coating adds abrasion resistance and colour where the coating remains undamaged — it is common for coastal and architectural work."
+     ]
+    },
+    {
+     "h2": "Slope protection nets",
+     "p": [
+      "For rock slopes, active nets (rope 8–16 mm, mesh 300 × 300 mm) lie against the slope and are anchored; passive ring nets (rope 16–22 mm, 300 mm rings) stand away from the slope to catch falling rock. Systems are made to site drawings."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which gabion coating is best for coastal projects?",
+     "a": "Galfan (Zn-5%Al) or PVC-coated wire is preferred for coastal and salt-water environments; hot-dip galvanized with a high coating weight is suitable for fresh water and normal soils."
+    },
+    {
+     "q": "What stone size should be used to fill gabions?",
+     "a": "Stone should be hard, durable and sized to stay inside the mesh — typically 100–250 mm for boxes with 60–120 mm mesh, with larger stones placed at the exposed face."
+    },
+    {
+     "q": "Do you supply mattresses for channel lining?",
+     "a": "Yes. Reno mattresses in 2×1 m, 3×2 m and 6×2 m with 0.17, 0.23 or 0.30 m thickness are available in galvanized, Galfan and PVC-coated wire."
+    }
+   ]
+  }
+ ],
+ "guides": [
+  {
+   "slug": "gabion-mesh-size-wire-diameter-guide",
+   "title": "How to Choose Gabion Mesh Size and Wire Diameter",
+   "meta_title": "Gabion Mesh Size & Wire Diameter: How to Choose | Huizhong",
+   "meta_description": "Gabion mesh size (60×80, 80×100, 100×120 mm) and wire diameter (2.0–4.0 mm) explained: which to use for retaining walls, mattresses, coastal and slope work.",
+   "date": "2026-12-10",
+   "category": "Buying Guide",
+   "excerpt": "Mesh size controls stone retention and how fast the boxes fill; wire diameter and coating control strength and life. Here is how to pick both for retaining walls, mattresses and coastal work.",
+   "image": "/dlw/2409.html",
+   "products": [
+    "/dlw/2409.html",
+    "/dlw/2412.html",
+    "/dlw/2415.html",
+    "/dlw/2414.html"
+   ],
+   "body": [
+    {
+     "p": [
+      "Gabion specification usually comes down to two numbers: mesh size and wire diameter. Get them right and the structure holds its shape and lasts; get them wrong and you either pay for wire you do not need or lose stones through the mesh."
+     ]
+    },
+    {
+     "h2": "Gabion mesh sizes and what they are for",
+     "table": {
+      "head": [
+       "Mesh size (mm)",
+       "Typical use",
+       "Notes"
+      ],
+      "rows": [
+       [
+        "60 × 80",
+        "Reno mattresses, light retaining walls, landscaping",
+        "Small openings retain smaller stone and give a neat face"
+       ],
+       [
+        "80 × 100",
+        "General gabion boxes for retaining walls and river banks",
+        "The most common general-purpose size"
+       ],
+       [
+        "100 × 120",
+        "Larger boxes, faster filling, heavier stone",
+        "Use where stone supply is coarse and filling speed matters"
+       ],
+       [
+        "50 × 50 – 75 × 75",
+        "Decorative and architectural gabion walls",
+        "Fine stone fill for a smooth appearance"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Wire diameter: strength and handling",
+     "p": [
+      "Standard gabion wire runs from 2.0 mm to 4.0 mm. Thicker wire adds strength and resistance to stone impact during filling, but it also makes the mesh stiffer and heavier to handle."
+     ],
+     "table": {
+      "head": [
+       "Wire diameter",
+       "Typical use"
+      ],
+      "rows": [
+       [
+        "2.0–2.2 mm",
+        "Reno mattresses, light garden and landscape gabions"
+       ],
+       [
+        "2.7 mm",
+        "Standard gabion boxes for retaining walls and river works"
+       ],
+       [
+        "3.0–3.5 mm",
+        "Higher walls, exposed faces, heavier stone fill"
+       ],
+       [
+        "3.5–4.0 mm",
+        "Coastal protection, heavily loaded or high-impact structures"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Coating: the real driver of service life",
+     "p": [
+      "Wire diameter gives strength; coating gives life. Hot-dip galvanized wire is usually specified at 60–290 g/m² zinc coating. Galfan (Zn-5%Al) gives better resistance in salt water and humid conditions. PVC coating (0.4–0.6 mm over galvanized wire) adds abrasion resistance and colour for coastal and architectural work."
+     ]
+    },
+    {
+     "h2": "Practical selection checklist",
+     "ul": [
+      "Confirm the design life and environment: fresh water, salt water, industrial or landfill leachate",
+      "Match mesh to stone: 60×80 mm with 100–150 mm stone; 100×120 mm with 150–250 mm stone",
+      "Choose wire diameter by wall height and exposure: 2.7 mm for normal boxes, 3.0–4.0 mm for higher or exposed faces",
+      "Specify coating weight or alloy, not just 'galvanized'",
+      "Order lacing wire and stiffeners with the boxes — they are part of the structure",
+      "Allow for fold-down packing and 10–15% extra units for site losses"
+     ]
+    },
+    {
+     "h2": "Get a specification check",
+     "p": [
+      "Send your wall height, fill stone size and site environment. We will confirm mesh, wire diameter and coating, and quote within 24 working hours."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "hot-dip-galvanized-vs-galfan-vs-pvc-coated",
+   "title": "Hot-Dip Galvanized vs Galfan vs PVC-Coated Wire Mesh: Which to Choose",
+   "meta_title": "Hot-Dip Galvanized vs Galfan vs PVC Wire Mesh | Huizhong",
+   "meta_description": "Compare zinc coating weight, Galfan (Zn-5%Al) and PVC coating for wire mesh and gabion: corrosion resistance, cost, best applications and what to specify.",
+   "date": "2026-12-12",
+   "category": "Buying Guide",
+   "excerpt": "The wire itself is only half the specification — the coating decides how long the mesh lasts. Compare hot-dip galvanizing, Galfan and PVC coating on coating weight, environment and cost.",
+   "image": "/dlw/2415.html",
+   "products": [
+    "/dlw/2415.html",
+    "/dlw/2414.html",
+    "/dlw/2413.html",
+    "/hlwjl/2400.html"
+   ],
+   "body": [
+    {
+     "p": [
+      "Wire mesh and gabion structures fail first at the coating, not at the steel. Choosing between hot-dip galvanized, Galfan and PVC-coated wire is therefore a question of environment, design life and budget."
+     ]
+    },
+    {
+     "h2": "Comparison at a glance",
+     "table": {
+      "head": [
+       "Coating",
+       "What it is",
+       "Typical spec",
+       "Best for",
+       "Watch out for"
+      ],
+      "rows": [
+       [
+        "Hot-dip galvanized (HDG)",
+        "Zinc layer formed by dipping in molten zinc",
+        "60–290 g/m² zinc coating",
+        "Outdoor fencing, welded panels, gabion in normal soils and fresh water",
+        "Lower zinc weights wear faster; specify coating weight, not just 'galvanized'"
+       ],
+       [
+        "Electro-galvanized",
+        "Thin zinc layer by electrolysis",
+        "Thin, smooth finish",
+        "Indoor and light-duty mesh, shelving, temporary use",
+        "Not for long-term outdoor exposure"
+       ],
+       [
+        "Galfan (Zn-5%Al)",
+        "Zinc-aluminium alloy coating",
+        "240–290 g/m²",
+        "Gabion and slope nets in salt water, coastal and humid environments",
+        "Higher cost than HDG"
+       ],
+       [
+        "PVC coated",
+        "PVC layer over galvanized wire",
+        "0.4–0.6 mm PVC",
+        "Coastal gabion, coloured fencing, garden and architectural mesh",
+        "Coating can be damaged on sharp bends or heavy stone impact"
+       ],
+       [
+        "Powder coated",
+        "Polyester powder over galvanized wire",
+        "60–80 μm typical",
+        "Fencing and guardrails in RAL colours",
+        "Colour and UV performance depend on powder quality"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "How to read a galvanized specification",
+     "p": [
+      "'Galvanized' on its own says little. Ask for the zinc coating weight in g/m² (or the coating thickness in μm) and the standard it is tested to. Heavier coatings last longer, but very thick coatings can flake on tight bends — which is why fencing wire is often drawn and coated in a continuous line."
+     ]
+    },
+    {
+     "h2": "When Galfan is worth the extra cost",
+     "p": [
+      "Galfan contains about 5% aluminium with mischmetal additions. The alloy layer is more resistant to chloride attack than plain zinc, so Galfan is the usual choice for coastal gabion, sea walls and structures in saline ground. For inland retaining walls and normal fencing, hot-dip galvanized with a sound coating weight is the economical choice."
+     ]
+    },
+    {
+     "h2": "When to use PVC coating",
+     "p": [
+      "PVC coating is chosen for appearance (green, grey, black), for abrasion resistance, and for coastal gabion where the coating stays intact. Because the PVC layer is only 0.4–0.6 mm thick, damage at cut ends and sharp bends exposes the zinc underneath — specify galvanized wire under the PVC and handle panels with care."
+     ]
+    },
+    {
+     "h2": "Typical specification examples",
+     "ul": [
+      "Gabion for a river retaining wall: 2.7 mm wire, 80×100 mm mesh, hot-dip galvanized 240–260 g/m²",
+      "Coastal gabion: 2.7–3.0 mm wire, Galfan 240–290 g/m² or PVC-coated over galvanized wire",
+      "Highway fence: 4.0 mm wire, hot-dip galvanized + polyester powder coat 60–80 μm",
+      "Floor heating mesh (indoor): 2.0–3.0 mm electro-galvanized or cold-rolled wire"
+     ]
+    },
+    {
+     "h2": "Ask for a coating recommendation",
+     "p": [
+      "Tell us where the mesh will be installed and the expected service life. We will recommend the coating and quote within 24 working hours."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "welded-wire-mesh-panel-weight-aperture-chart",
+   "title": "Welded Wire Mesh Panel Weight and Aperture Chart",
+   "meta_title": "Welded Wire Mesh Panel Weight Chart (kg/m²) | Huizhong",
+   "meta_description": "Calculate welded wire mesh panel weight from wire diameter and mesh opening. Formula, weight table for 3–8 mm wire and 100–200 mm openings, plus buying tips.",
+   "date": "2026-12-15",
+   "category": "Technical Guide",
+   "excerpt": "Weight per square metre depends on wire diameter and mesh opening. Use the formula, check the table, and use weight to compare quotes on a like-for-like basis.",
+   "image": "/wpjl/2372.html",
+   "products": [
+    "/wpjl/96.html",
+    "/wpjl/102.html",
+    "/wpjl/2372.html",
+    "/wpjl/2370.html"
+   ],
+   "body": [
+    {
+     "p": [
+      "Freight, handling and structural load all depend on the weight of a welded wire mesh panel. Because weight is driven by two numbers — wire diameter and mesh opening — you can estimate it before you ask for a quotation, and use it to compare suppliers fairly."
+     ]
+    },
+    {
+     "h2": "The formula",
+     "p": [
+      "For square mesh with wire diameter d (mm) and opening a (mm), the weight per square metre is approximately: weight (kg/m²) = 12.35 × d² ÷ a.",
+      "For rectangular mesh with openings a × b (mm): weight (kg/m²) = 6.17 × d² × (1/a + 1/b).",
+      "The constant comes from the unit weight of steel wire (d² ÷ 162 kg per metre). It assumes plain carbon steel; stainless steel is about 1–2% heavier, and galvanizing adds a small amount that is usually ignored."
+     ]
+    },
+    {
+     "h2": "Weight table for square mesh (kg/m²)",
+     "table": {
+      "head": [
+       "Wire diameter",
+       "100 mm",
+       "150 mm",
+       "200 mm"
+      ],
+      "rows": [
+       [
+        "3.0 mm",
+        "1.11",
+        "0.74",
+        "0.56"
+       ],
+       [
+        "4.0 mm",
+        "1.98",
+        "1.32",
+        "0.99"
+       ],
+       [
+        "5.0 mm",
+        "3.09",
+        "2.06",
+        "1.54"
+       ],
+       [
+        "6.0 mm",
+        "4.45",
+        "2.96",
+        "2.22"
+       ],
+       [
+        "8.0 mm",
+        "7.90",
+        "5.27",
+        "3.95"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Worked example",
+     "p": [
+      "A 4.0 mm wire panel with 200 × 200 mm openings weighs about 0.99 kg/m². A 2.0 × 2.4 m panel is 4.8 m², so it weighs about 4.7 kg. One hundred panels come to roughly 470 kg — before pallets and packing. That is the number to use when checking freight."
+     ]
+    },
+    {
+     "h2": "Weight and panel size in practice",
+     "ul": [
+      "Wire diameter tolerance: ±0.2 mm; a '4.0 mm' panel at 3.8 mm weighs about 10% less",
+      "Panel sizes: 1.0×2.0 m, 1.2×2.4 m, up to 2.4×3.0 m; rebar mesh up to 12×3.4 m",
+      "Packing weight: add pallets (typically 15–30 kg each) and strapping for shipping",
+      "Compare quotes at the same wire diameter, mesh opening and panel size — weight makes the comparison objective"
+     ]
+    },
+    {
+     "h2": "Check the weight on your quotation",
+     "p": [
+      "Send your panel size, wire diameter and mesh opening. We will confirm the theoretical weight and quote within 24 working hours."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "3d-curved-fence-vs-chain-link-fence",
+   "title": "3D Curved Fence vs Chain Link Fence: How to Choose",
+   "meta_title": "3D Curved Fence vs Chain Link Fence: Pros, Cons & Cost | Huizhong",
+   "meta_description": "Compare 3D curved welded fence and chain link fence on strength, appearance, wind load, installation, lifespan and cost to choose the right boundary fence.",
+   "date": "2026-12-18",
+   "category": "Buying Guide",
+   "excerpt": "Both are economical boundary fences, but they behave differently in wind, on uneven ground and in appearance. Here is a practical comparison.",
+   "image": "/hlwjl/2400.html",
+   "products": [
+    "/hlwjl/2400.html",
+    "/hlwjl/2397.html",
+    "/hlwjl/2384.html",
+    "/hlwjl/2396.html"
+   ],
+   "body": [
+    {
+     "p": [
+      "3D curved fence (welded mesh panels with V-shaped bends) and chain link fence are the two most common boundary fences for industrial, commercial and sports sites. The right choice depends on terrain, appearance requirements, security level and how the fence will be installed."
+     ]
+    },
+    {
+     "h2": "Side-by-side comparison",
+     "table": {
+      "head": [
+       "Factor",
+       "3D Curved Fence",
+       "Chain Link Fence"
+      ],
+      "rows": [
+       [
+        "Construction",
+        "Welded mesh panels 3.0–5.0 mm wire, 50×200 mm mesh, V-bends",
+        "Woven diamond mesh 1.8–4.0 mm wire, 40–100 mm mesh, in rolls"
+       ],
+       [
+        "Appearance",
+        "Straight, rigid, modern; powder coated in RAL colours",
+        "Open, transparent; galvanized or PVC coated"
+       ],
+       [
+        "Strength",
+        "High rigidity; V-bends resist bending; hard to cut",
+        "Flexible; can be cut with wire cutters; tensioned between posts"
+       ],
+       [
+        "Terrain",
+        "Best on level ground, or stepped panels on gentle slopes",
+        "Follows uneven ground and curves well"
+       ],
+       [
+        "Wind load",
+        "More solid surface catches wind",
+        "Open mesh lets wind through"
+       ],
+       [
+        "Installation",
+        "Panels bolt to posts — fast on straight runs",
+        "Requires tensioning and stretching — slower, more skill"
+       ],
+       [
+        "Typical use",
+        "Estates, industrial parks, highways, sports courts",
+        "Sports courts, gardens, temporary fencing, large areas"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Choose 3D curved fence when",
+     "ul": [
+      "You want a clean, rigid boundary that looks modern",
+      "The perimeter is straight and level, or can be stepped",
+      "You want colour matching to buildings or branding",
+      "You need panel installation with minimal site work"
+     ]
+    },
+    {
+     "h2": "Choose chain link fence when",
+     "ul": [
+      "The ground is uneven or the boundary curves",
+      "You need a tall fence for sports courts at lower cost",
+      "You need a temporary or relocatable enclosure",
+      "You want maximum visibility and airflow"
+     ]
+    },
+    {
+     "h2": "Specification tips",
+     "p": [
+      "For 3D fence, specify wire diameter (3.0–5.0 mm), mesh 50 × 200 mm, panel height and width, post size and spacing, and the powder-coat colour over hot-dip galvanized wire. For chain link, specify wire diameter, mesh size (50 × 50 mm is common), roll height, post diameter and wall thickness, and the coating (hot-dip galvanized or PVC)."
+     ]
+    },
+    {
+     "h2": "Need help choosing?",
+     "p": [
+      "Send the perimeter length, terrain and photos. We will recommend the fence type, post spacing and quantities, and quote within 24 working hours."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "mining-support-mesh-types-installation",
+   "title": "Mining Support Mesh: Types, Wire Diameter and Installation",
+   "meta_title": "Mining Support Mesh: Types, Wire Size & Installation | Huizhong",
+   "meta_description": "Welded rebar mesh, chain link, crimped woven mesh, composite screen and ladder beams for coal mine roadway support: sizes, selection and installation steps.",
+   "date": "2026-12-20",
+   "category": "Technical Guide",
+   "excerpt": "Support mesh holds the surface of a roadway between rock bolts. This guide covers the main types, typical wire diameters and openings, and how panels are installed underground.",
+   "image": "/kycp/2376.html",
+   "products": [
+    "/kycp/2376.html",
+    "/kycp/2378.html",
+    "/kycp/2377.html",
+    "/kycp/2383.html",
+    "/kycp/2379.html"
+   ],
+   "body": [
+    {
+     "p": [
+      "Underground coal mine roadways are supported by rock bolts and a surface layer that stops small rock falling between them. That surface layer is the support mesh — and choosing the right type depends on the roof condition, the bolt pattern and how the roadway will be used."
+     ]
+    },
+    {
+     "h2": "Main types of support mesh",
+     "table": {
+      "head": [
+       "Type",
+       "Construction",
+       "Wire diameter",
+       "Mesh opening",
+       "Best for"
+      ],
+      "rows": [
+       [
+        "Welded rebar mesh",
+        "Welded ribbed rebar grid",
+        "6–12 mm rebar",
+        "100–200 mm",
+        "High-strength support in heavily loaded roadways"
+       ],
+       [
+        "Welded wire mesh",
+        "Welded low-carbon wire grid",
+        "3.8–8.0 mm",
+        "60–120 mm",
+        "General roadway roof and rib support"
+       ],
+       [
+        "Chain link mesh",
+        "Woven diamond mesh",
+        "3.0–5.0 mm",
+        "50–100 mm",
+        "Flexible support on uneven surfaces, easy to shape"
+       ],
+       [
+        "Crimped woven mesh",
+        "Crimped and woven wire",
+        "2.0–6.0 mm",
+        "10–50 mm",
+        "Fine screening, rib protection, edge wrapping"
+       ],
+       [
+        "Composite screen panel",
+        "Welded wire with polyurethane coating",
+        "3.0–6.0 mm",
+        "20–100 mm",
+        "Anti-clogging screens, wet and sticky ground"
+       ],
+       [
+        "Hexagonal mesh",
+        "Double-twist woven",
+        "2.0–4.0 mm",
+        "50–100 mm",
+        "Flexible confinement and rib support"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Choosing wire diameter and opening",
+     "p": [
+      "Typical support mesh uses 3.8–8.0 mm wire with openings from 60 mm to 120 mm. Thicker wire and smaller openings give more surface support but add weight and cost. For most gate roads, 4–6 mm wire with 100 × 100 mm mesh is a practical balance; for heavily loaded or fractured ground, use welded rebar mesh or smaller openings."
+     ]
+    },
+    {
+     "h2": "Installation: how support mesh is placed",
+     "ul": [
+      "Scale loose rock and check the roof and ribs before installing mesh",
+      "Lay the panel against the roof or rib, starting from the previously supported area",
+      "Overlap adjacent panels by at least one mesh opening (or as specified) and fix them together with tying wire or clips",
+      "Drill and install rock bolts through the mesh openings; tighten the bearing plates so the mesh is held firmly against the rock",
+      "Work from supported ground towards the face; never stand under unsupported roof",
+      "Inspect the mesh after bolting for gaps, loose corners and damaged wires"
+     ]
+    },
+    {
+     "h2": "Welded rebar mesh: what to specify",
+     "p": [
+      "Welded rebar mesh uses HRB400 or cold-rolled ribbed rebar rebar, 6–12 mm bar diameter, panels up to 12 m long and 3.4 m wide, with longitudinal spacing of 100, 150 or 200 mm. Specify the bar diameter, spacing, panel size, weld strength requirement and any galvanizing."
+     ]
+    },
+    {
+     "h2": "Related products",
+     "p": [
+      "Our mining series includes welded support mesh, chain link mesh, crimped woven mesh, edge-wrapped mesh, composite screen panels, geogrid and rebar ladder beams. Send your roadway drawing for a quotation within 24 working hours."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "how-to-install-gabion-boxes-on-a-slope",
+   "title": "How to Install Gabion Boxes on a Slope: Step by Step",
+   "meta_title": "How to Install Gabion Boxes on a Slope: 8 Steps | Huizhong",
+   "meta_description": "Step-by-step guide to installing gabion boxes on a slope: foundation prep, assembly, lacing, filling stone, lids, geotextile and quality checks.",
+   "date": "2026-12-22",
+   "category": "Installation Guide",
+   "excerpt": "Gabion walls are built from the bottom up, one course at a time. Here are the eight steps, from preparing the foundation to checking the finished face.",
+   "image": "/dlw/2409.html",
+   "products": [
+    "/dlw/2409.html",
+    "/dlw/2412.html",
+    "/dlw/2411.html",
+    "/dlw/2415.html"
+   ],
+   "body": [
+    {
+     "p": [
+      "Gabion retaining walls and slope protection work are built from the bottom of the slope upwards. Each course is tied to the one below and filled with stone, so the structure acts as a flexible, free-draining mass rather than a rigid wall."
+     ]
+    },
+    {
+     "h2": "Step 1: Prepare the foundation",
+     "p": [
+      "Excavate to the design line and level. The foundation must be stable, compacted and reasonably level — a gabion sitting on soft or uneven ground will settle and distort. On slopes, cut a stepped foundation so each course has a level seat."
+     ]
+    },
+    {
+     "h2": "Step 2: Place geotextile where required",
+     "p": [
+      "Where the design calls for a filter layer, lay geotextile between the gabion and the soil behind it, with overlaps of at least 300 mm. This stops fine soil washing into the stone fill while letting water drain."
+     ]
+    },
+    {
+     "h2": "Step 3: Assemble the boxes",
+     "ul": [
+      "Unfold the box flat on firm ground and bring the side and end panels up",
+      "Join the corners with lacing wire or spiral binders, working from one corner around the box",
+      "Fix internal diaphragms (stiffeners) at the specified spacing to stop the box bulging",
+      "Tie every corner and edge firmly — the box should keep its shape when lifted"
+     ]
+    },
+    {
+     "h2": "Step 4: Place and connect the first course",
+     "p": [
+      "Lift or slide the assembled box into position on the prepared foundation. Lace each box to its neighbour along all vertical edges and to the course below along the base, so the whole wall acts as one structure."
+     ]
+    },
+    {
+     "h2": "Step 5: Fill with stone",
+     "p": [
+      "Fill with hard, durable stone sized to the mesh — typically 100–250 mm for 60–120 mm mesh. Place larger stones at the exposed face for a neat appearance, and fill in layers of about 300 mm, compacting gently. Avoid overfilling: leave the top 25–50 mm clear so the lid can be closed and laced flat."
+     ]
+    },
+    {
+     "h2": "Step 6: Close and lace the lids",
+     "p": [
+      "Fold the lid down and lace it to the side and end panels along every edge, including diaphragms. Check that the lid sits flat and that no stones sit on the lacing line."
+     ]
+    },
+    {
+     "h2": "Step 7: Build the next course",
+     "p": [
+      "Set the next course back as designed (often by 150–300 mm per course for a battered face) and repeat. Lace each new course to the one below. Stagger vertical joints between courses where possible."
+     ]
+    },
+    {
+     "h2": "Step 8: Backfill and check",
+     "ul": [
+      "Backfill behind the wall with free-draining granular material as designed",
+      "Check alignment, level and face batter as each course is completed",
+      "Check that lacing is complete and no stones protrude at joints",
+      "Confirm the top is level and the wall is tied into the slope at the ends"
+     ]
+    },
+    {
+     "h2": "Need gabions for your project?",
+     "p": [
+      "Send the wall height, length, fill stone size and site environment. We will recommend box size, wire diameter and coating, and quote within 24 working hours."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq_center": [
+  {
+   "group": "About the factory",
+   "items": [
+    {
+     "q": "Are you a factory or a trading company?",
+     "a": "We are a factory. Our plant is in Anping County, Hebei — the Hometown of Wire Mesh in China. Since 2018 we have run our own wire drawing, welding and hot-dip galvanizing lines: 20 automatic mesh welding machines, 10 wire drawing machines and 1 galvanizing line, a 10,000 m² workshop and 25 staff. Monthly capacity is 300 tons."
+    },
+    {
+     "q": "What is your monthly capacity and equipment?",
+     "a": "20 automatic mesh welding machines, 10 wire drawing machines and 1 hot-dip galvanizing line. Monthly capacity is 300 tons; large orders scheduled in advance can be delivered in about 15 days."
+    },
+    {
+     "q": "Can we visit your factory or have a video tour?",
+     "a": "Yes — you are welcome to visit us in Anping, or we can arrange a live video tour of the workshop, warehouse and production line at your convenience."
+    },
+    {
+     "q": "Which markets do you export to?",
+     "a": "We have 3 years of export experience, mainly to Europe, the Middle East, Southeast Asia, Central Asia, Russia and Mongolia. We also produce export orders for domestic trading companies."
+    },
+    {
+     "q": "What are your working hours?",
+     "a": "8:30–18:00 China time (GMT+8), Monday to Saturday. WhatsApp is usually the fastest way to reach us, and we reply to inquiries within 24 hours."
+    }
+   ]
+  },
+  {
+   "group": "Products & specifications",
+   "items": [
+    {
+     "q": "What products do you manufacture?",
+     "a": "Five series: welded wire mesh panels (construction panels, rebar mesh, floor heating mesh, galvanized, PVC-coated and stainless panels), mining products, fencing, gabion and slope protection nets — 48 standard products, plus custom specifications made to sample or drawing."
+    },
+    {
+     "q": "What wire diameters and zinc coating do you use?",
+     "a": "Wire diameter is 0.8–6 mm for most panels (6–12 mm bar for rebar mesh). Zinc coating is typically 40–60 g/m² for electro-galvanized and 200–280 g/m² for hot-dip galvanized. Tell us the coating weight your standard requires."
+    },
+    {
+     "q": "What is the difference between hot-dip and electro galvanized?",
+     "a": "Hot-dip galvanizing gives a much thicker zinc layer (typically 200–280 g/m²) and better corrosion resistance for outdoor use. Electro galvanizing (40–60 g/m²) has a smoother surface and is cheaper, suitable for indoor or light-duty use."
+    },
+    {
+     "q": "What standards can you manufacture to?",
+     "a": "Panels are commonly made to GB/T 1499.3, ASTM A185, BS 4483, EN 10223-7 or your project specification. Tell us the standard and we will confirm wire diameter, mesh, weld strength and coating in writing before production."
+    },
+    {
+     "q": "Can you make panels to our drawing or sample?",
+     "a": "Yes. We make special panel sizes, mesh openings, wire diameters, folded edges, special-shaped panels and colours to drawing or sample. Custom samples take about 7 working days."
+    }
+   ]
+  },
+  {
+   "group": "Samples, MOQ & lead time",
+   "items": [
+    {
+     "q": "Can you send free samples?",
+     "a": "Yes. Standard samples are free of charge; you only cover the courier freight (or send us your DHL / FedEx account). Samples usually ship within 3–5 days."
+    },
+    {
+     "q": "What is your MOQ?",
+     "a": "Standard panels: 500 m² (trial orders negotiable); PVC-coated panels 300 m²; stainless steel panels 100 m²; rebar mesh one batch of about 3–5 tons. Mixed sizes in one container are fine."
+    },
+    {
+     "q": "How long is the lead time?",
+     "a": "Standard sizes: 3–7 days after deposit. Custom panels: 7–15 days. Peak season (July–August) may take 5–10 days longer."
+    },
+    {
+     "q": "Do you accept trial or small orders?",
+     "a": "Yes. Trial orders are welcome and can be negotiated below the standard MOQ; we can also load mixed sizes in one 20GP container."
+    },
+    {
+     "q": "Do you keep stock?",
+     "a": "Common sizes are produced in regular batches and some are kept in stock. Tell us the size and quantity and we will confirm the earliest shipping date."
+    }
+   ]
+  },
+  {
+   "group": "Price, payment & shipping",
+   "items": [
+    {
+     "q": "Why are there no prices on the website?",
+     "a": "Wire mesh price depends on wire diameter, mesh opening, zinc coating, quantity and freight. Send your specification and destination port and we will quote accurately within 24 working hours."
+    },
+    {
+     "q": "What are your payment terms?",
+     "a": "T/T 30% deposit and 70% balance against copy of B/L; irrevocable L/C at sight is also acceptable. Terms are confirmed on the proforma invoice."
+    },
+    {
+     "q": "Can you quote FOB and CIF? Which port?",
+     "a": "Yes. We usually ship from Tianjin or Qingdao and can quote FOB, CFR or CIF to your port."
+    },
+    {
+     "q": "How are products packed and how much fits in a container?",
+     "a": "Panels: waterproof paper + plastic bag, palletized or loose-packed with steel straps and stretch film. Rolls: plastic bag per roll. A 20GP holds about 18–22 tons — roughly 600 panels of 1.2 × 2.4 m, 2.5 mm — and a 40HQ about 24 tons, depending on specification. We confirm the loading plan before booking."
+    },
+    {
+     "q": "What shipping documents do you provide?",
+     "a": "Packing list, commercial invoice, certificate of origin (CO, Form A / Form E) and fumigation certificate where required. Material certificates and inspection records for your order are available on request."
+    }
+   ]
+  },
+  {
+   "group": "Quality, documents & after-sales",
+   "items": [
+    {
+     "q": "Do you have ISO or CE certificates?",
+     "a": "We do not hold ISO 9001 or CE certification at present. What we provide instead: material certificates, wire diameter / mesh / weld strength inspection records and zinc coating test data with your order, photos or video before shipment, and we welcome third-party inspection (SGS, BV or your nominated inspector)."
+    },
+    {
+     "q": "What quality checks do you do?",
+     "a": "Incoming wire checks; wire diameter, mesh opening and weld tensile strength checks during production; zinc coating weight tests where specified; and final inspection with photos or video before packing."
+    },
+    {
+     "q": "What is your warranty?",
+     "a": "We guarantee the goods for 30 days after arrival. If any quality problem is caused by our production, send photos and packing details — we will replace the goods in your next shipment or issue a credit."
+    },
+    {
+     "q": "Do you accept third-party inspection?",
+     "a": "Yes. SGS, BV or your nominated inspector is welcome before shipment. Inspection cost is normally on the buyer's side unless agreed otherwise."
+    },
+    {
+     "q": "Can you do OEM / private label?",
+     "a": "Yes. Labels, cartons, pallets and marks can carry your brand, and we produce to your drawings or samples. A simple MOQ applies for custom packing."
+    }
+   ]
+  },
+  {
+   "group": "Custom & cooperation",
+   "items": [
+    {
+     "q": "What makes you different from other suppliers?",
+     "a": "We are a real factory in Anping with our own wire drawing, welding and galvanizing lines — no middleman margin, you can see your order on video, standard sizes ship in 3–7 days and samples are free."
+    },
+    {
+     "q": "Can we discuss credit terms?",
+     "a": "For a first order we work on T/T or L/C. After several completed orders we are open to discussing credit terms."
+    }
+   ]
+  }
+ ],
+ "downloads": [
+  {
+   "slug": "catalog",
+   "name": "Huizhong Wire Mesh — Product Catalog 2026",
+   "desc": "All five product series with key specifications, materials and finishes. 6 pages, PDF.",
+   "file": "assets/files/huizhong-wire-mesh-catalog.pdf",
+   "meta": "PDF · 6 pages · 0.6 MB"
+  },
+  {
+   "slug": "welded-wire-mesh-panels",
+   "name": "Welded Wire Mesh Panels — Datasheet",
+   "desc": "Specifications for the 8 standard panels: wire diameter, mesh opening, material, finish, panel size and custom options.",
+   "file": "assets/files/datasheet-welded-wire-mesh-panels.pdf",
+   "meta": "PDF · 2 pages"
+  },
+  {
+   "slug": "mining-products",
+   "name": "Mining Products — Datasheet",
+   "desc": "Support mesh, chain link mesh, crimped woven mesh, screen panels, geogrid and ladder beams for coal mine roadway support.",
+   "file": "assets/files/datasheet-mining-products.pdf",
+   "meta": "PDF · 2 pages"
+  },
+  {
+   "slug": "fencing",
+   "name": "Fencing — Datasheet",
+   "desc": "3D curved fence, double-wire fence, 358 security fence, chain link, highway and railway fence specifications.",
+   "file": "assets/files/datasheet-fencing.pdf",
+   "meta": "PDF · 2 pages"
+  },
+  {
+   "slug": "gabion",
+   "name": "Gabion — Datasheet",
+   "desc": "Gabion boxes, baskets, Reno mattresses and mesh rolls: sizes, wire diameters, mesh types and coatings.",
+   "file": "assets/files/datasheet-gabion.pdf",
+   "meta": "PDF · 2 pages"
+  },
+  {
+   "slug": "slope-protection",
+   "name": "Slope Protection — Datasheet",
+   "desc": "Active and passive rockfall protection nets, flexible slope protection nets and ring nets.",
+   "file": "assets/files/datasheet-slope-protection.pdf",
+   "meta": "PDF · 2 pages"
+  }
+ ],
+ "legal": {
+  "privacy": [
+   {
+    "p": [
+     "This Privacy Policy explains how Hebei Huizhong Wire Mesh Products Co., Ltd. (\"Huizhong Wire Mesh\", \"we\", \"us\") handles personal information collected through this website (the \"Site\"). Last updated: 25 December 2026."
+    ]
+   },
+   {
+    "h2": "Who we are",
+    "p": [
+     "Hebei Huizhong Wire Mesh Products Co., Ltd. is a wire mesh manufacturer located at 500 m northeast of Taicheng Village, Anping County, Hengshui City, Hebei Province, China. For privacy questions or requests, contact us by phone or WhatsApp at +86 132 9222 0020, or through the inquiry form on this Site."
+    ]
+   },
+   {
+    "h2": "Information we collect",
+    "ul": [
+     "Information you give us in an inquiry form or by email, WhatsApp or phone: name, email address, phone / WhatsApp number, company name, country, product interest, quantity and message content.",
+     "Technical information collected automatically: IP address, browser type, device type, pages viewed and referring page. Server logs are used for security and troubleshooting.",
+     "Analytics information (only if you accept analytics cookies): pages visited, approximate location derived from IP, device and browser, and how you arrived at the Site."
+    ]
+   },
+   {
+    "h2": "How we use your information",
+    "ul": [
+     "To respond to your inquiry and prepare quotations",
+     "To process orders, arrange production, shipping and after-sales service",
+     "To improve the Site and understand which products and pages are useful (only with analytics consent)",
+     "To keep the Site secure and prevent misuse or fraud",
+     "To comply with legal, tax and accounting obligations"
+    ]
+   },
+   {
+    "h2": "Legal basis for processing",
+    "p": [
+     "Where the GDPR or similar law applies, we rely on: your consent (for inquiry forms and analytics cookies); taking steps at your request before entering a contract (quotations, samples, orders); our legitimate interests (operating and securing the Site, responding to business inquiries); and legal obligations (accounting and tax records)."
+    ]
+   },
+   {
+    "h2": "Cookies and analytics",
+    "p": [
+     "Strictly necessary storage is used to remember your cookie choice and to keep the Site secure. Analytics cookies (Google Analytics 4) are used only if you click \"Accept all\" in the cookie banner. You can change your choice at any time via \"Cookie settings\" in the footer. See our Cookie Policy for details."
+    ]
+   },
+   {
+    "h2": "Sharing your information",
+    "p": [
+     "We do not sell personal information. We share it only with service providers who help us operate the Site and our business — for example web hosting, email and analytics providers (such as Google), and shipping or inspection partners where needed to fulfil an order — under appropriate confidentiality and data protection terms, or where required by law."
+    ]
+   },
+   {
+    "h2": "Retention",
+    "p": [
+     "Inquiry records are kept for as long as needed to respond to your request and follow up on business, normally up to 24 months unless an order is placed; order and accounting records are kept as long as required by law. Analytics data is retained according to the settings of our analytics provider. Server logs are kept for a limited period for security purposes."
+    ]
+   },
+   {
+    "h2": "International transfers",
+    "p": [
+     "Our Site, email and analytics services may be hosted or processed outside your country. Where personal data is transferred internationally, we take reasonable steps to ensure it receives an adequate level of protection, for example through standard contractual clauses offered by our service providers."
+    ]
+   },
+   {
+    "h2": "Your rights",
+    "p": [
+     "Depending on where you live, you may have the right to access, correct, delete, restrict or object to the processing of your personal data, to data portability, to withdraw consent at any time, and to lodge a complaint with your local data protection authority. To exercise these rights, contact us using the details above."
+    ]
+   },
+   {
+    "h2": "Security",
+    "p": [
+     "We use reasonable technical and organisational measures to protect personal information against loss, misuse and unauthorised access. The Site does not process online payments, and we do not ask for payment card details through the Site."
+    ]
+   },
+   {
+    "h2": "Children",
+    "p": [
+     "The Site is intended for business users and is not directed to children under 16. We do not knowingly collect personal information from children."
+    ]
+   },
+   {
+    "h2": "Changes to this policy",
+    "p": [
+     "We may update this Privacy Policy from time to time. The date at the top of this page shows when it was last revised."
+    ]
+   }
+  ],
+  "cookie": [
+   {
+    "p": [
+     "This Cookie Policy explains how this Site uses cookies and similar technologies (such as localStorage). Last updated: 25 December 2026."
+    ]
+   },
+   {
+    "h2": "What cookies we use",
+    "table": {
+     "head": [
+      "Category",
+      "Name",
+      "Purpose",
+      "Set when",
+      "Duration"
+     ],
+     "rows": [
+      [
+       "Strictly necessary",
+       "hz_consent (localStorage)",
+       "Remembers your cookie choice so the banner is not shown again",
+       "When you choose Accept all or Essential only",
+       "Until you clear browser storage"
+      ],
+      [
+       "Analytics (optional)",
+       "_ga",
+       "Google Analytics 4 — distinguishes users",
+       "Only after you click Accept all",
+       "Up to 2 years"
+      ],
+      [
+       "Analytics (optional)",
+       "_ga_<container-id>",
+       "Google Analytics 4 — keeps session state",
+       "Only after you click Accept all",
+       "Up to 2 years"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "No advertising cookies",
+    "p": [
+     "We do not use advertising, retargeting or social media tracking cookies on this Site."
+    ]
+   },
+   {
+    "h2": "Your choice",
+    "p": [
+     "When you first visit the Site, a banner lets you choose \"Accept all\" or \"Essential only\". If you choose Essential only, Google Analytics is not loaded and no analytics cookies are set. You can change your choice at any time by clicking \"Cookie settings\" in the footer, which reopens the banner and resets your preference."
+    ]
+   },
+   {
+    "h2": "Managing cookies in your browser",
+    "p": [
+     "You can also delete or block cookies through your browser settings. Blocking strictly necessary storage may affect the cookie banner and some site features."
+    ]
+   },
+   {
+    "h2": "More information",
+    "p": [
+     "For information about how we handle personal data, see our Privacy Policy. For questions, contact us at +86 132 9222 0020 (phone / WhatsApp)."
+    ]
+   }
+  ]
+ }
+}
