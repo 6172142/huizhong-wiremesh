@@ -35,7 +35,7 @@ ADDRESS = "500 m northeast of Taicheng Village, Anping County, Hengshui City, He
 ICP = "冀ICP备2020025734号-1"
 GEO_LAT, GEO_LNG = 38.226, 115.519
 GA4_ID = ""                   # e.g. "G-XXXXXXXXXX" — loaded only after cookie consent
-GSC_VERIFY = ""               # Google Search Console verification token
+GSC_VERIFY = "8rVEnBR749kKnvRamwMb5RZf0IVivG8H1KIOfw-A3KQ"   # Google Search Console verification token (pages.dev property)
 SOCIAL = {"linkedin": "", "youtube": "", "facebook": ""}
 
 # ---- overrides from crawl/site_config.json (editable in the admin panel)
