@@ -8,8 +8,8 @@
  *
  * Environment variables (Pages project → Settings → Variables and Secrets):
  *   RESEND_API_KEY    (secret, required for e-mail)   e.g. re_xxxxxxxx
- *   INQUIRY_TO        sales inbox, comma separated    e.g. aihuizhong888@qq.com,sales@huizhongwiremesh.com
- *   INQUIRY_FROM      verified sender on Resend       e.g. Huizhong Website <inquiry@huizhongwiremesh.com>
+ *   INQUIRY_TO        sales inbox, comma separated    e.g. aihuizhong888@qq.com,sales@huizhong-wiremesh.pages.dev
+ *   INQUIRY_FROM      verified sender on Resend       e.g. Huizhong Website <inquiry@yourdomain.com>
  *   AUTO_REPLY        "1" (default) to send the buyer a confirmation, "0" to disable
  *   WEBHOOK_URL       optional. WeCom / DingTalk / Feishu group robot webhook
  *   TURNSTILE_SECRET  optional. If set, a Turnstile token (field "cf-turnstile-response") is required
@@ -29,7 +29,7 @@ const ALLOWED_EXT = {
   zip: 'application/zip',
 };
 const DEFAULT_WHATSAPP = '+86 132 9222 0020';
-const DEFAULT_SITE_URL = 'https://huizhongwiremesh.com/';
+const DEFAULT_SITE_URL = 'https://huizhong-wiremesh.pages.dev/';
 
 function json(body, status = 200) {
   return new Response(JSON.stringify(body), {

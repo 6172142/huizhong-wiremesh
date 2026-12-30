@@ -13,7 +13,7 @@ from html.parser import HTMLParser
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, 'en_site')
 OUT = os.path.join(ROOT, 'crawl', 'seo', 'site_check_report.md')
-SITE_BASE = 'https://huizhongwiremesh.com'
+SITE_BASE = 'https://huizhong-wiremesh.pages.dev'
 
 sys.path.insert(0, os.path.join(ROOT, 'crawl'))
 

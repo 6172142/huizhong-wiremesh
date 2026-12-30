@@ -16,3 +16,6 @@ __pycache__/
 同行英文站*.md
 惠中官网*
 惠中英文独立站搭建方案.md
+
+# local helper for driving the desktop browser (never commit)
+crawl/_ui.py

@@ -1,4 +1,4 @@
-# robots.txt — Huizhong Wire Mesh (huizhongwiremesh.com)
+# robots.txt — Huizhong Wire Mesh (huizhong-wiremesh.pages.dev)
 # All crawlers, search engines and AI assistants are welcome. Nothing is blocked.
 
 User-agent: *
@@ -49,4 +49,4 @@ Allow: /
 User-agent: meta-externalagent
 Allow: /
 
-Sitemap: https://huizhongwiremesh.com/sitemap.xml
+Sitemap: https://huizhong-wiremesh.pages.dev/sitemap.xml

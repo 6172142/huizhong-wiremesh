@@ -41,9 +41,3 @@
   ! Cache-Control
   Cache-Control: public, max-age=604800
 
-# The pages.dev project domain must never compete with huizhongwiremesh.com in search
-https://:project.pages.dev/*
-  X-Robots-Tag: noindex
-
-https://:version.:project.pages.dev/*
-  X-Robots-Tag: noindex

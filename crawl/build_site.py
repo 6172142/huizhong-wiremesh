@@ -15,7 +15,7 @@ CRAWL = os.path.join(ROOT, 'crawl')
 OUT = os.path.join(ROOT, 'en_site')
 
 # ============================================================ CONFIG (edit here)
-SITE_BASE = "https://huizhongwiremesh.com"   # Cloudflare Pages custom domain, no trailing slash
+SITE_BASE = "https://huizhong-wiremesh.pages.dev"   # Cloudflare Pages free domain (no custom domain yet)
 ZH_BASE = "http://www.aihuizhong.com"         # Chinese site origin
 HREFLANG_ZH = False   # False: standalone English domain -> hreflang en + x-default (self) only
 BRAND = "Huizhong Wire Mesh"
@@ -1485,7 +1485,7 @@ sm.append('</urlset>')
 fp = os.path.join(OUT, 'sitemap.xml')
 open(fp, 'w', encoding='utf-8', newline='\n').write('\n'.join(sm) + '\n')
 
-ROBOTS = '''# robots.txt — Huizhong Wire Mesh (huizhongwiremesh.com)
+ROBOTS = '''# robots.txt — Huizhong Wire Mesh (huizhong-wiremesh.pages.dev)
 # All crawlers, search engines and AI assistants are welcome. Nothing is blocked.
 
 User-agent: *
@@ -1643,12 +1643,6 @@ HEADERS = '''# Cloudflare Pages headers  (https://developers.cloudflare.com/page
   ! Cache-Control
   Cache-Control: public, max-age=604800
 
-# The pages.dev project domain must never compete with huizhongwiremesh.com in search
-https://:project.pages.dev/*
-  X-Robots-Tag: noindex
-
-https://:version.:project.pages.dev/*
-  X-Robots-Tag: noindex
 '''
 open(os.path.join(OUT, '_headers'), 'w', encoding='utf-8', newline='\n').write(HEADERS)
 

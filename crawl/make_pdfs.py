@@ -166,7 +166,7 @@ def header(doc, kicker, title, subtitle=None, title_size=22):
 
 def footer(doc, n, total):
     doc.line(ML, H - 46, W - ML, H - 46, LINE, 0.7)
-    doc.text(ML, H - 31, "Hebei Huizhong Wire Mesh Products Co., Ltd.  ·  huizhongwiremesh.com  ·  WhatsApp +86 132 9222 0020", 7.6, False, GREY)
+    doc.text(ML, H - 31, "Hebei Huizhong Wire Mesh Products Co., Ltd.  ·  huizhong-wiremesh.pages.dev  ·  WhatsApp +86 132 9222 0020", 7.6, False, GREY)
     doc.text(W - ML - 70, H - 31, f"Page {n} / {total}", 7.6, False, GREY, align='right', width=70)
 
 
@@ -258,7 +258,7 @@ def contact_block(doc, y, title="Talk to our sales team"):
         "Sales: Manager Hui +86 132 9222 0020   ·   Manager Wang +86 156 1489 5552",
         "Address: 500 m northeast of Taicheng Village, Anping County, Hengshui City, Hebei Province, China",
         "Working hours: 8:30-18:00 (GMT+8), Monday to Saturday  ·  Reply within 24 working hours",
-        "Inquiry form: huizhongwiremesh.com/contact/  ·  Factory visits and live video tours welcome",
+        "Inquiry form: huizhong-wiremesh.pages.dev/contact/  ·  Factory visits and live video tours welcome",
     ]
     ty = y + 40
     for ln in lines:
@@ -338,7 +338,7 @@ def build_datasheet(cat, total_pages=2):
     y = h2(doc, y, f"{len(PROD[cat]['items'])} standard products")
     y = table(doc, y, ["Product", "Key specification", "MOQ", "Lead time"], [128, 190, 90, 91], product_rows(cat), size=8.0, bold_first=True)
     y += 14
-    y = para(doc, y, "Prices are quoted per order - there is no fixed list price. Send the product, wire diameter, mesh size, quantity and destination port and we reply with a quotation within 24 working hours. Standard products are also listed online at huizhongwiremesh.com/products/", 8.4, GREY, lead=12.2)
+    y = para(doc, y, "Prices are quoted per order - there is no fixed list price. Send the product, wire diameter, mesh size, quantity and destination port and we reply with a quotation within 24 working hours. Standard products are also listed online at huizhong-wiremesh.pages.dev/products/", 8.4, GREY, lead=12.2)
     y += 8
     # FAQ
     y = h2(doc, y, "Frequently asked questions")
@@ -382,7 +382,7 @@ def build_catalog():
     doc.line(ML + 8, 640, W - ML, 640, (0.30, 0.65, 0.70), 0.8)
     doc.text(ML + 8, 664, "WhatsApp / WeChat  +86 132 9222 0020", 10, True, WHITE)
     doc.text(ML + 8, 682, "Phone  +86 318 702 3465   ·   QQ  139967575", 9, False, (0.84, 0.94, 0.95))
-    doc.text(ML + 8, 700, "huizhongwiremesh.com  ·  Anping County, Hengshui City, Hebei Province, China", 9, False, (0.84, 0.94, 0.95))
+    doc.text(ML + 8, 700, "huizhong-wiremesh.pages.dev  ·  Anping County, Hengshui City, Hebei Province, China", 9, False, (0.84, 0.94, 0.95))
     doc.text(W - ML - 120, H - 52, "01 / 06", 8, False, (0.70, 0.88, 0.91), align='right', width=120)
 
     # ---------- page 2: company profile
