@@ -6,14 +6,14 @@ Brief: clean HTML for each product page and the FAQ page; Organization, Breadcru
 
 | Item | Result |
 |---|---|
-| HTML pages scanned | 100 |
+| HTML pages scanned | 101 |
 | Product pages | 48 |
 | FAQ page questions | 27 |
 | Pages with inquiry form | 56 |
 | Pages with issues | 0 |
 | CSS mobile breakpoints | 12 |
 | Images in assets/img | 538 |
-| Site size | 39.2 MB |
+| Site size | 39.3 MB |
 
 ## Issues by page
 

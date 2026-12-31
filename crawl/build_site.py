@@ -21,7 +21,7 @@ HREFLANG_ZH = False   # False: standalone English domain -> hreflang en + x-defa
 BRAND = "Huizhong Wire Mesh"
 COMPANY = "Hebei Huizhong Wire Mesh Products Co., Ltd."
 BUILD_DATE = "2026-12-25"
-ASSET_V = "20261229b"   # cache-busting query for style.css / main.js (bump when they change)
+ASSET_V = "20261231a"   # cache-busting query for style.css / main.js (bump when they change)
 
 EMAIL = ""                    # e.g. "sales@aihuizhong.com" — leave empty until the mailbox is ready
 WHATSAPP = "8613292220020"    # wa.me number, digits only
@@ -341,7 +341,7 @@ def header(path):
 <main id="main">
 '''
 
-def footer(path):
+def footer(path, cta=True):
     d = depth_of(path)
     def u(x):
         return link(x, d)
@@ -352,8 +352,7 @@ def footer(path):
     wa_text = e("Hello Huizhong Wire Mesh, I would like a quotation.")
     cookie_link = u('/cookie-policy/')
     privacy_link = u('/privacy-policy/')
-    return f'''</main>
-<section class="cta-band">
+    cta_html = f'''<section class="cta-band">
   <div class="container cta-in">
     <div>
       <h2>Need a quotation or a custom size?</h2>
@@ -365,7 +364,9 @@ def footer(path):
     </div>
   </div>
 </section>
-<footer class="site-footer">
+''' if cta else ''
+    return f'''</main>
+{cta_html}<footer class="site-footer">
   <div class="container footer-grid">
     <div class="f-col f-brand">
       <a class="brand brand-light" href="{u('/')}"><span class="brand-mark">HZ</span><span class="brand-name"><b>HUIZHONG</b><i>WIRE MESH</i></span></a>
@@ -382,6 +383,7 @@ def footer(path):
         <li><a href="{u('/about/')}">About Us</a></li>
         <li><a href="{u('/cases/')}">Case Studies</a></li>
         <li><a href="{u('/factory/')}">Inside Our Factory</a></li>
+        <li><a href="{u('/materials/')}">Materials &amp; Finishes</a></li>
         <li><a href="{u('/blog/')}">Blog &amp; Guides</a></li>
         <li><a href="{u('/faq/')}">FAQ</a></li>
         <li><a href="{u('/downloads/')}">Downloads</a></li>
@@ -565,7 +567,7 @@ def build_home():
     title = "Wire Mesh Manufacturer in Anping, China | Huizhong Wire Mesh"
     desc = "Factory-direct wire mesh manufacturer in Anping, China: welded panels, mining mesh, fencing, gabion and slope nets. Custom to drawing, free samples in 3–5 days."
     _all_faq = {x['q']: x for g in CONTENT['faq_center'] for x in g['items']}
-    faq_home = [_all_faq[q] for q in h.get('faq_pick', []) if q in _all_faq] or [x for g in CONTENT['faq_center'] for x in g['items']][:6] or PAGES['faq']
+    faq_home = ([_all_faq[q] for q in h.get('faq_pick', []) if q in _all_faq] or [x for g in CONTENT['faq_center'] for x in g['items']])[:4] or PAGES['faq']
     ld = [org_ld(), website_ld(),
           {"@context": "https://schema.org", "@type": "WebPage", "@id": SITE_BASE + "/#webpage", "url": SITE_BASE + "/",
            "name": title, "description": desc, "isPartOf": {"@id": SITE_BASE + "/#website"}, "about": {"@id": SITE_BASE + "/#organization"},
@@ -599,9 +601,6 @@ def build_home():
         <a class="btn btn-primary btn-lg" href="contact/#inquiry">{e(h['cta_primary'])}</a>
         <a class="btn btn-ghost-dark btn-lg" href="downloads/">{e(h['cta_secondary'])} &rarr;</a>
       </div>
-      <div class="hero-trust">
-        <span><b>Free samples</b> 3–5 days</span><span><b>24h</b> quotation</span><span><b>48</b> standard products</span><span><b>FOB / CIF</b> Tianjin · Qingdao</span>
-      </div>
     </div>
     <div class="hero-visual" data-parallax>
       <span class="hv-glow" aria-hidden="true"></span>
@@ -629,11 +628,13 @@ def build_home():
         pr += f'<div class="promise" data-reveal style="--d:{i*70}ms"><span class="promise-ico">{_ico.get(p["k"], "")}</span><h3>{e(p["title"])}</h3><p>{e(p["text"])}</p></div>'
     out += f'''<section class="promise-band"><div class="container"><div class="promise-grid">{pr}</div></div></section>
 '''
-    # ---------------------------------------------------------------- why us
+    # ---------------------------------------------------------------- why us (3 core points; the rest lives on /about/)
     st = ''
-    for i, x in enumerate(CONTENT['company']['strengths']):
+    strengths = [x for x in CONTENT['company']['strengths'] if x.get('no') in ('01', '04', '05')]
+    for i, x in enumerate(strengths):
         st += f'<div class="step" data-reveal style="--d:{i*60}ms"><span class="step-no">{e(x["no"])}</span><h3>{e(x["title"])}</h3><p>{e(x["text"])}</p></div>'
-    fx = ''.join(f'<div class="fact"><small>{e(f[0])}</small><b>{e(f[1])}</b></div>' for f in CONTENT['company']['facts'])
+    facts = [f for i, f in enumerate(CONTENT['company']['facts']) if i in (0, 1, 2, 3, 4, 7)]
+    fx = ''.join(f'<div class="fact"><small>{e(f[0])}</small><b>{e(f[1])}</b></div>' for f in facts)
     mk = CONTENT['company']['markets']
     out += f'''<section class="section section-why" id="why-us">
   <div class="container">
@@ -670,9 +671,8 @@ def build_home():
   </div>
 </section>
 '''
-    # ---------------------------------------------------------------- 3D showcase
-    featured = ['/wpjl/96.html', '/wpjl/2373.html', '/kycp/2376.html', '/hlwjl/2400.html',
-                '/hlwjl/2397.html', '/dlw/2409.html', '/dlw/2412.html', '/bpfhw/2420.html']
+    # ---------------------------------------------------------------- 3D showcase (4 core products; full range on /products/)
+    featured = ['/hlwjl/2400.html', '/wpjl/96.html', '/dlw/2409.html', '/kycp/2376.html']
     rcards = ''
     for i, pth in enumerate(featured):
         nm = PROD[pth.strip('/').split('/')[0]]['items'][pth]['name']
@@ -682,17 +682,16 @@ def build_home():
 </a>'''
     out += f'''<section class="section section-render" id="3d">
   <div class="container">
-    <div class="sec-head center" data-reveal><div><span class="eyebrow">3D product preview</span><h2>See the product in 3D before you inquire</h2><p>Every product has a 3D render to preview its structure, alongside real factory photos, full specifications, MOQ and lead time.</p></div></div>
+    <div class="sec-head center" data-reveal><div><span class="eyebrow">3D product preview</span><h2>See the product in 3D before you inquire</h2><p>Four core products rendered in 3D — structure, panels and fittings. All 48 products have 3D views, real photos, full specifications, MOQ and lead time.</p></div></div>
     <div class="r-grid">{rcards}</div>
-    <p class="center-cta" data-reveal><a class="btn btn-primary btn-lg" href="products/">Browse all 48 products &rarr;</a></p>
+    <p class="center-cta" data-reveal><a class="sec-link" href="products/">View all 48 products &rarr;</a></p>
   </div>
 </section>
 '''
-    # ---------------------------------------------------------------- standard vs custom
+    # ---------------------------------------------------------------- standard vs custom (merged with the 4-step process)
     _df = SPECS['defaults']
-    std_items = ['Standard specifications as listed on each product page', 'Produced in regular batches for fast dispatch', _df['lead'], 'Free standard samples, sent in 3–5 days (freight collect)', 'Posts, clamps and accessories supplied matched']
+    std_items = ['Standard specifications as listed on each product page', _df['lead'], 'Free standard samples, sent in 3–5 days (freight collect)', 'Posts, clamps and accessories supplied matched']
     cus_items = [e(x) for x in SPECS['series']['wpjl']['custom'][:4]]
-    cus_items += ['Custom orders typically 7–15 days, confirmed in quotation']
     steps = ''.join(f'<div class="step" data-reveal style="--d:{i*70}ms"><span class="step-no">{e(x["no"])}</span><h3>{e(x["title"])}</h3><p>{e(x["text"])}</p></div>' for i, x in enumerate(h['custom_steps']))
     out += f'''<section class="section section-alt" id="custom">
   <div class="container">
@@ -701,23 +700,9 @@ def build_home():
       <div class="std-col"><h3>Standard specifications</h3><ul class="tick">{''.join(f'<li>{e(x)}</li>' for x in std_items)}</ul></div>
       <div class="std-col std-col-custom"><h3>Custom manufacturing — to drawing or sample</h3><ul class="tick">{''.join(f'<li>{x}</li>' for x in cus_items)}</ul></div>
     </div>
-    <p class="center-cta" data-reveal><a class="btn btn-primary" href="contact/#inquiry">Send your drawing or sample request</a></p>
-    <div class="sec-head center" style="margin-top:64px" data-reveal><div><span class="eyebrow">How it works</span><h2>{e(h['custom_title'])}</h2><p>{e(h['custom_text'])}</p></div></div>
+    <p class="spec-note" data-reveal>Materials and coatings: <a href="materials/">see materials &amp; surface finishes &rarr;</a></p>
+    <h3 class="subhead" data-reveal>{e(h['custom_title'])}</h3>
     <div class="steps-grid">{steps}</div>
-  </div>
-</section>
-'''
-    # ---------------------------------------------------------------- materials & finishes
-    mat_rows = ''.join(f'<tr><th scope="row">{e(m[0])}</th><td>{e(m[1])}</td><td>{e(m[2])}</td></tr>' for m in CONTENT['company']['materials'])
-    fin_rows = ''.join(f'<tr><th scope="row">{e(f[0])}</th><td>{e(f[1])}</td><td>{e(f[2])}</td></tr>' for f in CONTENT['company']['finishes'])
-    out += f'''<section class="section" id="materials">
-  <div class="container">
-    <div class="sec-head" data-reveal><div><span class="eyebrow">Materials &amp; finishes</span><h2>Materials, coatings and specifications</h2><p>Tell us the material, wire diameter, mesh opening and finish — or send the standard your project requires.</p></div></div>
-    <div class="two-col-tables" data-reveal>
-      <div><h3 class="tbl-title">Materials</h3><div class="table-wrap"><table class="spec-table"><thead><tr><th>Material</th><th>Used for</th><th>Finish options</th></tr></thead><tbody>{mat_rows}</tbody></table></div></div>
-      <div><h3 class="tbl-title">Surface finishes</h3><div class="table-wrap"><table class="spec-table"><thead><tr><th>Finish</th><th>What it is</th><th>Used on</th></tr></thead><tbody>{fin_rows}</tbody></table></div></div>
-    </div>
-    <p class="spec-note">Typical ranges for guidance. Exact coating weight, wire diameter tolerance and material grade are confirmed in your quotation.</p>
   </div>
 </section>
 '''
@@ -730,23 +715,19 @@ def build_home():
   </div>
 </section>
 '''
-    # ---------------------------------------------------------------- factory
+    # ---------------------------------------------------------------- factory + documents (merged: 4 photos + 4 documents)
     fac = ''
-    for pth, it in PAGES['factory']['items'].items():
+    for pth, it in list(PAGES['factory']['items'].items())[:4]:
         fac += f'''<a class="fac-item" href="{link('/factory/', d)}#factory"><img src="{img(EXT[pth]['images'][0])}" alt="{e(it['alt'])}" loading="lazy"><span>{e(it['name'])}</span></a>'''
+    doc_list = [x for i, x in enumerate(CONTENT['company']['documents']) if i in (0, 1, 2, 4)]
+    docs = ''.join(f'<div class="doc-card" data-reveal style="--d:{i*70}ms"><h3>{e(d[0])}</h3><p>{e(d[1])}</p></div>' for i, d in enumerate(doc_list))
     out += f'''<section class="section" id="factory">
   <div class="container">
-    <div class="sec-head" data-reveal><div><span class="eyebrow">Factory</span><h2>{e(h['factory_title'])}</h2><p>{e(h['factory_text'])}</p></div><a class="sec-link" href="factory/">Factory tour &rarr;</a></div>
-    <div class="fac-grid">{fac}</div>
-  </div>
-</section>
-'''
-    # ---------------------------------------------------------------- documents
-    docs = ''.join(f'<div class="doc-card" data-reveal style="--d:{i*70}ms"><h3>{e(d[0])}</h3><p>{e(d[1])}</p></div>' for i, d in enumerate(CONTENT['company']['documents']))
-    out += f'''<section class="section section-alt" id="documents">
-  <div class="container">
-    <div class="sec-head" data-reveal><div><span class="eyebrow">Quality &amp; documents</span><h2>{e(h['trust_title'])}</h2><p>{e(h['trust_sub'])}</p></div><a class="sec-link" href="downloads/">Download datasheets &rarr;</a></div>
-    <div class="doc-grid">{docs}</div>
+    <div class="sec-head" data-reveal><div><span class="eyebrow">Factory &amp; quality</span><h2>{e(h['factory_title'])}</h2><p>{e(h['factory_text'])}</p></div><a class="sec-link" href="factory/">Factory tour &rarr;</a></div>
+    <div class="fac-grid fac-grid-4">{fac}</div>
+    <div class="doc-head" data-reveal><h3 class="subhead">{e(h['trust_title'])}</h3><p>{e(h['trust_sub'])}</p></div>
+    <div class="doc-grid doc-grid-4">{docs}</div>
+    <p class="spec-note" data-reveal>Third-party inspection (SGS, BV or your nominated inspector) welcome. <a href="downloads/">Download datasheets &amp; catalog (PDF) &rarr;</a></p>
   </div>
 </section>
 '''
@@ -790,8 +771,34 @@ def build_home():
   </div>
 </section>
 '''
-    out += footer(path)
+    out += footer(path, cta=False)
     write_page(path, out, zh='/', pri='1.0')
+
+# ============================================================ MATERIALS
+def build_materials():
+    path = '/materials/'
+    d = depth_of(path)
+    title = "Wire Mesh Materials & Surface Finishes | Huizhong Wire Mesh"
+    desc = "Wire mesh materials (Q195/Q235, galvanized, stainless 304/316, rebar, Galfan) and finishes: hot-dip galvanized, electro-galvanized, PVC/PE and powder coated."
+    crumb_items = [('Home', '/'), ('Materials & Finishes', None)]
+    ld = [breadcrumb_ld(crumb_items, path),
+          {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": SITE_BASE + path,
+           "isPartOf": {"@id": SITE_BASE + "/#website"}, "inLanguage": "en"}]
+    out = head(title, desc, path, extra='\n'.join(jsonld(x) for x in ld), zh=None) + header(path)
+    out += page_hero("Materials & Surface Finishes",
+                     "Tell us the material, wire diameter, mesh opening and finish — or send the standard your project requires.", d, crumb_items)
+    mat_rows = ''.join(f'<tr><th scope="row">{e(m[0])}</th><td>{e(m[1])}</td><td>{e(m[2])}</td></tr>' for m in CONTENT['company']['materials'])
+    fin_rows = ''.join(f'<tr><th scope="row">{e(f[0])}</th><td>{e(f[1])}</td><td>{e(f[2])}</td></tr>' for f in CONTENT['company']['finishes'])
+    out += f'''<section class="section"><div class="container">
+    <div class="two-col-tables" data-reveal>
+      <div><h2 class="tbl-title">Materials</h2><div class="table-wrap"><table class="spec-table"><thead><tr><th>Material</th><th>Used for</th><th>Finish options</th></tr></thead><tbody>{mat_rows}</tbody></table></div></div>
+      <div><h2 class="tbl-title">Surface finishes</h2><div class="table-wrap"><table class="spec-table"><thead><tr><th>Finish</th><th>What it is</th><th>Used on</th></tr></thead><tbody>{fin_rows}</tbody></table></div></div>
+    </div>
+    <p class="spec-note">Typical ranges for guidance. Exact coating weight, wire diameter tolerance and material grade are confirmed in your quotation.</p>
+    <p class="center-cta"><a class="btn btn-primary" href="{link('/contact/', d)}#inquiry">Ask us to match your standard</a>
+    <a class="btn btn-ghost-dark" href="{link('/products/', d)}">Browse products &rarr;</a></p>
+  </div></section>''' + footer(path)
+    write_page(path, out, zh=None, pri='0.5')
 
 # ============================================================ PRODUCTS
 def build_products_all():
@@ -1448,6 +1455,7 @@ def build_404():
 # ============================================================ BUILD
 build_home()
 build_products_all()
+build_materials()
 for c in SERIES_ORDER:
     build_series(c)
     for p in PROD[c]['items']:
