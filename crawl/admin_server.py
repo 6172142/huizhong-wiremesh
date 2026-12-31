@@ -395,21 +395,36 @@ def dashboard():
                 '如需重新生成页面而不改内容，点下面的按钮。</p>'
                 '<button class="btn" type="button" onclick="doRebuild(this)">仅重新生成页面</button>'
                 ' <span id="status"></span></div>')
+    html.append('<div class="sec" style="margin-top:22px"><h2>发布到线上</h2>'
+                '<p class="shint">把本地改好的内容推送到 GitHub，Cloudflare Pages 会自动重新部署，约 1 分钟生效。'
+                '发布前会自动重新生成页面并做质量检查。</p>'
+                '<button class="p" type="button" onclick="doPublish(this)">🚀 发布到线上</button>'
+                ' <span id="pubstatus"></span>'
+                '<pre id="publog" style="display:none;margin-top:12px;padding:12px;background:#f6f7f9;'
+                'border:1px solid #e3e6ea;border-radius:8px;font-size:12px;line-height:1.6;'
+                'white-space:pre-wrap;max-height:260px;overflow:auto"></pre></div>')
     extra = ('<script>function doRebuild(btn){btn.disabled=true;var st=document.getElementById("status");'
              'st.className="";st.textContent="正在生成…";'
              'fetch("/api/rebuild",{method:"POST"}).then(function(r){return r.json();}).then(function(j){'
-             'st.className=j.ok?"":"err";st.textContent=(j.ok?"":"出错：")+j.message;btn.disabled=false;});}</script>')
+             'st.className=j.ok?"":"err";st.textContent=(j.ok?"":"出错：")+j.message;btn.disabled=false;});}'
+             'function doPublish(btn){btn.disabled=true;var st=document.getElementById("pubstatus");'
+             'var log=document.getElementById("publog");log.style.display="block";log.textContent="";'
+             'st.className="";st.textContent="正在发布，请勿关闭页面（约 1 分钟）…";'
+             'fetch("/api/publish",{method:"POST"}).then(function(r){return r.json();}).then(function(j){'
+             'st.className=j.ok?"":"err";st.textContent=j.message;log.textContent=j.log||"";'
+             'btn.disabled=false;}).catch(function(e){st.className="err";st.textContent="发布请求失败："+e;btn.disabled=false;});}'
+             '</script>')
     return shell('内容管理', '', '\n'.join(html), extra)
 
 
-def list_page(active, title, hint, groups):
+def list_page(active, title, hint, groups, extra=''):
     html = ['<h1>%s</h1>' % title, '<p class="hint">%s</p>' % hint, '<div class="list">']
     for gtitle, items in groups:
         html.append('<div class="gtitle">%s</div>' % gtitle)
         for label, sub, href in items:
             html.append('<a class="item" href="%s"><b>%s</b><small>%s</small></a>' % (href, label, sub))
     html.append('</div>')
-    return shell(title, active, '\n'.join(html))
+    return shell(title, active, '\n'.join(html), extra)
 
 
 def editor_page(active, title, hint, sections):
@@ -843,11 +858,21 @@ def list_apps():
 
 def list_guides():
     c = load_json('en_content.json')
-    groups = [('博客指南（6 篇）', [
+    groups = [('博客指南（%d 篇）' % len(c['guides']), [
         (g.get('title', ''), g.get('date', ''), '/edit/guide?i=%d' % i)
         for i, g in enumerate(c['guides'])
     ])]
-    return list_page('guides', '博客指南', '新写的 6 篇长尾 SEO 文章。', groups)
+    hint = ('新写的长尾 SEO 文章（网址 /blog/文章slug/）。新文章可以先点下面按钮建一篇空白的，'
+            '再把标题、摘要、正文填进去；也可以让小腾写好后你来这里微调。'
+            '改完点「保存并生成页面」，再点后台首页的「发布到线上」。'
+            '<br><button class="p" type="button" id="newguide" style="margin-top:10px">＋ 新建一篇空白文章</button>')
+    extra = ('<script>document.getElementById("newguide").onclick=function(){'
+             'var b=this;b.disabled=true;b.textContent="正在创建…";'
+             'fetch("/api/new-guide",{method:"POST",headers:{"Content-Type":"application/json"},body:"{}"})'
+             '.then(function(r){return r.json();}).then(function(j){'
+             'if(j.ok){location.href="/edit/guide?i="+j.index;}'
+             'else{alert(j.message||"创建失败");b.disabled=false;b.textContent="＋ 新建一篇空白文章";}});};</script>')
+    return list_page('guides', '博客指南', hint, groups, extra)
 
 
 def list_articles():
@@ -1025,6 +1050,48 @@ class Handler(BaseHTTPRequestHandler):
             if u.path == '/api/rebuild':
                 ok, msg = rebuild()
                 return self._json({'ok': ok, 'message': msg})
+            if u.path == '/api/new-guide':
+                with SAVE_LOCK:
+                    c = load_json('en_content.json')
+                    guides = c.setdefault('guides', [])
+                    existing = {g.get('slug') for g in guides}
+                    base = 'new-guide-' + time.strftime('%Y%m%d')
+                    slug, n = base, 2
+                    while slug in existing:
+                        slug = '%s-%d' % (base, n)
+                        n += 1
+                    guide = {
+                        'slug': slug,
+                        'title': 'New article title',
+                        'meta_title': 'New article title | Huizhong Wire Mesh',
+                        'meta_description': '',
+                        'date': time.strftime('%Y-%m-%d'),
+                        'category': 'Buying Guide',
+                        'excerpt': '',
+                        'image': '',
+                        'products': [],
+                        'body': [{'p': ['Write the introduction here.']}],
+                    }
+                    guides.insert(0, guide)
+                    p = os.path.join(CRAWL, 'en_content.json')
+                    raw = open(p, 'rb').read()
+                    json.dump(c, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+                    ok, msg = rebuild()
+                    if not ok:
+                        open(p, 'wb').write(raw)
+                        return self._json({'ok': False, 'message': '生成页面时出错，已恢复原文件：\n' + msg})
+                    return self._json({'ok': True, 'index': 0, 'slug': slug})
+            if u.path == '/api/publish':
+                try:
+                    r = subprocess.run([sys.executable, os.path.join(CRAWL, 'publish.py')], cwd=ROOT,
+                                       capture_output=True, timeout=420,
+                                       encoding='utf-8', errors='replace')
+                    text = ((r.stdout or '') + '\n' + (r.stderr or '')).strip()
+                    ok = r.returncode == 0
+                    msg = '发布成功，线上已更新 ✓' if ok else '发布未完成，请看下方日志'
+                    return self._json({'ok': ok, 'message': msg, 'log': text[-4000:]})
+                except Exception as ex:
+                    return self._json({'ok': False, 'message': '发布出错', 'log': str(ex)})
             return self._json({'ok': False, 'message': 'not found'}, 404)
         except Exception as ex:
             import traceback
